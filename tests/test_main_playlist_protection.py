@@ -469,6 +469,35 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             [("Bangladesh", "A", "https://replacement", "1", "a.bd")],
         )
 
+    def test_preservation_diagnostics_identify_missing_row_and_redact_stream_url(self):
+        before = [
+            {"name": "Channel A", "group": "Bangladesh", "number": "1",
+             "ids": {"channel.a"}, "url": "https://private.example/live/token-a.m3u8"},
+        ]
+        after = [
+            {"name": "Channel A", "group": "Bangladesh", "number": "1",
+             "ids": {"channel.a"}, "url": "https://replacement.example/live/token-b.m3u8"},
+        ]
+        expected = __import__("collections").Counter(row["url"] for row in before)
+        actual = __import__("collections").Counter(row["url"] for row in after)
+        failures = ["1 pre-existing URL occurrence(s) disappeared or were replaced."]
+        diagnostics = guard.build_preservation_diagnostics(
+            before, before, after, expected, actual, failures, [], 
+            [before[0]["url"]], [],
+        )
+        self.assertEqual(diagnostics["counts"]["missing_url_occurrences"], 1)
+        self.assertEqual(diagnostics["missing_preexisting_rows"][0]["name"], "Channel A")
+        self.assertEqual(
+            diagnostics["same_identity_or_name_candidates_after"][0]
+                ["same_identity_or_name_rows_after"][0]["url_sha256"],
+            __import__("hashlib").sha256(after[0]["url"].encode("utf-8")).hexdigest(),
+        )
+        self.assertEqual(diagnostics["order_check"]["status"], "skipped_due_to_missing_preexisting_url")
+        rendered = json.dumps(diagnostics)
+        self.assertNotIn("private.example", rendered)
+        self.assertNotIn("token-a", rendered)
+        self.assertNotIn("replacement.example", rendered)
+
     def test_duplicate_new_discovery_url_is_blocked(self):
         self.assert_guard_blocks(
             [("Bangladesh", "A", "https://a", "1", "a.bd")],

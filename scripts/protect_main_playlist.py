@@ -89,6 +89,87 @@ def identity_keys(row):
         keys.add("name:" + name_key)
     return keys
 
+def _diagnostic_row(row, position):
+    """Return a credential-safe row summary suitable for a CI artifact."""
+    url = str(row.get("url", ""))
+    return {
+        "position": position,
+        "name": str(row.get("name", "")),
+        "group": str(row.get("group", "")),
+        "channel_number": str(row.get("number", "")),
+        "ids": sorted(str(value) for value in row.get("ids", []) if value),
+        "url_sha256": hashlib.sha256(url.encode("utf-8")).hexdigest(),
+    }
+
+
+def build_preservation_diagnostics(before, expected_rows, after, expected, actual,
+                                   failures, unexpected_rows, old_order, new_order):
+    """Explain preservation failures without exposing credential-bearing URLs."""
+    missing = expected - actual
+    extra_existing = (actual - expected) & Counter({url: count for url, count in actual.items() if url in expected})
+    after_positions = defaultdict(list)
+    for position, row in enumerate(after, start=1):
+        after_positions[str(row.get("url", ""))].append((position, row))
+
+    missing_rows = []
+    near_matches = []
+    for position, row in enumerate(expected_rows, start=1):
+        url = str(row.get("url", ""))
+        if missing[url] <= 0:
+            continue
+        missing[url] -= 1
+        missing_rows.append(_diagnostic_row(row, position))
+        row_keys = identity_keys(row)
+        candidates = []
+        for after_position, current in enumerate(after, start=1):
+            if row_keys & identity_keys(current):
+                candidates.append(_diagnostic_row(current, after_position))
+        near_matches.append({
+            "missing_baseline_row": _diagnostic_row(row, position),
+            "same_identity_or_name_rows_after": candidates[:10],
+        })
+
+    first_order_mismatch = None
+    if not (expected - actual):
+        limit = min(len(old_order), len(new_order))
+        mismatch = next((i for i in range(limit) if old_order[i] != new_order[i]), None)
+        if mismatch is not None:
+            def hash_url(url):
+                return hashlib.sha256(str(url).encode("utf-8")).hexdigest()
+            first_order_mismatch = {
+                "index_zero_based": mismatch,
+                "expected_url_sha256": hash_url(old_order[mismatch]),
+                "actual_url_sha256": hash_url(new_order[mismatch]),
+                "expected_context_sha256": [hash_url(x) for x in old_order[max(0, mismatch-3):mismatch+4]],
+                "actual_context_sha256": [hash_url(x) for x in new_order[max(0, mismatch-3):mismatch+4]],
+            }
+
+    return {
+        "schema_version": 1,
+        "url_values_redacted": True,
+        "counts": {
+            "baseline_rows": len(before),
+            "expected_preserved_rows": len(expected_rows),
+            "actual_rows": len(after),
+            "expected_unique_urls": len(expected),
+            "actual_unique_urls": len(actual),
+            "missing_url_occurrences": sum((expected - actual).values()),
+            "extra_existing_url_occurrences": sum(extra_existing.values()),
+        },
+        "failure_messages": list(failures),
+        "missing_preexisting_rows": missing_rows,
+        "same_identity_or_name_candidates_after": near_matches,
+        "unexpected_new_rows": list(unexpected_rows),
+        "order_check": {
+            "status": "skipped_due_to_missing_preexisting_url" if (expected - actual) else (
+                "failed" if first_order_mismatch else ("passed" if old_order == new_order else "length_mismatch")
+            ),
+            "expected_rows_compared": len(old_order),
+            "actual_rows_compared": len(new_order),
+            "first_mismatch": first_order_mismatch,
+        },
+    }
+
 
 def snapshot(playlist: Path, state: Path):
     rows = records(playlist)
@@ -337,7 +418,7 @@ def verify(playlist: Path, state: Path):
         observed_ranks = [rank.get(row["group"], -1) for row in after]
         if -1 in observed_ranks or observed_ranks != sorted(observed_ranks):
             failures.append("The one-time migration did not produce canonical category block order.")
-    elif new_order != old_order:
+    elif not missing and new_order != old_order:
         failures.append("Pre-existing stream rows were reordered or removed.")
 
     old_by_url, new_by_url = defaultdict(list), defaultdict(list)
@@ -505,19 +586,16 @@ def verify(playlist: Path, state: Path):
                 failures.append(f"New Review hold must not have a channel number: {row['name']}.")
 
     if failures:
-        if unexpected_rows:
-            debug_path = Path("reports/discovery-owner-protection-debug.json")
-            debug_path.parent.mkdir(parents=True, exist_ok=True)
-            debug_path.write_text(
-                json.dumps({
-                    "baseline_rows": len(before),
-                    "current_rows": len(after),
-                    "baseline_url_occurrences_after_approved_removals": sum(expected.values()),
-                    "current_url_occurrences": sum(actual.values()),
-                    "unexpected_rows": unexpected_rows,
-                }, ensure_ascii=False, indent=2) + "\n",
-                encoding="utf-8",
-            )
+        debug_path = Path("reports/discovery-owner-protection-debug.json")
+        debug_path.parent.mkdir(parents=True, exist_ok=True)
+        diagnostics = build_preservation_diagnostics(
+            before, expected_rows, after, expected, actual, failures,
+            unexpected_rows, old_order, new_order,
+        )
+        debug_path.write_text(
+            json.dumps(diagnostics, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
         for item in failures[:30]:
             print(f"::error::{item}", file=sys.stderr)
         raise SystemExit(f"IPTV owner-protection gate failed with {len(failures)} issue(s).")
