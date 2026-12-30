@@ -34,6 +34,7 @@ except ImportError:  # pragma: no cover - direct workflow execution
         PERMANENTLY_REMOVED_NAMES,
         PERMANENTLY_REMOVED_IDS,
         AUTHORIZED_PRIMARY_CHANNEL_REMOVALS,
+        AUTHORIZED_DEAD_DISCOVERY_QUEUE_REMOVALS,
     )
     from stream_url_identity import stream_url_key
     from stream_credential_policy import classify_sensitive_stream_url
