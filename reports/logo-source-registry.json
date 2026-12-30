@@ -7178,5 +7178,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/nrurO3e.png",
     "notes": "IPTV-org exact ID: VideolandMovie.tw IPTV-org public logo dataset Source page: https://i.imgur.com/nrurO3e.png"
+  },
+  "IPTV-Playlist.m3u|InPlusPakistan.pk@SD|InPlus Pakistan (720p)|logos/inplus-pakistan-a0f54b2b8f759eeb9a31.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/z5AOb2n.png",
+    "notes": "IPTV-org exact ID: InPlusPakistan.pk IPTV-org public logo dataset Source page: https://i.imgur.com/z5AOb2n.png"
   }
 }
