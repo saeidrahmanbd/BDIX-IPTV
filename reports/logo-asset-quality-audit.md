@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-30T05:46:25+00:00**
+Generated: **2026-12-30T06:01:59+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **2445fd630b9bd5c7228d31ca1b85e70a479798d25e7282cac9a97bf05e001233**
+- IPTV-Playlist.m3u SHA-256: **0adcc9a3bab4368c3f067040eefae80fdaf64a562d639ea0600b33a9753533ce**
 - International-Playlist.m3u SHA-256: **d3d26b05a1178bf667910c58c5202306c21111c36fafa8d1b4604906f2525bbe**
 
 ## Summary
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **792**
-- Playlist references whose asset stem differs from the normalized channel name: **2075**
-- Unreferenced image assets immediately inside logos/: **1209** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2062**
+- Unreferenced image assets immediately inside logos/: **1216** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **1**
 
 ## Safe repairs applied
@@ -1553,19 +1553,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Rupashi Bangla TV (720p) | rupashi-bangla-tv.png | New Channels |
-| IPTV-Playlist.m3u | Abzy Dhakad (480p) | abzy-dhakad-7dca30448c8821ab3ced.png | New Channels |
-| IPTV-Playlist.m3u | BIG TV | big-tv-e8a3c6987279c2d2a0e4.png | New Channels |
-| IPTV-Playlist.m3u | Cine Jomjomat (1080p) | cine-jomjomat.png | New Channels |
-| IPTV-Playlist.m3u | Filamchi Bhojpuri (1080p) | filamchi-bhojpuri.png | New Channels |
-| IPTV-Playlist.m3u | InPlus Pakistan (720p) | inplus-pakistan-a0f54b2b8f759eeb9a31.png | New Channels |
-| IPTV-Playlist.m3u | Mango Mobile TV (1080p) | mango-mobile-tv.png | New Channels |
-| IPTV-Playlist.m3u | Nijam TV KB | nijam-tv-kb-dd26fe60e9ecb4ac23f8.png | New Channels |
-| IPTV-Playlist.m3u | Periyar Vision (1080p) | periyar-vision-a12b57416fc2319332e8.png | New Channels |
-| IPTV-Playlist.m3u | Powran Media (720p) [Not 24/7] | powran-media-d326e8b214151a457ce1.png | New Channels |
-| IPTV-Playlist.m3u | SRK TV | srk-tv-f30ff7145477e90b31d8.png | New Channels |
-| IPTV-Playlist.m3u | Thanima (1080p) | thanima-83afbf82b637391714f3.png | New Channels |
-| IPTV-Playlist.m3u | Zee Biskope (576p) | zee-biskope.png | New Channels |
-| IPTV-Playlist.m3u | Zee Tamil HD (720p) | zee-tamil.png | New Channels |
 | IPTV-Playlist.m3u | Balle Balle HD (1080p) | balle-balle.png | New Backups |
 | IPTV-Playlist.m3u | Pasand TV | pasand-tv.png | New Backups |
 | IPTV-Playlist.m3u | AVT Khyber (720p) | avt-khyber.png | New Backups |

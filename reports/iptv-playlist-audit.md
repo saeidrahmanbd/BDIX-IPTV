@@ -1,27 +1,27 @@
 # IPTV Playlist Audit
-Generated: **2026-12-30T00:18:23.180093+00:00**
-Source playlist SHA-256: **18b4d7a36abc4c288e9388055ffa5b68e62622a589418733bd2561737a7d8ce8**
+Generated: **2026-12-30T06:02:01.284602+00:00**
+Source playlist SHA-256: **0adcc9a3bab4368c3f067040eefae80fdaf64a562d639ea0600b33a9753533ce**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1562**
-- Unique channel IDs: **983**
-- IDs with multiple streams: **287**
+- Playlist entries: **1566**
+- Unique channel IDs: **985**
+- IDs with multiple streams: **288**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
 - Cross-queue same-ID name variants (review): **4**
-- Cross-queue normalized-name/different-ID groups (review): **12**
+- Cross-queue normalized-name/different-ID groups (review): **14**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **0**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1562**
+- Logo references checked: **1566**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **6**
 - Primary channel-number collisions: **0**
@@ -77,6 +77,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: ETV Beats [etvbeats.in] (New Backups); ETV Beats [etvbeats.in@hd] (Backup); ETV Beats [etvbeats.in@hd] (Indian Music)
 - Same normalized name: ETV Plus [etvplus.in] (New Backups); ETV Plus [etvplus.in@hd] (Indian Entertainment)
 - Same normalized name: ETV Telugu [etvtelugu.in] (New Backups); ETV Telugu [etvtelugu.in@hd] (Indian Entertainment)
+- Same normalized name: Hi Dost! [hidost.in] (New Backups); Hi Dost! [hidost.in@sd] (Indian Entertainment)
+- Same normalized name: HUM Sitaray [humsitaray.pk] (Backup); HUM Sitaray [humsitaray.pk] (Pakistani); Hum Sitaray (480p) [humsitaray.pk@sd] (New Backups)
 - Same normalized name: Khushboo Bangla [khushboobangla.in] (New Backups); Khushboo Bangla [khushboobangla.in@sd] (Backup); Khushboo Bangla [khushboobangla.in@sd] (Indian Bangla)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
 - Same normalized name: Pasand TV [pasandtv.in] (New Backups); Pasand TV [pasandtv.in@sd] (Backup); Pasand TV [pasandtv.in@sd] (Indian Entertainment)
@@ -189,6 +191,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - ATN Bangla UK — Bangladesh — https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
 - ATN Bangla UK — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
 - ATN Bangla UK — Backup — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
+### avtkhyber.pk@sd (2 streams)
+- AVT Khyber — Pakistani — https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/playlist.m3u8
+- AVT Khyber (720p) — New Backups — https://live.msnetworks.net/avy-khyber/master.m3u8
 ### b4ubhojpuri.in@sd (4 streams)
 - B4U Bhojpuri — Indian Movies — https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
 - B4U Bhojpuri — Backup — https://fta.ektv.in/live/174/master.m3u8
@@ -754,8 +759,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Manoranjan Prime — Backup — http://103.175.73.12:8080/live/345/345_0.m3u8
 - Manoranjan Prime — Backup — https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8
 ### manoranjantv.in@sd (3 streams)
-- Manoranjan TV — Indian Entertainment — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
-- Manoranjan TV — Backup — https://fta.ektv.in/live/23/master.m3u8
+- Manoranjan TV — Indian Entertainment — https://fta.ektv.in/live/23/master.m3u8
+- Manoranjan TV — Backup — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
 - Manoranjan TV — Backup — https://cdn.pishow.tv/ott/live/1013/master.m3u8
 ### matribhumitv.bd (3 streams)
 - Matribhumi TV — Review — https://live.playmax.live/matribhumi/index.m3u8
@@ -959,9 +964,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Punjabi Hits — Indian Music — https://stream.ottlive.co.in/punjabihits/index.m3u8
 - Punjabi Hits — Backup — https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
 - Punjabi Hits — Backup — https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8
-### punjabishorts.in (2 streams)
+### punjabishorts.in (3 streams)
 - Punjabi Shorts — Indian Entertainment — https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8
 - Punjabi Shorts — Backup — https://gtc.ottlive.co.in/punjabshort/index.m3u8
+- Punjabi Shorts — New Backups — https://punjabishorts.akamaized.net/punjabshort/index.m3u8
 ### punjabitv.in@sd (2 streams)
 - Punjabi TV — Indian Entertainment — https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
 - Punjabi TV — Backup — https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8
@@ -1387,7 +1393,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1562**
+- Healthy/local references: **1566**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

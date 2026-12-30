@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-30T00:19:17+00:00**
-IPTV-Playlist.m3u SHA-256: **18b4d7a36abc4c288e9388055ffa5b68e62622a589418733bd2561737a7d8ce8**
+Generated: **2026-12-30T06:02:52+00:00**
+IPTV-Playlist.m3u SHA-256: **0adcc9a3bab4368c3f067040eefae80fdaf64a562d639ea0600b33a9753533ce**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,16 +22,16 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1562 |
-| Reachable | 1346 |
-| Failed this check | 216 |
+| Streams tested | 1566 |
+| Reachable | 1357 |
+| Failed this check | 209 |
 | Persistent failures (3+ consecutive) | 106 |
 
 ### Persistent failures
 
 - **Amar Bangla Digital** — Backup — consecutive failed days: **3** — HTTP 404
-- **Channel 9** — Backup — consecutive failed days: **3** — HTTP 404
-- **Medina Live** — Backup — consecutive failed days: **3** — HTTP 404
+- **Channel 9** — Backup — consecutive failed days: **3** — 206
+- **Medina Live** — Backup — consecutive failed days: **3** — 206
 - **8XM** — Review — consecutive failed days: **31** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **13** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **22** — HTTP 404

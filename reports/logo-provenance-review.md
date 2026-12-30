@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-30T00:19:26+00:00**
+Generated: **2026-12-30T06:03:04+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **18b4d7a36abc4c288e9388055ffa5b68e62622a589418733bd2561737a7d8ce8**
-- International-Playlist.m3u SHA-256: **287359f326f4c9d23d310ad134f22eb564782a3cfb6f7c3614d995dc2a6181c9**
+- IPTV-Playlist.m3u SHA-256: **0adcc9a3bab4368c3f067040eefae80fdaf64a562d639ea0600b33a9753533ce**
+- International-Playlist.m3u SHA-256: **d3d26b05a1178bf667910c58c5202306c21111c36fafa8d1b4604906f2525bbe**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 78 | 0 | 1484 |
+| IPTV-Playlist.m3u | 0 | 78 | 0 | 1488 |
 | International-Playlist.m3u | 0 | 846 | 5 | 3369 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4853**
+- Logos needing attribution review: **4857**
 - Unofficial fallback logos: **5**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4853 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4857 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -104,6 +104,10 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | gtc-punjabi.png | GTC Punjabi | GTCPunjabi.in@SD |
 | gtc-punjabi.png | GTC Punjabi UK | GTCPunjabi.in@UK |
 | gtc-punjabi.png | GTC Punjabi US | GTCPunjabi.in@US |
+| hi-dost.png | Hi Dost! | HiDost.in |
+| hi-dost.png | Hi Dost! | HiDost.in@SD |
+| hum-sitaray.png | HUM Sitaray | HUMSitaray.pk |
+| hum-sitaray.png | Hum Sitaray (480p) | HumSitaray.pk@SD |
 | khushboo-bangla.png | Khushboo Bangla | KhushbooBangla.in |
 | khushboo-bangla.png | Khushboo Bangla | KhushbooBangla.in@SD |
 | m-sports.png | AYM Sports | M-Sports |

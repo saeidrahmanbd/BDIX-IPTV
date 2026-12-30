@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T00:19:17+00:00",
+  "generated": "2026-12-30T06:02:52+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -1126,16 +1126,18 @@
     },
     "avtkhyber": {
       "names": [
-        "AVT Khyber"
+        "AVT Khyber",
+        "AVT Khyber (720p)"
       ],
       "ids": [
         "avtkhyber.pk@sd"
       ],
       "groups": [
+        "New Backups",
         "Pakistani"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "axmen": {
@@ -5778,6 +5780,20 @@
       "primary": 1,
       "backup": 0
     },
+    "expressentertainment": {
+      "names": [
+        "Express Entertainment"
+      ],
+      "ids": [
+        "expressentertainment.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "faktmarathi": {
       "names": [
         "Fakt Marathi"
@@ -6589,13 +6605,15 @@
         "Hi Dost!"
       ],
       "ids": [
+        "hidost.in",
         "hidost.in@sd"
       ],
       "groups": [
-        "Indian Entertainment"
+        "Indian Entertainment",
+        "New Backups"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "hindihits": {
@@ -6686,17 +6704,20 @@
     },
     "humsitaray": {
       "names": [
-        "HUM Sitaray"
+        "HUM Sitaray",
+        "Hum Sitaray (480p)"
       ],
       "ids": [
-        "humsitaray.pk"
+        "humsitaray.pk",
+        "humsitaray.pk@sd"
       ],
       "groups": [
         "Backup",
+        "New Backups",
         "Pakistani"
       ],
-      "streams": 2,
-      "primary": 1,
+      "streams": 3,
+      "primary": 2,
       "backup": 1
     },
     "humtv": {
@@ -10135,10 +10156,11 @@
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment"
+        "Indian Entertainment",
+        "New Backups"
       ],
-      "streams": 2,
-      "primary": 1,
+      "streams": 3,
+      "primary": 2,
       "backup": 1
     },
     "punjabitv": {
@@ -11938,20 +11960,6 @@
       ],
       "groups": [
         "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "steelbirdmusic": {
-      "names": [
-        "Steelbird Music ᴴᴰ"
-      ],
-      "ids": [
-        "steelbirdmusic.in"
-      ],
-      "groups": [
-        "New Channels"
       ],
       "streams": 1,
       "primary": 1,

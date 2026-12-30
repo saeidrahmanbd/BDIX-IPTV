@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-30T00:18:24+00:00**
-Source playlist SHA-256: **18b4d7a36abc4c288e9388055ffa5b68e62622a589418733bd2561737a7d8ce8**
+Generated: **2026-12-30T06:02:02+00:00**
+Source playlist SHA-256: **0adcc9a3bab4368c3f067040eefae80fdaf64a562d639ea0600b33a9753533ce**
 
 Status: **PASS**
 
-- Current entries: **1562**
+- Current entries: **1566**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,15 +27,15 @@ Status: **PASS**
 - Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **0**
-- Raw resolution/geoblock name tags: **2**
+- Entries missing tvg-language: **4**
+- Raw resolution/geoblock name tags: **4**
 - Missing logos in active groups: **0**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **0**
+- Entries removed this run: **14**
 - Entries modified this run: **2**
 
 ## Protected-queue policy
@@ -57,7 +57,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- raw resolution/geoblock tags in channel names: 2
+- entries missing tvg-language: 4
+- raw resolution/geoblock tags in channel names: 4
+- New queue candidates pending owner review: 3
 
 ## Review-queue logo gaps
 
@@ -73,10 +75,14 @@ None.
 
 - **Rupashi Bangla TV (720p)** — New Channels
 - **Balle Balle HD (1080p)** — New Backups
+- **AVT Khyber (720p)** — New Backups
+- **Hum Sitaray (480p)** — New Backups
 
 ## Queue validation
 
-Queue country checks completed.
+- Express Entertainment has provisional/unverified queue country PK
+- AVT Khyber (720p) has provisional/unverified queue country PK
+- Hum Sitaray (480p) has provisional/unverified queue country PK
 
 ## Missing local logo files
 
