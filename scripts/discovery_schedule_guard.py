@@ -964,18 +964,23 @@ MAX_WATCHDOG_DISPATCHES_PER_DAY = 2
 def watchdog_dispatch_count(
     runs: list[dict[str, Any]], current_revision: str | None = None
 ) -> int:
-    """Count watchdog recovery dispatches across all revisions for this day.
+    """Count watchdog recovery dispatches for this revision's daily retry budget.
 
-    A commit changes code, not the daily recovery budget. This prevents
-    diagnostic commits from reopening the circuit breaker. Manual dispatches
-    remain excluded by the dedicated run-name marker.
+    A corrected main revision gets a fresh, bounded recovery budget so failed
+    attempts against older code cannot permanently block validation of the fix.
+    When the current revision is unknown, count all marked watchdog dispatches
+    conservatively. Manual dispatches remain excluded by the run-name marker.
     """
-    del current_revision  # Retained for backwards-compatible callers.
     return sum(
         1
         for run in runs
         if str(run.get("event") or "").casefold() == "workflow_dispatch"
         and str(run.get("display_title") or "").strip().casefold() == "watchdog recovery"
+        and (
+            not current_revision
+            or not str(run.get("head_sha") or "").strip()
+            or str(run.get("head_sha") or "").strip() == current_revision
+        )
     )
 
 
