@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-29 09:36 UTC**  
+Run time: **2026-12-30 00:04 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -10,7 +10,7 @@ Historical mapping index: loaded 336 historical name mappings
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 1562 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| International-Playlist.m3u | 4222 | 0 | 0 | 8 | 374 | 397 | 0 | 0 | 8 |
+| International-Playlist.m3u | 4223 | 0 | 0 | 8 | 374 | 397 | 0 | 0 | 8 |
 
 ## Repair log
 
