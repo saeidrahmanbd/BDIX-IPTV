@@ -830,7 +830,7 @@ https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 #EXTINF:-1 tvg-id="Zingabad.in@SD" tvg-name="Zingabad" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zingabad-d05910f0bb.png" tvg-chno="421" channel-id="Zingabad.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",Zingabad
 https://stream.ottlive.co.in/zingabad/index.m3u8
 #EXTINF:-1 tvg-id="ManoranjanTV.in@SD" tvg-name="Manoranjan TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/manoranjan-tv.png" tvg-chno="1003" channel-id="ManoranjanTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",Manoranjan TV
-https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
+https://fta.ektv.in/live/23/master.m3u8
 #EXTINF:-1 tvg-id="8XM.pk@SD" tvg-name="8XM" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" tvg-chno="422" channel-id="8XM.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Pakistani",8XM
 https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
 #EXTINF:-1 tvg-id="APlus.pk" tvg-name="A Plus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a-plus.png" tvg-chno="423" channel-id="APlus.pk" tvg-country="PK" tvg-language="urd" group-title="Pakistani",A Plus
@@ -1830,7 +1830,7 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 #EXTINF:-1 tvg-id="VelayatTV.ir" tvg-name="Velayat TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/velayat-tv-034bd57f211fa6933b92.png" tvg-chno="998" channel-id="VelayatTV.ir" tvg-country="IR" tvg-language="fas" group-title="Religious",Velayat TV
 https://nl.livekadeh.com/hls2/velayattv.m3u8
 #EXTINF:-1 tvg-id="ManoranjanTV.in@SD" tvg-name="Manoranjan TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/manoranjan-tv.png" channel-id="ManoranjanTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Backup",Manoranjan TV
-https://fta.ektv.in/live/23/master.m3u8
+https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="DeshBanglaTV.bd@SD" tvg-name="Desh Bangla TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/desh-bangla-tv.png" channel-id="DeshBanglaTV.bd@SD" tvg-country="BD" tvg-language="ben" group-title="Backup",Desh Bangla TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="7SMusic.in@SD" tvg-name="7S Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7s-music.png" channel-id="7SMusic.in@SD" tvg-country="IN" tvg-language="tam" group-title="Backup",7S Music
@@ -2773,70 +2773,41 @@ https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" channel-id="Zoom.in" tvg-country="IN" tvg-language="hin" group-title="Backup",Zoom
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
-#EXTINF:-1 tvg-id="RupashiBanglaTV.bd@SD" tvg-name="Rupashi Bangla TV (720p)" tvg-logo="logos/rupashi-bangla-tv.png" tvg-country="BD" tvg-language="ben" x-discovery-source-country="BD" group-title="New Channels",Rupashi Bangla TV (720p)
+#EXTINF:-1 tvg-id="RupashiBanglaTV.bd@SD" tvg-name="Rupashi Bangla TV (720p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rupashi-bangla-tv.png" tvg-country="BD" tvg-language="ben" x-discovery-source-country="BD" group-title="New Channels",Rupashi Bangla TV (720p)
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="ExpressEntertainment.pk@SD" tvg-name="Express Entertainment" tvg-logo="logos/express-entertainment.png" tvg-country="PK" tvg-language="Urdu" x-discovery-source-country="PK" group-title="New Channels",Express Entertainment
+#EXTINF:-1 tvg-id="ExpressEntertainment.pk@SD" tvg-name="Express Entertainment" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/express-entertainment.png" tvg-country="PK" tvg-language="Urdu" x-discovery-source-country="PK" group-title="New Channels",Express Entertainment
 https://live.msnetworks.net/express-ent/master.m3u8
-#EXTINF:-1 tvg-id="AbzyDhakad.in@SD" tvg-country="IN" tvg-name="Abzy Dhakad (480p)" x-discovery-source-country="IN" group-title="New Channels",Abzy Dhakad (480p)
-https://d2lk5u59tns74c.cloudfront.net/out/v1/4fe6ab07a13543d6bdb2ec63b3e2df44/index.m3u8
-#EXTINF:-1 tvg-id="APN.in@SD" tvg-country="IN" tvg-name="APN" x-discovery-source-country="IN" group-title="New Channels",APN
-https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
-#EXTINF:-1 tvg-id="BIGTV.in@SD" tvg-logo="logos/big-tv-e8a3c6987279c2d2a0e4.png" tvg-country="IN" tvg-name="BIG TV" x-discovery-source-country="IN" group-title="New Channels",BIG TV
-https://cdn.pishow.tv/ott/live/1059/master.m3u8
-#EXTINF:-1 tvg-id="CineJomjomat.in@SD" tvg-country="IN" tvg-name="Cine Jomjomat (1080p)" x-discovery-source-country="IN" group-title="New Channels",Cine Jomjomat (1080p)
-https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
-#EXTINF:-1 tvg-id="FilamchiBhojpuri.in@SD" tvg-country="IN" tvg-name="Filamchi Bhojpuri (1080p)" x-discovery-source-country="IN" group-title="New Channels",Filamchi Bhojpuri (1080p)
-https://epiconvh.akamaized.net/live/filamchi/master.m3u8
-#EXTINF:-1 tvg-id="InPlusPakistan.pk@SD" tvg-country="PK" tvg-name="InPlus Pakistan (720p)" x-discovery-source-country="PK" group-title="New Channels",InPlus Pakistan (720p)
-https://live.msnetworks.net/in-plus/master.m3u8
-#EXTINF:-1 tvg-id="MangoMobileTV.in@HD" tvg-country="IN" tvg-name="Mango Mobile TV (1080p)" x-discovery-source-country="IN" group-title="New Channels",Mango Mobile TV (1080p)
-https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8
-#EXTINF:-1 tvg-id="NijamTV.in" tvg-name="Nijam TV KB" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Nijam TV KB
-https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
-#EXTINF:-1 tvg-id="PowranMedia.in@SD" tvg-country="IN" tvg-name="Powran Media (720p) [Not 24/7]" x-discovery-source-country="IN" group-title="New Channels",Powran Media (720p) [Not 24/7]
-https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
-#EXTINF:-1 tvg-id="SRKTV.in" tvg-country="IN" tvg-name="SRK TV" x-discovery-source-country="IN" group-title="New Channels",SRK TV
-https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8
-#EXTINF:-1 tvg-id="SteelbirdMusic.in" tvg-country="IN" tvg-name="Steelbird Music ᴴᴰ" x-discovery-source-country="IN" group-title="New Channels",Steelbird Music ᴴᴰ
-https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
-#EXTINF:-1 tvg-id="Thanima.in@SD" tvg-country="IN" tvg-name="Thanima (1080p)" x-discovery-source-country="IN" group-title="New Channels",Thanima (1080p)
-https://live.skystream.in/live/thanimatvtvm/index.m3u8
-#EXTINF:-1 tvg-id="ZeeBiskope.in@SD" tvg-country="IN" tvg-name="Zee Biskope (576p)" x-discovery-source-country="IN" group-title="New Channels",Zee Biskope (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-http://103.175.73.12:8080/live/347/master.m3u8
-#EXTINF:-1 tvg-id="ZeeTamil.in@HD" tvg-country="IN" tvg-name="Zee Tamil HD (720p)" x-discovery-source-country="IN" group-title="New Channels",Zee Tamil HD (720p)
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-name="B4U Bhojpuri" tvg-logo="logos/b4u-bhojpuri.png" tvg-country="IN" tvg-language="bho" x-discovery-source-country="IN" group-title="New Backups",B4U Bhojpuri
+#EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-name="B4U Bhojpuri" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-bhojpuri.png" tvg-country="IN" tvg-language="bho" x-discovery-source-country="IN" group-title="New Backups",B4U Bhojpuri
 https://streams.tangotv.in/B4UBHOJPURI/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="BalleBalle.in@HD" tvg-name="Balle Balle HD (1080p)" tvg-logo="logos/balle-balle.png" tvg-country="IN" tvg-language="pan" x-discovery-source-country="IN" group-title="New Backups",Balle Balle HD (1080p)
+#EXTINF:-1 tvg-id="BalleBalle.in@HD" tvg-name="Balle Balle HD (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/balle-balle.png" tvg-country="IN" tvg-language="pan" x-discovery-source-country="IN" group-title="New Backups",Balle Balle HD (1080p)
 https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="DDMizoram.in" tvg-name="DD Mizoram" tvg-logo="logos/dd-mizoram.png" tvg-country="IN" tvg-language="lus" x-discovery-source-country="IN" group-title="New Backups",DD Mizoram
+#EXTINF:-1 tvg-id="DDMizoram.in" tvg-name="DD Mizoram" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-mizoram.png" tvg-country="IN" tvg-language="lus" x-discovery-source-country="IN" group-title="New Backups",DD Mizoram
 https://fta.ektv.in/live/381/master.m3u8
-#EXTINF:-1 tvg-id="Enterr10Bangla.in" tvg-name="Enterr 10 Bangla" tvg-logo="logos/enterr-10-bangla-756683ca42ed0e4edc69.png" tvg-country="IN" tvg-language="ben" x-discovery-source-country="IN" group-title="New Backups",Enterr 10 Bangla
+#EXTINF:-1 tvg-id="Enterr10Bangla.in" tvg-name="Enterr 10 Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/enterr-10-bangla-756683ca42ed0e4edc69.png" tvg-country="IN" tvg-language="ben" x-discovery-source-country="IN" group-title="New Backups",Enterr 10 Bangla
 https://fta.ektv.in/live/658/master.m3u8
-#EXTINF:-1 tvg-id="ETVBeats.in" tvg-name="ETV Beats" tvg-logo="logos/etv-beats-1080p-aa1d38c3fd.png" tvg-country="IN" tvg-language="tel" x-discovery-source-country="IN" group-title="New Backups",ETV Beats
+#EXTINF:-1 tvg-id="ETVBeats.in" tvg-name="ETV Beats" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-beats-1080p-aa1d38c3fd.png" tvg-country="IN" tvg-language="tel" x-discovery-source-country="IN" group-title="New Backups",ETV Beats
 https://amg00871-amg00871c3-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c3-amgplt0173/playlist.m3u8
-#EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus" tvg-logo="logos/etv-plus.png" tvg-country="IN" tvg-language="tel" x-discovery-source-country="IN" group-title="New Backups",ETV Plus
+#EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-plus.png" tvg-country="IN" tvg-language="tel" x-discovery-source-country="IN" group-title="New Backups",ETV Plus
 https://d2qbg25361k63d.cloudfront.net/7d95c8f44ab14e1196e5c2df9189b33a/etvL76H6_5.m3u8
-#EXTINF:-1 tvg-id="ETVTelugu.in" tvg-name="ETV Telugu" tvg-logo="logos/etv-telugu.png" tvg-country="IN" tvg-language="tel" x-discovery-source-country="IN" group-title="New Backups",ETV Telugu
+#EXTINF:-1 tvg-id="ETVTelugu.in" tvg-name="ETV Telugu" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-telugu.png" tvg-country="IN" tvg-language="tel" x-discovery-source-country="IN" group-title="New Backups",ETV Telugu
 https://d10e3zmc81rrji.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264-4_cloud_in/index.m3u8
-#EXTINF:-1 tvg-id="KhushbooBangla.in" tvg-name="Khushboo Bangla" tvg-logo="logos/khushboo-bangla.png" tvg-country="IN" tvg-language="ben" x-discovery-source-country="IN" group-title="New Backups",Khushboo Bangla
+#EXTINF:-1 tvg-id="KhushbooBangla.in" tvg-name="Khushboo Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/khushboo-bangla.png" tvg-country="IN" tvg-language="ben" x-discovery-source-country="IN" group-title="New Backups",Khushboo Bangla
 https://fta.ektv.in/live/375/master.m3u8
-#EXTINF:-1 tvg-id="MahaaMax.in" tvg-name="Mahaa Max" tvg-logo="logos/mahaa-max.png" tvg-country="IN" tvg-language="tel" x-discovery-source-country="IN" group-title="New Backups",Mahaa Max
+#EXTINF:-1 tvg-id="MahaaMax.in" tvg-name="Mahaa Max" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mahaa-max.png" tvg-country="IN" tvg-language="tel" x-discovery-source-country="IN" group-title="New Backups",Mahaa Max
 https://samitaorigin.tangotv.in/MAHAAMAX/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="PasandTV.in" tvg-name="Pasand TV" tvg-logo="logos/pasand-tv.png" tvg-country="IN" tvg-language="hin" x-discovery-source-country="IN" group-title="New Backups",Pasand TV
+#EXTINF:-1 tvg-id="PasandTV.in" tvg-name="Pasand TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pasand-tv.png" tvg-country="IN" tvg-language="hin" x-discovery-source-country="IN" group-title="New Backups",Pasand TV
 https://fta.ektv.in/live/708/master.m3u8
-#EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon" tvg-logo="logos/spondon.png" tvg-country="IN" tvg-language="und" x-discovery-source-country="IN" group-title="New Backups",Spondon
+#EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/spondon.png" tvg-country="IN" tvg-language="und" x-discovery-source-country="IN" group-title="New Backups",Spondon
 https://stream.ottlive.co.in/spondon/index.m3u8
-#EXTINF:-1 tvg-id="TheMovieClub.in@HD" tvg-name="The Movie Club" tvg-logo="logos/the-movie-club.png" tvg-country="IN" tvg-language="hin" x-discovery-source-country="IN" group-title="New Backups",The Movie Club
+#EXTINF:-1 tvg-id="TheMovieClub.in@HD" tvg-name="The Movie Club" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/the-movie-club.png" tvg-country="IN" tvg-language="hin" x-discovery-source-country="IN" group-title="New Backups",The Movie Club
 https://d2tiq0lnb179mp.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/TMC_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf&pb_type=pb-gp7rpz72nscfl_cloudfront
-#EXTINF:-1 tvg-id="AVTKhyber.pk@SD" tvg-name="AVT Khyber (720p)" tvg-logo="logos/avt-khyber.png" tvg-country="PK" x-discovery-source-country="PK" group-title="New Backups",AVT Khyber (720p)
+#EXTINF:-1 tvg-id="AVTKhyber.pk@SD" tvg-name="AVT Khyber (720p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/avt-khyber.png" tvg-country="PK" x-discovery-source-country="PK" group-title="New Backups",AVT Khyber (720p)
 https://live.msnetworks.net/avy-khyber/master.m3u8
-#EXTINF:-1 tvg-id="HiDost.in" tvg-name="Hi Dost!" tvg-logo="logos/hi-dost.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Hi Dost!
+#EXTINF:-1 tvg-id="HiDost.in" tvg-name="Hi Dost!" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hi-dost.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Hi Dost!
 https://samitaorigin.tangotv.in/HIDOST/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="HumSitaray.pk@SD" tvg-name="Hum Sitaray (480p)" tvg-logo="logos/hum-sitaray.png" tvg-country="PK" x-discovery-source-country="PK" group-title="New Backups",Hum Sitaray (480p)
+#EXTINF:-1 tvg-id="HumSitaray.pk@SD" tvg-name="Hum Sitaray (480p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-sitaray.png" tvg-country="PK" x-discovery-source-country="PK" group-title="New Backups",Hum Sitaray (480p)
 https://live.msnetworks.net/hum-sitaray/master.m3u8
-#EXTINF:-1 tvg-id="PunjabiShorts.in" tvg-name="Punjabi Shorts" tvg-logo="logos/punjabi-shorts.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Punjabi Shorts
+#EXTINF:-1 tvg-id="PunjabiShorts.in" tvg-name="Punjabi Shorts" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/punjabi-shorts.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Punjabi Shorts
 https://punjabishorts.akamaized.net/punjabshort/index.m3u8
 #EXTINF:-1 tvg-id="GoldminesMovies.in@SD" tvg-name="Goldmines Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-movies.png" channel-id="GoldminesMovies.in@SD" tvg-country="IN" tvg-language="hin" group-title="Review",Goldmines Movies
 https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8

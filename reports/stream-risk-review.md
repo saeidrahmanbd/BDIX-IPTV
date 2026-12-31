@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-31T00:31:44+00:00**
-IPTV-Playlist.m3u SHA-256: **d4228faa8e3e1a17239062c5841a566d8db9b441c18557a16f5cab71c68bfa6a**
+Generated: **2026-12-31T09:44:09+00:00**
+IPTV-Playlist.m3u SHA-256: **2e0ce955003b28e5ce8de7526bb8b4ac81a6a574b54da939028fe2f4a789f95c**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1566 |
-| Reachable | 1342 |
-| Failed this check | 224 |
+| Reachable | 1358 |
+| Failed this check | 208 |
 | Persistent failures (3+ consecutive) | 130 |
 
 ### Persistent failures
@@ -150,7 +150,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **T Sports** — Review — consecutive failed days: **8** — HTTP 404
 - **T Sports** — Review — consecutive failed days: **14** — HTTP 404
 - **T Sports** — Review — consecutive failed days: **23** — HTTP 404
-- **TIGO SPORTS** — Review — consecutive failed days: **3** — HTTP 404
+- **TIGO SPORTS** — Review — consecutive failed days: **3** — Timeout
 - **TNT Sports 1** — Review — consecutive failed days: **11** — HTTP 404
 - **Untold Stories of the E R** — Review — consecutive failed days: **24** — HTTP 404
 - **Willow Extra** — Review — consecutive failed days: **8** — HTTP 404
