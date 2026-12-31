@@ -1,13 +1,13 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-31T17:17:38+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-31T18:30:56+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 11885
+- Source records parsed: 11864
 - Existing playlist records: 4218
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2226
+- Exact source URLs already in playlist: 2217
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 103
+- New eligible source records after URL/policy filtering: 105
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter permanent groups; verified alternate streams for represented identities enter Backup. Fashion channels are always permitted in International. News, Sports, Kids, Religious, Documentary/Wildlife, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are assigned to permanent groups; verified alternates for represented identities are assigned to Backup.
 - No discovery queue is used; candidates are classified directly into permanent groups or Backup.
@@ -45,12 +45,12 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 - Indian news channel is prohibited: 291
 - Indian religious channel is prohibited: 122
-- News is outside the Movies/Music-only discovery policy: 760
+- News is outside the Movies/Music-only discovery policy: 761
 - Pakistani news channel is prohibited: 23
 - Pakistani religious channel is prohibited: 15
 - TV series is not a dedicated Movie/Music channel: 24
 - ambiguous cross-group identity match: 1
-- channel is not clearly Movies or Music: 56
+- channel is not clearly Movies or Music: 58
 - channel is not clearly dedicated to Movies or Music: 45
 - country is unknown or ambiguous: 11
 - general entertainment is not a dedicated Movie/Music channel: 56
@@ -58,16 +58,16 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Backup, Review: 1
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Review: 23
 - known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1410
+- non-Movie/Music genre is outside the discovery policy: 1411
 - non-real/test channel: 1
 - permanently banned channel: 17
-- source category is not Movies or Music: 6346
+- source category is not Movies or Music: 6329
 - test/VOD/non-TV name: 307
-- unsafe or tokenized URL: 111
+- unsafe or tokenized URL: 112
 
 ## Stream verification
 
-- Run timestamp: 2026-12-31T17:19:26+06:00
+- Run timestamp: 2026-12-31T18:32:06+06:00
 - Mode: international
 - New discovery entries probed: 19
 - Verified live media responses: 4
@@ -121,7 +121,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-31T17:19:28+06:00
+- Run timestamp: 2026-12-31T18:32:08+06:00
 - Validation status: FAIL
 - M3U entries parsed: 4229
 - Malformed EXTINF/URL pairs: 0
