@@ -1,8 +1,8 @@
 # International Channel Discovery
 
-- Last scan: 2027-01-01T06:18:57+06:00 (Asia/Dhaka)
+- Last scan: 2027-01-01T06:52:18+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 11864
+- Source records parsed: 11868
 - Existing playlist records: 4216
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
 - Exact source URLs already in playlist: 2217
@@ -45,7 +45,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 - Indian news channel is prohibited: 291
 - Indian religious channel is prohibited: 122
-- News is outside the Movies/Music-only discovery policy: 761
+- News is outside the Movies/Music-only discovery policy: 762
 - Pakistani news channel is prohibited: 23
 - Pakistani religious channel is prohibited: 15
 - TV series is not a dedicated Movie/Music channel: 24
@@ -58,16 +58,16 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Backup, Review: 1
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Review: 23
 - known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1411
+- non-Movie/Music genre is outside the discovery policy: 1415
 - non-real/test channel: 1
 - permanently banned channel: 17
-- source category is not Movies or Music: 6329
+- source category is not Movies or Music: 6333
 - test/VOD/non-TV name: 307
-- unsafe or tokenized URL: 112
+- unsafe or tokenized URL: 107
 
 ## Stream verification
 
-- Run timestamp: 2027-01-01T06:20:25+06:00
+- Run timestamp: 2027-01-01T06:53:35+06:00
 - Mode: international
 - New discovery entries probed: 19
 - Verified live media responses: 4
@@ -121,7 +121,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2027-01-01T06:20:26+06:00
+- Run timestamp: 2027-01-01T06:53:36+06:00
 - Validation status: FAIL
 - M3U entries parsed: 4227
 - Malformed EXTINF/URL pairs: 0
