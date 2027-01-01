@@ -1,18 +1,18 @@
 # International Playlist Organization Audit
 
-- Entries before: 4218
-- Entries after: 4218
+- Entries before: 4216
+- Entries after: 4216
 - Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 1
-- Backup, Review and protected holding rows examined: 1084
-- Pre-existing Review rows preserved: **879**
+- Additional same-channel streams moved to Backup: 0
+- Backup, Review and protected holding rows examined: 1075
+- Pre-existing Review rows preserved: **884**
 - Protected/legacy rows quarantined in Review: **0**
-- Matching alternate streams retained in Backup: 121
-- True orphan Backup rows evaluated: 10
-- Eligible orphan Backup rows promoted to primary: 1
+- Matching alternate streams retained in Backup: 122
+- True orphan Backup rows evaluated: 9
+- Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 9
 - Unverified orphan Backup rows quarantined in Review: **9**
@@ -26,7 +26,6 @@
 
 ## Removal summary
 
-- duplicate channel stream moved to Backup: 1
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -42,26 +41,25 @@
 - Canada: 30
 - Chile: 13
 - China: 7
-- Colombia: 14
-- Costa Rica: 7
+- Colombia: 15
 - Czech Republic: 19
-- Documentary & Wildlife: 163
+- Documentary & Wildlife: 164
 - Dominican Republic: 14
 - Estonia: 8
 - France: 21
 - Germany: 72
-- Greece: 11
+- Greece: 10
 - Hungary: 11
-- Indian Bangla: 110
-- Indian Entertainment: 349
-- Indian Movies: 186
+- Indian Bangla: 114
+- Indian Entertainment: 358
+- Indian Movies: 187
 - Indian Music: 155
-- International: 317
+- International: 322
 - Iran: 18
 - Italy: 29
 - Kids: 158
 - Lebanon: 6
-- Mexico: 14
+- Mexico: 15
 - Netherlands: 7
 - Pakistani: 30
 - Peru: 6
@@ -73,15 +71,15 @@
 - Saudi Arabia: 9
 - Singapore: 6
 - Spain: 22
-- Sports: 278
+- Sports: 276
 - Sweden: 52
 - Türkiye: 6
-- Ukraine: 13
+- Ukraine: 12
 - United Arab Emirates: 9
 - United Kingdom: 28
 - United States: 179
-- Venezuela: 6
-- Vietnam: 10
-- Review: 968
+- Venezuela: 5
+- Vietnam: 8
+- Review: 958
 - Backup: 122
 - Adult: 392
