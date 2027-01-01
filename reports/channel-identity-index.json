@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T09:44:09+00:00",
+  "generated": "2027-01-01T00:18:26+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -279,17 +279,19 @@
     },
     "aakaashaath": {
       "names": [
-        "Aakaash Aath"
+        "Aakaash Aath",
+        "Aakaash Aath (576p)"
       ],
       "ids": [
         "aakaashaath.in@sd"
       ],
       "groups": [
         "Backup",
-        "Indian Bangla"
+        "Indian Bangla",
+        "New Backups"
       ],
-      "streams": 4,
-      "primary": 1,
+      "streams": 5,
+      "primary": 2,
       "backup": 3
     },
     "aamarbangla": {

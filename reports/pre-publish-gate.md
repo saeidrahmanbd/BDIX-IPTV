@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-31T09:43:18+00:00**
-Source playlist SHA-256: **2e0ce955003b28e5ce8de7526bb8b4ac81a6a574b54da939028fe2f4a789f95c**
+Generated: **2027-01-01T00:17:36+00:00**
+Source playlist SHA-256: **3c9e2f5d3bb1c38d99c66e973915fe9e969dbb256125059f7fa54c2431771d06**
 
 Status: **PASS**
 
-- Current entries: **1566**
+- Current entries: **1567**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,15 +27,15 @@ Status: **PASS**
 - Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **4**
-- Raw resolution/geoblock name tags: **4**
+- Entries missing tvg-language: **5**
+- Raw resolution/geoblock name tags: **5**
 - Missing logos in active groups: **0**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **14**
+- Entries removed this run: **15**
 - Entries modified this run: **2**
 
 ## Protected-queue policy
@@ -57,8 +57,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- entries missing tvg-language: 4
-- raw resolution/geoblock tags in channel names: 4
+- entries missing tvg-language: 5
+- raw resolution/geoblock tags in channel names: 5
 - New queue candidates pending owner review: 3
 
 ## Review-queue logo gaps
@@ -77,6 +77,7 @@ None.
 - **Balle Balle HD (1080p)** — New Backups
 - **AVT Khyber (720p)** — New Backups
 - **Hum Sitaray (480p)** — New Backups
+- **Aakaash Aath (576p)** — New Backups
 
 ## Queue validation
 
