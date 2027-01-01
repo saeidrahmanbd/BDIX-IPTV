@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2027-01-01T14:33:21+06:00 (Asia/Dhaka)
+- Last scan: 2027-01-01T15:58:44+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 11868
 - Existing playlist records: 4216
@@ -67,10 +67,10 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2027-01-01T14:34:15+06:00
+- Run timestamp: 2027-01-01T16:00:00+06:00
 - Mode: international
 - New discovery entries probed: 19
-- Verified live media responses: 10
+- Verified live media responses: 4
 - Verified first-time identities retained in New Channels: 0
 - Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates excluded from discovery queues: 0
@@ -85,10 +85,10 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Existing country groups changed by discovery: 0
 - Probed entries localized to authentic repository logo assets (including entries later removed): 0
 - Probed entries excluded without authentic local logos: 0
-- Probed entries retained without authentic local logos (no placeholder used): 5
+- Probed entries retained without authentic local logos (no placeholder used): 2
 
 ### Probe results by host
-- ranapkz.site: verified=6; examples: Film Now, HBO 2 (Romania), HBO 3 (Romania)
+- ranapkz.site: unknown=6; examples: Film Now, HBO 2 (Romania), HBO 3 (Romania)
 - 70.39.201.210: dead=4; examples: Celestial Classic Movies, EBC Movie, now Baogu Movies
 - 15.204.196.147: dead=1; examples: Az Cinema
 - 200.115.120.1: unknown=1; examples: CineLatino
@@ -108,34 +108,36 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered Videoland Movie from International — HTTP 404 confirmed by 3 independent attempts.
 - Kept Match Music in Italy without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Az Cinema from Mexico — HTTP 404 confirmed by 3 independent attempts.
-- Kept HBO 2 (Romania) in Romania without tvg-logo — no authentic local repository asset was available.
-- Kept HBO 3 (Romania) in Romania without tvg-logo — no authentic local repository asset was available.
-- Kept HBO (Romania) in Romania without tvg-logo — no authentic local repository asset was available.
+- quarantined in Review: inconclusive International candidate Film Now — not confirmed dead or live: connection could not be confirmed: TimeoutError.
+- quarantined in Review: inconclusive International candidate HBO 2 (Romania) — not confirmed dead or live: connection could not be confirmed: TimeoutError.
+- quarantined in Review: inconclusive International candidate HBO 3 (Romania) — not confirmed dead or live: connection could not be confirmed: TimeoutError.
+- quarantined in Review: inconclusive International candidate HBO (Romania) — not confirmed dead or live: connection could not be confirmed: TimeoutError.
 - Kept Film4 (United Kingdom) [ ] in United Kingdom without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Mi Musica Hits from United States — HTTP 404 confirmed by 3 independent attempts.
 - Excluded newly discovered TVS Film Noir Network from United States — HTTP 404 confirmed by 3 independent attempts.
 - quarantined in Review: inconclusive International candidate CineLatino — not confirmed dead or live: connection could not be confirmed: URLError.
+- quarantined in Review: inconclusive International candidate SkyShowtime 1 — not confirmed dead or live: connection could not be confirmed: TimeoutError.
+- quarantined in Review: inconclusive International candidate SkyShowtime 2 — not confirmed dead or live: connection could not be confirmed: TimeoutError.
 
 ## Final validation
 
-- Run timestamp: 2027-01-01T14:34:16+06:00
+- Run timestamp: 2027-01-01T16:00:01+06:00
 - Validation status: FAIL
 - M3U entries parsed: 4227
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 5
+- Discovery entries missing a logo (left blank rather than using a placeholder): 2
 - Non-local discovery logo references: 0
-- Geography/content policy issues: 4
+- Geography/content policy issues: 3
 - Existing non-discovery entries were not removed by the stream-validation step.
 - Verified first-time identities are assigned to permanent country/genre groups; verified alternates are assigned to Backup.
 - Inconclusive new streams are retained in Review; definitive dead streams are excluded.
-- New permanent-group entries in this run: 7
-- New Backup entries in this run: 3
-- New Review entries in this run: 1
+- New permanent-group entries in this run: 3
+- New Backup entries in this run: 1
+- New Review entries in this run: 7
 
 ### Blockers
 - International still contains 2 channel name(s) from 'Colombia', which has 18 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Claro Musica TV, Supermusica TV.
 - International still contains 6 channel name(s) from 'United Kingdom', which has 35 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Film 4, Film 4, GREAT! Movies, GREAT! Movies, GREAT! Romance, GREAT! Romance, Totalmusic, Totalmusic 80s, Trace UK, Trace UK.
 - International still contains 5 channel name(s) from 'Italy', which has 35 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Kiss Kiss Italia TV, RDS Social TV, RDS Social TV, RDS Social TV, Radio Bruno TV, RadioItaliaTV, V2 Beat, V2 Beat.
-- International still contains 9 channel name(s) from 'Romania', which has 44 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Atomic TV, CineWow, Impact TV Dance, Impact TV Manele, Mooz Dance, Mooz Dance, Mooz Hits, Rock TV, Rock TV (Romania), Viasat Kino (Romania).
