@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2027-01-01T12:35:45+06:00 (Asia/Dhaka)
+- Last scan: 2027-01-01T13:18:43+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 11868
 - Existing playlist records: 4216
@@ -67,7 +67,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2027-01-01T12:37:26+06:00
+- Run timestamp: 2027-01-01T13:20:07+06:00
 - Mode: international
 - New discovery entries probed: 19
 - Verified live media responses: 4
@@ -79,7 +79,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Alternates excluded because no surviving primary identity remained: 0
 - Unverified Adult candidates excluded: 0
 - Unverified candidates excluded before manual-queue insertion: 0
-- Definitively dead new candidates removed: 12
+- Definitively dead new candidates removed: 14
 - Duplicate newly discovered stream entries removed: 0
 - Duplicate primary candidates reclassified as alternate streams: 0
 - Existing country groups changed by discovery: 0
@@ -88,9 +88,8 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Probed entries retained without authentic local logos (no placeholder used): 2
 
 ### Probe results by host
+- ranapkz.site: dead=6; examples: Film Now, HBO 2 (Romania), HBO 3 (Romania)
 - 70.39.201.210: dead=4; examples: Celestial Classic Movies, EBC Movie, now Baogu Movies
-- ranapkz.site: dead=4; examples: Film Now, HBO 2 (Romania), HBO 3 (Romania)
-- ranapkz.site: unknown=2; examples: SkyShowtime 1, SkyShowtime 2
 - 15.204.196.147: dead=1; examples: Az Cinema
 - 200.115.120.1: unknown=1; examples: CineLatino
 - 38.188.186.47: dead=1; examples: Mi Musica Hits
@@ -117,14 +116,14 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered Mi Musica Hits from United States — HTTP 404 confirmed by 3 independent attempts.
 - Excluded newly discovered TVS Film Noir Network from United States — HTTP 404 confirmed by 3 independent attempts.
 - quarantined in Review: inconclusive International candidate CineLatino — not confirmed dead or live: connection could not be confirmed: URLError.
-- quarantined in Review: inconclusive International candidate SkyShowtime 1 — not confirmed dead or live: connection could not be confirmed: TimeoutError.
-- quarantined in Review: inconclusive International candidate SkyShowtime 2 — not confirmed dead or live: connection could not be confirmed: TimeoutError.
+- Excluded newly discovered SkyShowtime 1 from Backup — HTTP 404 confirmed by 3 independent attempts.
+- Excluded newly discovered SkyShowtime 2 from Backup — HTTP 404 confirmed by 3 independent attempts.
 
 ## Final validation
 
-- Run timestamp: 2027-01-01T12:37:28+06:00
+- Run timestamp: 2027-01-01T13:20:09+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4223
+- M3U entries parsed: 4221
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
@@ -136,7 +135,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Inconclusive new streams are retained in Review; definitive dead streams are excluded.
 - New permanent-group entries in this run: 3
 - New Backup entries in this run: 1
-- New Review entries in this run: 3
+- New Review entries in this run: 1
 
 ### Blockers
 - International still contains 2 channel name(s) from 'Colombia', which has 18 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Claro Musica TV, Supermusica TV.
