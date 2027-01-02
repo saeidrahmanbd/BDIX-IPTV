@@ -637,6 +637,17 @@ AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "themovieclub2": "Backup",
 })
 
+
+
+# Owner-approved promotion for the sole true orphan. Exact URL, local logo and live probe required.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "rupashibanglatv": (
+        "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8",
+        "Bangladesh",
+    ),
+})
+AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({"rupashibanglatv": "Backup"})
+
 def authorized_backup_migration_target(info: str | dict[str, str], url: str) -> str | None:
     """Return the target group only for an explicitly allowlisted name + exact URL."""
     key = normalize_name(display_name(info))

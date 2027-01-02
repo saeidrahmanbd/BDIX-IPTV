@@ -47,17 +47,32 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             "Marutam TV": "Indian Entertainment",
             "Namma Bangalore": "Indian Entertainment",
             "Network Payyanur": "Indian Entertainment",
-            "Vision": "Indian Entertainment",
             "Mango": "Indian Entertainment",
-            "Mahua Play": "Indian Entertainment",
+            "Mahua Play": "Indian Movies",
             "Mahaa Max": "Indian Entertainment",
             "Swantham": "Indian Entertainment",
             "Express Entertainment": "Pakistani",
+            "ATN Bangla UK": "Bangladesh",
+            "NTV Europe": "Bangladesh",
+            "Iqra Bangla": "Religious",
+            "Kerala Vision": "Indian Entertainment",
         }
         for name, group in expected.items():
             rows = self.primary_rows(name)
             self.assertEqual(len(rows), 1, f"{name}: expected one primary row")
             self.assertEqual(rows[0]["attrs"].get("group-title"), group, name)
+
+    def test_inactive_vision_identity_stays_in_review(self):
+        rows = [e for e in self.rows("Vision")
+                if e["attrs"].get("tvg-id") == "Vision.in@SD"]
+        self.assertTrue(rows)
+        self.assertTrue(all(e["attrs"].get("group-title") == "Review" for e in rows))
+        self.assertEqual(len(self.primary_rows("Vision")), 0)
+
+    def test_queue_groups_do_not_carry_primary_channel_numbers(self):
+        for entry in self.entries:
+            if entry["attrs"].get("group-title") in QUEUE_GROUPS:
+                self.assertFalse(entry["attrs"].get("tvg-chno"), entry["name"])
 
     def test_suriyan_tv_has_one_movie_primary_and_a_backup_alternate(self):
         primary = self.primary_rows("Suriyan TV")
