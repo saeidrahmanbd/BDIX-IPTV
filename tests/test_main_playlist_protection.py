@@ -382,6 +382,46 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             [("Review", "A", "https://direct.example/a.m3u8", "", "a.bd")],
         )
 
+    def test_blank_primary_numbers_can_be_filled_sequentially_after_existing_max(self):
+        before = [
+            ("Bangladesh", "A", "https://a", "1", "a.bd"),
+            ("Bangladesh", "B", "https://b", "8", "b.bd"),
+            ("Indian Movies", "C", "https://c", "", "c.in"),
+            ("Indian Music", "D", "https://d", "", "d.in"),
+            ("Backup", "B alternate", "https://b-alt", "", "b.bd"),
+        ]
+        after = [
+            ("Bangladesh", "A", "https://a", "1", "a.bd"),
+            ("Bangladesh", "B", "https://b", "8", "b.bd"),
+            ("Indian Movies", "C", "https://c", "9", "c.in"),
+            ("Indian Music", "D", "https://d", "10", "d.in"),
+            ("Backup", "B alternate", "https://b-alt", "", "b.bd"),
+        ]
+        self.run_guard(before, after)
+
+    def test_blank_primary_number_fill_must_be_sequential_and_after_existing_max(self):
+        before = [
+            ("Bangladesh", "A", "https://a", "8", "a.bd"),
+            ("Indian Movies", "B", "https://b", "", "b.in"),
+            ("Indian Music", "C", "https://c", "", "c.in"),
+        ]
+        self.assert_guard_blocks(
+            before,
+            [
+                ("Bangladesh", "A", "https://a", "8", "a.bd"),
+                ("Indian Movies", "B", "https://b", "10", "b.in"),
+                ("Indian Music", "C", "https://c", "9", "c.in"),
+            ],
+        )
+        self.assert_guard_blocks(
+            before,
+            [
+                ("Bangladesh", "A", "https://a", "8", "a.bd"),
+                ("Indian Movies", "B", "https://b", "7", "b.in"),
+                ("Indian Music", "C", "https://c", "9", "c.in"),
+            ],
+        )
+
     def test_owner_curated_existing_group_and_number_are_immutable(self):
         before = [
             ("Backup", "A alternate", "https://a", "501", "a.bd"),
