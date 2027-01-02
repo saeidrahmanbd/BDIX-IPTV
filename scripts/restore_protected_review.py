@@ -1305,3 +1305,14 @@ AUTHORIZED_BACKUP_MIGRATIONS.update({
 AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "rupashibanglatv": "Backup",
 })
+
+# Indian-origin kids channels are quarantined under the user's standing channel policy.
+AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.update({
+    "discoverykids": ("https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8", "Kids"),
+    "disneychannel": ("http://212.5.144.156:8080/disney/index.m3u8", "Kids"),
+    "epickids": ("https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8", "Kids"),
+    "greengoldtv": ("https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8", "Kids"),
+    "pogo": ("https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8", "Kids"),
+    "sonyyay": ("https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8", "Kids"),
+    "thejunglebook": ("https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8", "Kids"),
+})
