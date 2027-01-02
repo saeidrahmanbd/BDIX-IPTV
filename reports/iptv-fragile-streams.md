@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2027-01-02T08:44:36+00:00**
-IPTV-Playlist.m3u SHA-256: **f4be7c4e93b2d905a7b44571c83efeed6915fa6f298d90ef1f4ce6c9b1f7ef44**
+Generated: **2027-01-02T09:25:43+00:00**
+IPTV-Playlist.m3u SHA-256: **622bb7cdcd6c288851a54768dd1dc751fd3377d0277aad5cf49de97a63c7064f**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 

@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2027-01-02T08:44:46+00:00**
+Generated: **2027-01-02T09:25:55+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **f4be7c4e93b2d905a7b44571c83efeed6915fa6f298d90ef1f4ce6c9b1f7ef44**
-- International-Playlist.m3u SHA-256: **2ecb45f76478d8274ee2e13f5126b05b8ef2cb4dd8800152ffd6cf1b77969b62**
+- IPTV-Playlist.m3u SHA-256: **622bb7cdcd6c288851a54768dd1dc751fd3377d0277aad5cf49de97a63c7064f**
+- International-Playlist.m3u SHA-256: **3a574a050bfe0b27a5f6fd8a95e97b9e3ae6c5c2145d8f7d9892a53c98122efc**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 75 | 0 | 1576 |
+| IPTV-Playlist.m3u | 0 | 75 | 0 | 1579 |
 | International-Playlist.m3u | 0 | 844 | 5 | 3311 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4887**
+- Logos needing attribution review: **4890**
 - Unofficial fallback logos: **5**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4887 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4890 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|

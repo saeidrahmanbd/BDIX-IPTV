@@ -1,14 +1,14 @@
 # Pre-Publish Safety Gate
 
-Generated: **2027-01-02T08:43:45+00:00**
-Source playlist SHA-256: **f4be7c4e93b2d905a7b44571c83efeed6915fa6f298d90ef1f4ce6c9b1f7ef44**
+Generated: **2027-01-02T09:24:51+00:00**
+Source playlist SHA-256: **622bb7cdcd6c288851a54768dd1dc751fd3377d0277aad5cf49de97a63c7064f**
 
 Status: **PASS**
 
-- Current entries: **1651**
+- Current entries: **1654**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
-- Primary streams intentionally removed by known-bad or Indian genre policy: **1**
+- Primary streams intentionally removed by known-bad or Indian genre policy: **0**
 - Primary streams quarantined: **2**
 - Review entries reclassified: **0**
 - Review entries promoted: **0**
@@ -27,15 +27,15 @@ Status: **PASS**
 - Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **0**
+- Entries missing tvg-language: **3**
 - Raw resolution/geoblock name tags: **0**
 - Missing logos in active groups: **0**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **3**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **1**
+- Entries removed this run: **7**
 - Entries modified this run: **5**
 
 ## Protected-queue policy
@@ -57,13 +57,15 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-No outstanding metadata or discovery warnings.
+- entries missing tvg-language: 3
 
 ## Review-queue logo gaps
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-None.
+- **SRK TV**
+- **Steelbird Music ᴴᴰ**
+- **TLC**
 
 ## Metadata conflicts
 

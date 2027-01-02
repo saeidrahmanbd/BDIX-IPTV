@@ -1,29 +1,29 @@
 # IPTV Playlist Audit
-Generated: **2027-01-02T08:43:43.692908+00:00**
-Source playlist SHA-256: **f4be7c4e93b2d905a7b44571c83efeed6915fa6f298d90ef1f4ce6c9b1f7ef44**
+Generated: **2027-01-02T09:24:49.895209+00:00**
+Source playlist SHA-256: **622bb7cdcd6c288851a54768dd1dc751fd3377d0277aad5cf49de97a63c7064f**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1651**
-- Unique channel IDs: **993**
+- Playlist entries: **1654**
+- Unique channel IDs: **994**
 - IDs with multiple streams: **305**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
-- Cross-queue same-ID name variants (review): **5**
-- Cross-queue normalized-name/different-ID groups (review): **7**
+- Cross-queue same-ID name variants (review): **6**
+- Cross-queue normalized-name/different-ID groups (review): **9**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **0**
-- Missing logos in review queues (review only): **0**
+- Missing logos in review queues (review only): **3**
 - External logo references (review only): **0**
-- Logo references checked: **1651**
+- Logo references checked: **1654**
 - Duplicate primary identities: **0**
-- Potential near-duplicate primary name groups (review only): **6**
+- Potential near-duplicate primary name groups (review only): **5**
 - Primary channel-number collisions: **0**
 - Primary channel-number sequence issues (review only): **100**
 - Primary entries missing channel numbers: **0**
@@ -68,8 +68,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 
 - Same ID custom.discoveryhd: Discovery [Review]; Discovery (International) [Documentaries]
 - Same ID nagoriktv.bd: Nagorik HD [Bangladesh]; Nagorik TV [Review]
-- Same ID sanandatv.in: Sananda [Indian Bangla]; Sananda [Review]; Sananda News [Review]
+- Same ID sanandatv.in: Sananda [Review]; Sananda News [Review]; Sananda TV [Backup]; Sananda TV [Indian Bangla]
 - Same ID starmovies.in@hd: Star Movies [Backup]; Star Movies [Indian Movies]; Star Movies HD [Review]
+- Same ID steelbirdmusic.in: Steelbird Music [Indian Music]; Steelbird Music ᴴᴰ [New Backups]
 - Same ID zeebangla.in@hd: Zee Bangla [Backup]; Zee Bangla [Indian Bangla]; Zee Bangla [Review]; Zee Bangla HD [Review]
 
 - Same normalized name: Bollywood [bollywood.ru@hd] (Review); Bollywood [bollywoodhd.in] (Indian Movies)
@@ -77,7 +78,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: ETV Beats [etvbeats.in] (Review); ETV Beats [etvbeats.in@hd] (Backup); ETV Beats [etvbeats.in@hd] (Indian Music)
 - Same normalized name: ETV Plus [etvplus.in@hd] (Backup); ETV Plus [etvplus.in@hd] (Indian Entertainment); ETV Plus [etvplus.in@sd] (Indian Entertainment)
 - Same normalized name: ON Sports [onsports.vn@hd] (Review); ON Sports+ [onsportsplus.vn@sd] (Review)
+- Same normalized name: SRK TV [srk.bd] (Backup); SRK TV [srk.bd] (Bangladesh); SRK TV [srktv.in] (New Backups)
 - Same normalized name: Time Television [timetelevision.bd] (Bangladesh); Time Television [timetelevision.us] (Review)
+- Same normalized name: TLC [custom.tlc] (Documentaries); TLC [tlc.in] (New Backups)
 - Same normalized name: Zee Bangla [zeebangla.in@hd] (Backup); Zee Bangla [zeebangla.in@hd] (Indian Bangla); Zee Bangla [zeebangla.in@hd] (Review); Zee Bangla [zeebangla.in@sd] (Review)
 
 ## Duplicate IDs
@@ -138,9 +141,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Amrita TV — Indian Entertainment — https://ddash74r36xqp.cloudfront.net/master.m3u8
 - Amrita TV — Backup — https://ddash74r36xqp.cloudfront.net/master_2000.m3u8
 - Amrita TV — Review — https://mumt07.tangotv.in/zHjX9OFlAMRITATV/index.m3u8
-### anandatv.bd (8 streams)
-- Ananda TV — Bangladesh — http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8
-- Ananda TV — Backup — https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
+### anandatv.bd (7 streams)
+- Ananda TV — Bangladesh — https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 - Ananda TV — Backup — https://vodcdn.bamboo-cloud.com/livehls/68ef86320630444b1f796875/master.m3u8
 - Ananda TV — Review — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 - Ananda TV — Review — https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
@@ -381,9 +383,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### custom.nicktoons (2 streams)
 - Nicktoons — Kids — http://41.205.93.154/NICKTOONS/index.m3u8
 - Nicktoons — Review — https://tvsen5.aynaott.com/nicktoons/index.m3u8
-### custom.sananda-tv (2 streams)
-- Sananda TV — Indian Bangla — http://115.187.41.216:8080/sanandatv.ts
-- Sananda TV — Backup — https://live.sanandatelevision.in/sananda/index.m3u8
 ### custom.setantasports2 (2 streams)
 - Setanta Sports 2 — Sports — http://ott.watch/stream/D3FX33QMIH1/235.m3u8
 - Setanta Sports 2 — Backup — http://85.117.61.84/setanta2/index.m3u8
@@ -1127,8 +1126,11 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### saitv.in@sd (2 streams)
 - Sai TV — Indian Entertainment — https://mumbai-edge.smartplaytv.in/SaiTV/index.m3u8
 - Sai TV — Backup — https://cdn.pishow.tv/ott/live/1235/master.m3u8
-### sanandatv.in (3 streams)
-- Sananda — Indian Bangla — http://115.187.41.216:8080/hls/sanandatv/index.m3u8
+### sanandatv.in (6 streams)
+- Sananda TV — Indian Bangla — http://115.187.41.216:8080/hls/sanandatv/index.m3u8
+- Sananda TV — Backup — https://live.sanandatelevision.in/sananda/index.m3u8
+- Sananda TV — Backup — http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8
+- Sananda TV — Backup — http://115.187.41.216:8080/sanandatv.ts
 - Sananda — Review — http://27.124.71.27/Sun_Bangla/index.m3u8
 - Sananda News — Review — https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8
 ### sanaplus.in@sd (3 streams)
@@ -1245,6 +1247,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### starplus.in (2 streams)
 - Star Plus — Indian Entertainment — https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 - Star Plus — Backup — http://38.96.178.205/STARPLUS/index.m3u8
+### steelbirdmusic.in (2 streams)
+- Steelbird Music — Indian Music — http://cdn25.live247stream.com/steelbirdmusic/tv/playlist.m3u8
+- Steelbird Music ᴴᴰ — New Backups — https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
 ### suriyantv.in@sd (2 streams)
 - Suriyan TV — Indian Movies — https://stream.ottlive.co.in/suriyantvtamil/index.m3u8
 - Suriyan TV — Backup — https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
@@ -1360,7 +1365,6 @@ None.
 - Apna Punjab TV (Canada) [apnapunjabtv.ca@sd] (Indian Entertainment); Apna Punjab TV (India) [apnapunjabtv.in@sd] (Indian Entertainment)
 - Discovery (Hungary) [discoverychannel.hu@sd] (Documentaries); Discovery (International) [custom.discoveryhd] (Documentaries)
 - Quran [custom.quran] (Religious); Quran TV [qurantv.iq] (Religious)
-- Sananda [sanandatv.in] (Indian Bangla); Sananda TV [custom.sananda-tv] (Indian Bangla)
 - Sony Entertainment [sony_entertainmaint_hd] (Indian Entertainment); Sony Entertainment TV [sonyentertainmenttv.in@hd] (Indian Entertainment)
 - Sport (Slovakia) [sport.sk@sd] (Sports); Sport TV [custom.sporttv] (Sports)
 
@@ -1372,7 +1376,7 @@ None.
 
 ## Primary Channel-Number Sequence (Review Only)
 
-- **Asian TV** — expected channel number a number above 1120, found 2
+- **Asian TV** — expected channel number a number above 1142, found 2
 - **Bangla TV** — expected channel number a number above 1123, found 7
 - **Bijoy TV** — expected channel number a number above 1124, found 9
 - **BTV National** — expected channel number a number above 1082, found 12
@@ -1390,7 +1394,7 @@ None.
 - **DD Bangla** — expected channel number a number above 1134, found 75
 - **Khushboo Bangla** — expected channel number a number above 133, found 81
 - **Ruposhi Bangla** — expected channel number a number above 930, found 88
-- **Sananda TV** — expected channel number a number above 1061, found 90
+- **Sonar Bangla** — expected channel number a number above 1061, found 93
 - **Star Jalsha** — expected channel number a number above 1004, found 95
 - **All Time Movies** — expected channel number a number above 256, found 101
 - **Asianet Movies** — expected channel number a number above 1051, found 105
@@ -1519,8 +1523,10 @@ None.
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-None.
-- missing: **0**
+- **SRK TV** [srktv.in]
+- **Steelbird Music ᴴᴰ** [steelbirdmusic.in]
+- **TLC** [tlc.in]
+- missing: **3**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

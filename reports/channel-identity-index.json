@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T08:44:36+00:00",
+  "generated": "2027-01-02T09:25:43+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -630,9 +630,9 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 8,
+      "streams": 7,
       "primary": 6,
-      "backup": 2
+      "backup": 1
     },
     "anandtv": {
       "names": [
@@ -3795,21 +3795,6 @@
       "streams": 1,
       "primary": 1,
       "backup": 0
-    },
-    "custom.sananda-tv": {
-      "names": [
-        "Sananda TV"
-      ],
-      "ids": [
-        "custom.sananda-tv"
-      ],
-      "groups": [
-        "Backup",
-        "Indian Bangla"
-      ],
-      "streams": 2,
-      "primary": 1,
-      "backup": 1
     },
     "custom.semillitastv": {
       "names": [
@@ -10969,18 +10954,20 @@
     "sanandatv": {
       "names": [
         "Sananda",
-        "Sananda News"
+        "Sananda News",
+        "Sananda TV"
       ],
       "ids": [
         "sanandatv.in"
       ],
       "groups": [
+        "Backup",
         "Indian Bangla",
         "Review"
       ],
-      "streams": 3,
+      "streams": 6,
       "primary": 3,
-      "backup": 0
+      "backup": 3
     },
     "sanaplus": {
       "names": [
@@ -11821,6 +11808,20 @@
       "primary": 1,
       "backup": 1
     },
+    "srktv": {
+      "names": [
+        "SRK TV"
+      ],
+      "ids": [
+        "srktv.in"
+      ],
+      "groups": [
+        "New Backups"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "starbharat": {
       "names": [
         "Star Bharat"
@@ -12095,16 +12096,18 @@
     },
     "steelbirdmusic": {
       "names": [
-        "Steelbird Music"
+        "Steelbird Music",
+        "Steelbird Music ᴴᴰ"
       ],
       "ids": [
         "steelbirdmusic.in"
       ],
       "groups": [
-        "Indian Music"
+        "Indian Music",
+        "New Backups"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "stingraydjazz": {
@@ -12731,6 +12734,20 @@
       ],
       "groups": [
         "Kids"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "tlc": {
+      "names": [
+        "TLC"
+      ],
+      "ids": [
+        "tlc.in"
+      ],
+      "groups": [
+        "New Backups"
       ],
       "streams": 1,
       "primary": 1,
