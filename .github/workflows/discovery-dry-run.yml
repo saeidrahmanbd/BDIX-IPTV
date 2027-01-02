@@ -1,0 +1,93 @@
+name: IPTV Discovery Dry Run
+
+# Read-only trial of discovery and stream verification. Publishes nothing.
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/discover_bd_in_new_queues.py'
+      - 'scripts/validate_discovery_run.py'
+      - 'scripts/bd_alternative_research.py'
+      - 'scripts/stream_status.py'
+      - 'scripts/allowlist_audit.py'
+      - 'config/bd-official-sources.csv'
+      - 'docs/BD-MANUAL-STREAM-TESTING.md'
+      - '.github/workflows/discovery-dry-run.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dry_run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Restore the permanent group registry in this throwaway copy only
+        run: |
+          python - <<'PY'
+          import json, re
+          from pathlib import Path
+          p = Path("IPTV-Playlist.m3u")
+          groups = json.loads(Path("config/iptv-group-order.json").read_text())["groups"]
+          line = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(groups)
+          p.write_text(re.sub(r"^#PLAYLIST-STUDIO-CATEGORIES:.*$", lambda _: line, p.read_text(encoding="utf-8-sig"), flags=re.M), encoding="utf-8")
+          PY
+      - name: Discover
+        env:
+          IPTV_DISCOVERY_BASELINE: /tmp/baseline.m3u
+        run: python scripts/run_bd_discovery_with_policy.py
+      - name: Verify
+        env:
+          IPTV_DISCOVERY_CHECK_MEDIA: '1'
+          IPTV_DISCOVERY_REVIEW_FILE: reports/discovery-review-candidates.m3u
+        run: python scripts/validate_discovery_run.py probe IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/baseline.m3u iptv
+      - name: Report
+        run: |
+          python scripts/discovery_bd_coverage.py IPTV-Playlist.m3u >> reports/iptv-channel-discovery.md
+          sed -n '/^- New channels:/,/^## Rejection/p' reports/iptv-channel-discovery.md
+          grep -E 'channel is prohibited|not independently|credentials|duplicate|probe limit' reports/iptv-channel-discovery.md | head -30
+          sed -n '/^## Stream verification/,$p' reports/iptv-channel-discovery.md
+          echo "Review file rows: $(grep -c '^#EXTINF' reports/discovery-review-candidates.m3u) (Bangladesh: $(grep -c 'BD unverified' reports/discovery-review-candidates.m3u))"
+          echo '=== VERIFIED QUEUE ROWS ==='
+          grep -A1 -E 'group-title="New (Channels|Backups)"' IPTV-Playlist.m3u | grep '^#EXTINF' | sed -E 's/.*group-title="([^"]*)",/\1 | /' || true
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: discovery-dry-run
+          path: |
+            reports/iptv-channel-discovery.md
+            IPTV-Playlist.m3u
+            reports/discovery-review-candidates.m3u
+          retention-days: 14
+
+  bangladesh_research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Research Bangladesh alternates
+        env:
+          PYTHONPATH: scripts
+        run: python scripts/bd_alternative_research.py config/bd-research-input.m3u /tmp/research
+      - name: Add the allowlist audit and test procedure
+        env:
+          PYTHONPATH: scripts
+        run: |
+          python scripts/allowlist_audit.py /tmp/research/allowlist
+          cp docs/BD-MANUAL-STREAM-TESTING.md config/bd-official-sources.csv /tmp/research/
+      - name: Print the research files into the log
+        run: |
+          echo BEGIN-FILES; tar -C /tmp/research -cz . | base64 -w 200; echo END-FILES
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bangladesh-research
+          path: /tmp/research
+          retention-days: 14

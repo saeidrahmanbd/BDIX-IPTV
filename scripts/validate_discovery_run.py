@@ -21,6 +21,8 @@ import discover_bd_in_new_queues as bd_discovery
 import international_group_order as international_group_order
 import iptv_group_order as iptv_group_order
 from stream_url_identity import stream_url_key
+import discovery_state
+import stream_status
 
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 LOGOS = Path("logos")
@@ -642,6 +644,48 @@ def insert_review_hold_blocks(lines, review_hold_blocks):
     return lines[:insert_at] + additions + lines[insert_at:]
 
 
+def check_hls_media(url, fetch=None):
+    """Confirm an address leads to plausible live media, following variants."""
+    wrapped = (lambda target, headers: fetch(target)) if fetch else stream_status._get
+    status, reason = stream_status.inspect(url, fetch=wrapped)
+    return ("verified" if status == "VERIFIED_LIVE" else "unknown"), reason
+
+
+def probe_new_iptv_url(url):
+    expires = stream_status.expiry_time(url)
+    if expires and expires <= time.time():
+        return "unknown", "the expiry time in the address has passed"
+    status, reason = probe_url(url)
+    if status == "verified" and reason == "HLS playlist response":
+        return check_hls_media(url)
+    return status, reason
+
+
+def write_review_file(path, header, entries, held):
+    """Unverified candidates for manual checking; never part of a playlist.
+
+    Alternates of a curated primary take its tvg-id so a player shows its EPG.
+    """
+    skip = {"new channels", "new backup", "new backups", "backup", "backups", "review"}
+    ids = {}
+    for e in entries:
+        if e["group"].casefold() not in skip and e["attrs"].get("tvg-id"):
+            for key in bd_discovery.channel_identity_keys(e["attrs"], e["name"]):
+                if key.startswith("name:"):
+                    ids.setdefault(key, e["attrs"]["tvg-id"])
+    rows = [header]
+    held = sorted(held, key=lambda item: (item[0]["attrs"].get("tvg-country") != "BD", item[0]["name"].casefold()))
+    for e, reason in held:
+        keys = bd_discovery.channel_identity_keys(e["attrs"], e["name"])
+        tvg_id = next((ids[k] for k in sorted(keys) if k in ids), e["attrs"].get("tvg-id", ""))
+        country = e["attrs"].get("tvg-country", "??")
+        why = re.sub(r"\s+", " ", reason).replace('"', "'")
+        rows.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{e["name"]}" group-title="{country} unverified" x-reason="{why}",{e["name"]}')
+        rows.extend(l for l in e["block"][1:-1] if l.startswith("#EXTVLCOPT:"))
+        rows.append(e["url"])
+    Path(path).write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+
 def promote_verified_candidates(entries, verified_starts, inconclusive_starts, update_lines, removed_starts=None):
     """Deprecated compatibility shim; production discovery never promotes queue rows."""
     return []
@@ -738,10 +782,22 @@ def probe_mode(playlist, report, baseline, mode):
     verified_starts = set()
     inconclusive_starts = set()
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
-        futures = {pool.submit(probe_url, e["url"]): e for e in probe_targets}
+        check_media = mode == "iptv" and os.environ.get("IPTV_DISCOVERY_CHECK_MEDIA") == "1"
+        probe = probe_new_iptv_url if check_media else probe_url
+        futures = {pool.submit(probe, e["url"]): e for e in probe_targets}
         for future in concurrent.futures.as_completed(futures):
             e = futures[future]
             results[e["start"]] = future.result()
+    if mode == "iptv":
+        discovery_state.record_dead(
+            stream_url_key(e["url"]) for e in probe_targets if results[e["start"]][0] == "dead")
+
+    review_path = os.environ.get("IPTV_DISCOVERY_REVIEW_FILE", "").strip()
+    if review_path and mode == "iptv":
+        header = next((l for l in lines if l.startswith("#EXTM3U")), "#EXTM3U")
+        held = [(e, results[e["start"]][1]) for e in probe_targets if results[e["start"]][0] == "unknown"]
+        write_review_file(review_path, header, entries, held)
+
     for e in probe_targets:
         status, reason = results[e["start"]]
         counts[f"stream status: {status}"] += 1
