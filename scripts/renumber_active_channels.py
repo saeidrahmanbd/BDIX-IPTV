@@ -193,11 +193,27 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("playlist", nargs="?", default="IPTV-Playlist.m3u")
     parser.add_argument("--check", action="store_true", help="fail if the playlist is not already canonical")
+    parser.add_argument(
+        "--fill-missing-only",
+        action="store_true",
+        help="fill blank primary channel numbers after the current maximum without changing existing values, order, groups or URLs",
+    )
     args = parser.parse_args()
+    if args.check and args.fill_missing_only:
+        parser.error("--check cannot be combined with --fill-missing-only")
     path = Path(args.playlist)
     if not path.is_file():
         raise SystemExit(f"Playlist not found: {path}")
     before = path.read_text(encoding="utf-8-sig")
+    if args.fill_missing_only:
+        after, count = fill_missing_primary_numbers_preserving_order(before)
+        if after != before:
+            path.write_text(after, encoding="utf-8", newline="")
+        print(
+            f"Blank primary channel numbers filled: {count}; "
+            "existing assigned numbers, row order, groups and stream URLs preserved."
+        )
+        return 0
     after, count = normalize_playlist_text(before)
     if args.check:
         if after != before:
