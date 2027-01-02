@@ -161,6 +161,33 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
     def test_permanently_removed_dd_bharati_is_not_published(self):
         self.assertEqual(self.rows("DD Bharati"), [])
 
+    def test_all_permanent_ban_identities_are_absent_from_published_playlist(self):
+        banned_ids = {
+            "nepal1.in", "jaihindtv.in", "4sidestv.in", "ddindia.in",
+            "globalpunjab.in", "jantv.in", "kaumudytv.in", "nandighoshatv.in",
+            "odishatv.in", "raftaarmedia.in", "taazatv.in", "tamilantv.in",
+            "tehzeebtv.in", "nkrtvkannada.in", "ayushtv.in", "vcv.in",
+            "kcltv.in", "jeevantv.in", "sirikannadaalltime.in", "pankh.in",
+            "starnet.in", "uniquetv.in", "subintv.in", "tvbricsenglish.in",
+            "meialaitv.in", "makkaltv.in", "madhimugamtv.in", "banglajagotv.in",
+            "ddbharati.in", "foodfood.in", "xxtremejobshindi.in", "powerturktv.tr",
+            "cvrhealth.in", "voktatv.bd", "nmmediachannelhd.in", "zodiaktv.in",
+        }
+        found = []
+        for entry in self.entries:
+            for key in ("tvg-id", "channel-id"):
+                identity = entry["attrs"].get(key, "").casefold().split("@", 1)[0]
+                if identity in banned_ids:
+                    found.append((entry["name"], key, identity))
+        self.assertEqual(found, [])
+
+    def test_all_published_logos_are_local_png_assets(self):
+        for entry in self.entries:
+            logo = entry["attrs"].get("tvg-logo", "")
+            self.assertIn("raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/", logo,
+                          entry["name"])
+            self.assertTrue(logo.lower().split("?", 1)[0].endswith(".png"), entry["name"])
+
     def test_repaired_music_logo_references_are_repository_local(self):
         for name in ("Totalmusic 2000s", "Steelbird Music"):
             rows = self.rows(name)
