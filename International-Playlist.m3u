@@ -1598,8 +1598,6 @@ https://fta.ektv.in/live/580/master.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8
 #EXTINF:-1 tvg-id="DDHimachalPradesh.in@SD" tvg-language="hin" channel-id="DDHimachalPradesh.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-himachal-pradesh.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="DD Himachal Pradesh",DD Himachal Pradesh
 https://fta.ektv.in/live/575/master.m3u8
-#EXTINF:-1 tvg-id="DDIndia.in@SD" tvg-language="eng" channel-id="DDIndia.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-india.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="DD India",DD India
-https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
 #EXTINF:-1 tvg-id="DDJharkhand.in@SD" channel-id="DDJharkhand.in@SD" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-jharkhand.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="DD Jharkhand",DD Jharkhand
 https://cdn.pishow.tv/ott/live/1617/master.m3u8
 #EXTINF:-1 tvg-id="DDJharkhand.in@SD" tvg-language="hin" channel-id="DDJharkhand.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-jharkhand.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="DD Jharkhand",DD Jharkhand
@@ -1692,14 +1690,14 @@ https://livestream.unlimitedcdn.com/agm-dc/desi-channel/tracks-v1a1/mono.m3u8
 https://live.skystream.in/live/drishya5060/index.m3u8
 #EXTINF:-1 tvg-id="DrisyaTV.in@SD" channel-id="DrisyaTV.in@SD" tvg-language="mal" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/drisya-tv-5223fe671a054e0ca930.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Drisya TV",Drisya TV
 https://live.skystream.in/live/drishyakarunagapally/index.m3u8
+#EXTINF:-1 tvg-id="E24.in@SD" tvg-language="hin" channel-id="E24.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/e-24-cefaa5c6b8.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="E 24",E 24
+https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
 #EXTINF:-1 tvg-id="E24.in" channel-id="E24.in" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/e24.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="E24",E24
 http://103.175.73.12:8080/live/159/159_0.m3u8
 #EXTINF:-1 tvg-id="E24.in" channel-id="E24.in" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/e24.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="E24",E24
 https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
 #EXTINF:-1 tvg-id="E24.in" tvg-language="hin" channel-id="E24.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/e24.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="E24",E24
 https://fta.ektv.in/live/159/master.m3u8
-#EXTINF:-1 tvg-id="E24.in@SD" tvg-language="hin" channel-id="E24.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/e-24-cefaa5c6b8.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="E 24",E 24
-https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
 #EXTINF:-1 tvg-id="EkamraBharatOdia.in@SD" channel-id="EkamraBharatOdia.in@SD" tvg-language="ori" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekamra-bharat-odia.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Ekamra Bharat Odia",Ekamra Bharat Odia
 https://live.ekamraott.com/bharat/bharat/index.m3u8
 #EXTINF:-1 tvg-id="EpicBharat.in@SD" channel-id="EpicBharat.in@SD" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/epic-bharat.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Epic Bharat",Epic Bharat
@@ -1808,6 +1806,8 @@ https://mumt03.tangotv.in/Dsly5z3HKAPPATV/index.m3u8
 https://live.skystream.in/live/kasaragodvsn/index.m3u8
 #EXTINF:-1 tvg-id="KaumudyTV.in@SD" tvg-language="hin" channel-id="KaumudyTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kaumudy-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Kaumudy TV",Kaumudy TV
 https://oqgdrkxby4rm-hls-live.5centscdn.com/kaumudytv/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="KCLTV.in@SD" tvg-name="KCL TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kcl-tv.png" channel-id="KCLTV.in@SD" tvg-country="IN" tvg-language="kan" group-title="Indian Entertainment",KCL TV
+https://kcltv.livebox.co.in/kclhls/live.m3u8
 #EXTINF:-1 tvg-id="KCM.sg@India" tvg-language="eng" channel-id="KCM.sg@India" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kcm-india-14b4e9cf80.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="KCM India",KCM India
 https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="KCNKasargod.in@SD" channel-id="KCNKasargod.in@SD" tvg-language="mal" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kcn-kasargod-32b58ffed02e7a179d50.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="KCN Kasargod",KCN Kasargod
@@ -7466,8 +7466,6 @@ http://45.171.64.30:6060/play/a039/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8
 #EXTINF:-1 tvg-id="DarshanaTV.in@SD" tvg-language="mal" channel-id="DarshanaTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/darshana-tv.png" tvg-country="IN" group-title="Backup" tvg-name="Darshana TV",Darshana TV
 https://mumt04.tangotv.in/m18aqlK4DARSHANATV/index.m3u8
-#EXTINF:-1 tvg-id="DDIndia.in@SD" channel-id="DDIndia.in@SD" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-india.png" tvg-country="IN" group-title="Backup" tvg-name="DD India",DD India
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-language="spa" channel-id="DePeliculaLatinAmerica.mx@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/de-pelicula-latin-america-9ce9ae4238.png" tvg-country="MX" group-title="Backup" tvg-name="De Pelicula Latin America",De Pelicula Latin America
 http://45.186.254.75:8000/play/a03m/index.m3u8
 #EXTINF:-1 tvg-id="custom.dom-kino-ru-movie" tvg-language="rus" channel-id="custom.dom-kino-ru-movie" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dom-kino-576p.png" tvg-country="RU" group-title="Backup" tvg-name="Dom kino",Dom kino
