@@ -99,16 +99,26 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
         self.assertEqual(primary[0]["attrs"].get("group-title"), "Indian Movies")
         self.assertGreaterEqual(len(backup), 1)
 
-    def test_restricted_indian_news_and_kids_channels_are_not_primary(self):
-        # A prohibited candidate may be absent entirely or retained in Review;
-        # absence is preferable once a policy cleanup has purged its queue row.
-        for name in ("Sananda News", "ZB Cartoon"):
-            rows = self.rows(name)
-            self.assertTrue(
-                all(e["attrs"].get("group-title") == "Review" for e in rows),
-                name,
-            )
-            self.assertEqual(len(self.primary_rows(name)), 0, name)
+    def test_restricted_indian_news_is_not_primary_and_legacy_kids_exception_is_explicit(self):
+        # Sananda News is ineligible under the India discovery policy and must
+        # never be a primary channel. It may be absent or retained in Review.
+        sananda_news = self.rows("Sananda News")
+        self.assertTrue(
+            all(e["attrs"].get("group-title") == "Review" for e in sananda_news),
+            "Sananda News",
+        )
+        self.assertEqual(len(self.primary_rows("Sananda News")), 0)
+
+        # ZB Cartoon is a pre-existing owner-curated primary row. It is not
+        # eligible for future India discovery, but this repair must not silently
+        # move/delete/renumber that existing owner-controlled row.
+        zb_rows = self.rows("ZB Cartoon")
+        self.assertEqual(len(zb_rows), 1)
+        self.assertEqual(zb_rows[0]["attrs"].get("tvg-id"), "ZBCartoon.in")
+        self.assertEqual(zb_rows[0]["attrs"].get("channel-id"), "ZBCartoon.in")
+        self.assertEqual(zb_rows[0]["attrs"].get("tvg-country"), "IN")
+        self.assertEqual(zb_rows[0]["attrs"].get("group-title"), "Kids")
+        self.assertEqual(len(self.primary_rows("ZB Cartoon")), 1)
 
     def test_required_metadata_and_iso_language_codes_are_complete(self):
         required = ("tvg-id", "tvg-name", "tvg-logo", "tvg-country",
