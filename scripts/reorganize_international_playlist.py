@@ -645,10 +645,21 @@ def find_primary_match(row, by_name, by_id, ambiguous_ids):
     channel_id = (row.get("a", {}).get("tvg-id") or row.get("a", {}).get("channel-id") or "").strip().casefold()
     if channel_id and channel_id in ambiguous_ids:
         return None
+    name_match = by_name.get((row.get("country"), row.get("key")))
+    if name_match:
+        return name_match
     id_match = by_id.get(channel_id) if channel_id else None
-    if id_match and id_match.get("country") != row.get("country"):
-        id_match = None
-    return by_name.get((row.get("country"), row.get("key"))) or id_match
+    if id_match:
+        # A stable, unique provider ID plus the same normalized channel name
+        # is stronger identity evidence than inconsistent country metadata.
+        # Keep that alternate in Backup; the primary's country remains
+        # authoritative. Never use a cross-country ID match when names differ.
+        if (
+            id_match.get("country") == row.get("country")
+            or id_match.get("key") == row.get("key")
+        ):
+            return id_match
+    return None
 
 
 def retain_matching_backup_alternate(row, primary):

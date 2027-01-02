@@ -778,8 +778,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             output = playlist.read_text(encoding="utf-8")
             self.assertNotIn("Fresh Candidate", output)
             self.assertIn('tvg-name="Old Queue Row"', output)
-            self.assertEqual(probe.call_count, 2)
-            logo_repair.assert_called_once()
+            self.assertEqual(probe.call_count, 1)
+            logo_repair.assert_not_called()
             self.assertIn("inconclusive candidates excluded from discovery queues: 1", report.read_text(encoding="utf-8").casefold())
 
     def test_final_iptv_validation_ignores_country_logo_and_preexisting_playlist_duplicates(self):
@@ -888,7 +888,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Out-of-scope queue row: BTL TV", final_report)
             self.assertIn("explicit country NL is outside Bangladesh/India", final_report)
 
-    def test_legacy_inconclusive_new_channel_queue_row_is_removed_on_recheck(self):
+    def test_legacy_inconclusive_new_channel_queue_row_is_preserved_without_reprobe(self):
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -906,10 +906,11 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist.write_text(prefix + legacy, encoding="utf-8")
             baseline.write_text(prefix + legacy, encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
-            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
+            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")) as probe:
                 validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
-            self.assertNotIn("Legacy TV", playlist.read_text(encoding="utf-8"))
-            self.assertIn("playback was not verified", report.read_text(encoding="utf-8").casefold())
+            self.assertIn("Legacy TV", playlist.read_text(encoding="utf-8"))
+            probe.assert_not_called()
+            self.assertNotIn("playback was not verified", report.read_text(encoding="utf-8").casefold())
 
     def test_iptv_inconclusive_orphan_backup_is_excluded_never_review_and_owner_rows_are_unchanged(self):
         import json

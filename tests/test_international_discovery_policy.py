@@ -431,6 +431,18 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(result["keep_logo"], "logos/espn.png")
         self.assertEqual(result["url"], "https://backup.example/espn.m3u8")
 
+    def test_exact_provider_id_and_same_name_match_primary_across_country_metadata_mismatch(self):
+        primary = {
+            "country": "US", "key": "dhe", "group": "United States",
+            "a": {"tvg-id": "DHE.us@SD"},
+        }
+        alternate = {
+            "country": "ZZ", "key": "dhe", "group": "Backup",
+            "a": {"tvg-id": "DHE.us@SD"},
+        }
+        by_name, by_id, ambiguous_ids = reorg.build_primary_identity_indexes([primary])
+        self.assertIs(reorg.find_primary_match(alternate, by_name, by_id, ambiguous_ids), primary)
+
     def test_indian_news_is_quarantined_even_inside_curated_indian_bangla_group(self):
         attrs = {
             "group-title": "Indian Bangla",

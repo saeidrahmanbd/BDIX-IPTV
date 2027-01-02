@@ -682,17 +682,27 @@ def probe_mode(playlist, report, baseline, mode):
 
     baseline_urls = {stream_url_key(e["url"]) for e in before_entries}
     queues = {"new channels", "new backup", "new backups"}
-    # Re-probe every mutable discovery-queue row, including legacy rows from
-    # the baseline, plus any newly introduced row. New Channels/New Backups are
-    # mutable intake queues (unlike owner-curated primary, Backup and Review
-    # rows), so an inconclusive legacy stream must be removed rather than
-    # grandfathered into the queue indefinitely.
+    # Probe only rows introduced by this run. Existing New Channels/New Backups
+    # entries are owner-curated manual-review history: a transient 403, timeout or
+    # provider-side outage must not silently erase a pre-existing candidate.
+    # Baseline queue rows that were reclassified by an earlier step are also
+    # recognized by URL occurrence and excluded from this run's probe targets.
     baseline_url_counts = Counter(stream_url_key(e["url"]) for e in before_entries)
+    baseline_queue_url_counts = Counter(
+        stream_url_key(e["url"])
+        for e in before_entries
+        if (e.get("group") or "").strip().casefold() in queues
+    )
     consumed_urls = Counter()
+    consumed_queue_urls = Counter()
     targets = []
     for entry in entries:
         key = stream_url_key(entry["url"])
-        if (entry.get("group") or "").strip().casefold() in queues:
+        group = (entry.get("group") or "").strip().casefold()
+        if group in queues:
+            if consumed_queue_urls[key] < baseline_queue_url_counts[key]:
+                consumed_queue_urls[key] += 1
+                continue
             targets.append(entry)
         elif consumed_urls[key] < baseline_url_counts[key]:
             consumed_urls[key] += 1
