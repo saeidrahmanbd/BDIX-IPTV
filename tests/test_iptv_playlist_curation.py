@@ -128,7 +128,7 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             name = entry["attrs"]["tvg-name"].casefold()
             if name in official:
                 continue
-            self.assertIsNone(re.search(r"\\s+(?:\\d{3,4}[pi]|fhd|uhd|hd|sd)$", name, re.I),
+            self.assertIsNone(re.search(r"\s+(?:\d{3,4}[pi]|fhd|uhd|hd|sd)$", name, re.I),
                               entry["name"])
 
     def test_enter10_backup_uses_the_primary_epg_identity(self):
