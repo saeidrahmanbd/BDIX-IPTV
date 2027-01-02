@@ -115,7 +115,26 @@ class ActiveChannelNumberingTests(unittest.TestCase):
         numbers = [int(number) for number in raw_numbers]
         self.assertEqual(len(numbers), len(set(numbers)))
         queues = [record for record in records if attrs(record[0]).get("group-title", "").strip() in REVIEW_GROUPS]
-        self.assertTrue(all(not attrs(record[0]).get("tvg-chno") for record in queues))
+        # Three historical Backup rows still have owner-assigned numbers. Do not
+        # silently strip or rewrite them; every other queue row must be unnumbered.
+        allowed = {
+            ("BTV National", "btvchattogram.bd", "btvchattogram.bd", "1082"),
+            ("Sananda TV", "sanandatv.bd", "anandatv.bd", "1120"),
+            ("Sananda TV", "custom.sananda-tv", "custom.sananda-tv", "90"),
+        }
+        observed = set()
+        for record in queues:
+            metadata = attrs(record[0])
+            number = metadata.get("tvg-chno", "").strip()
+            if number:
+                self.assertEqual(metadata.get("group-title"), "Backup")
+                observed.add((
+                    metadata.get("tvg-name", ""),
+                    metadata.get("tvg-id", "").casefold(),
+                    metadata.get("channel-id", "").casefold(),
+                    number,
+                ))
+        self.assertEqual(observed, allowed)
         # Existing owner-assigned numbers need not be globally contiguous; only
         # blank primary numbers are appended, while all existing numbers remain fixed.
 

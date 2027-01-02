@@ -151,6 +151,19 @@ class AutomationV2PolicyTests(unittest.TestCase):
         self.assertEqual(iptv["stream_failure_action"], "diagnostic_only")
         self.assertEqual(iptv["existing_rows"]["deletion"], "forbidden")
         self.assertEqual(iptv["existing_rows"]["url_replacement"], "forbidden")
+        self.assertEqual(iptv["existing_rows"]["channel_number"], "immutable")
+        number_fill = iptv["blank_primary_channel_number_fill"]
+        self.assertTrue(number_fill["enabled"])
+        self.assertEqual(number_fill["scope"], "existing_primary_rows_only")
+        self.assertEqual(number_fill["assignment"], "sequential_after_current_max")
+        self.assertEqual(number_fill["order"], "existing_playlist_row_order")
+        self.assertTrue(number_fill["existing_assigned_values_immutable"])
+        self.assertTrue(number_fill["group_title_immutable"])
+        self.assertTrue(number_fill["stream_urls_immutable"])
+        self.assertEqual(
+            number_fill["queue_groups_unnumbered"],
+            ["Backup", "Review", "New Channels", "New Backups"],
+        )
 
 if __name__ == "__main__":
     unittest.main()

@@ -20,6 +20,20 @@ def validate_policy(policy):
             errors.append(f"IPTV existing {field} must be immutable")
     if protected.get("deletion") != "forbidden" or protected.get("url_replacement") != "forbidden":
         errors.append("IPTV deletion and URL replacement must be forbidden")
+    number_fill = iptv.get("blank_primary_channel_number_fill", {})
+    if number_fill.get("enabled") is True:
+        if number_fill.get("scope") != "existing_primary_rows_only":
+            errors.append("IPTV blank-number fill must be limited to existing primary rows")
+        if number_fill.get("assignment") != "sequential_after_current_max":
+            errors.append("IPTV blank-number fill must start after the current maximum")
+        if number_fill.get("order") != "existing_playlist_row_order":
+            errors.append("IPTV blank-number fill must preserve existing row order")
+        if number_fill.get("existing_assigned_values_immutable") is not True:
+            errors.append("IPTV existing assigned channel numbers must remain immutable")
+        if number_fill.get("group_title_immutable") is not True or number_fill.get("stream_urls_immutable") is not True:
+            errors.append("IPTV blank-number fill must preserve groups and stream URLs")
+        if number_fill.get("queue_groups_unnumbered") != ["Backup", "Review", "New Channels", "New Backups"]:
+            errors.append("IPTV queue channel-number restrictions are invalid")
     if intl.get("owner") != "automation_controlled":
         errors.append("International playlist must remain automation-controlled")
     failure = intl.get("failure_policy", {})
