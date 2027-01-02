@@ -39,6 +39,7 @@ jobs:
       - name: Verify
         env:
           IPTV_DISCOVERY_CHECK_MEDIA: '1'
+          IPTV_DISCOVERY_REVIEW_FILE: reports/discovery-review-candidates.m3u
         run: python scripts/validate_discovery_run.py probe IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/baseline.m3u iptv
       - name: Report
         run: |
@@ -46,6 +47,7 @@ jobs:
           sed -n '/^- New channels:/,/^## Rejection/p' reports/iptv-channel-discovery.md
           grep -E 'channel is prohibited|not independently|credentials|duplicate|probe limit' reports/iptv-channel-discovery.md | head -30
           sed -n '/^## Stream verification/,$p' reports/iptv-channel-discovery.md
+          echo "Review file rows: $(grep -c '^#EXTINF' reports/discovery-review-candidates.m3u) (Bangladesh: $(grep -c 'BD unverified' reports/discovery-review-candidates.m3u))"
           echo '=== VERIFIED QUEUE ROWS ==='
           grep -A1 -E 'group-title="New (Channels|Backups)"' IPTV-Playlist.m3u | grep '^#EXTINF' | sed -E 's/.*group-title="([^"]*)",/\1 | /' || true
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -55,4 +57,5 @@ jobs:
           path: |
             reports/iptv-channel-discovery.md
             IPTV-Playlist.m3u
+            reports/discovery-review-candidates.m3u
           retention-days: 14

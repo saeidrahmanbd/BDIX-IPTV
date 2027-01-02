@@ -127,6 +127,7 @@ jobs:
       - name: Re-probe all discovery queue streams; exclude every unverified or inconclusive candidate
         env:
           IPTV_DISCOVERY_CHECK_MEDIA: '1'
+          IPTV_DISCOVERY_REVIEW_FILE: /tmp/discovery-review-candidates.m3u
         run: |
           python scripts/enforce_playlist_attribution.py IPTV-Playlist.m3u
           python scripts/validate_discovery_run.py probe IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/IPTV-Playlist.before.m3u iptv
@@ -192,6 +193,7 @@ jobs:
           path: |
             reports/iptv-channel-discovery.md
             reports/discovery-owner-protection-debug.json
+            /tmp/discovery-review-candidates.m3u
           if-no-files-found: warn
           retention-days: 14
   verify_outcome:

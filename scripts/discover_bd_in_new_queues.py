@@ -164,7 +164,9 @@ def discovery_baseline_text(original: str) -> str:
 
 
 def canonical_channel_name(value: str) -> str:
-    value = re.sub(r"\([^)]*\)|\[[^]]*\]", " ", str(value or ""))
+    # NFKD first so styled suffixes such as superscript "HD" are stripped too.
+    value = unicodedata.normalize("NFKD", str(value or ""))
+    value = re.sub(r"\([^)]*\)|\[[^]]*\]", " ", value)
     value = re.sub(r"\b(?:\d{3,4}p|uhd|fhd|hd|sd|4k|hdr)\b", " ", value, flags=re.IGNORECASE)
     value = unicodedata.normalize("NFKD", value).casefold()
     return re.sub(r"[^a-z0-9]+", " ", value).strip()
@@ -441,6 +443,10 @@ MAX_NEW_CHANNELS = 200
 MAX_NEW_BACKUPS = 800
 MAX_ALTERNATES_PER_NEW_CHANNEL = 5
 GENRE_PRIMARY_GROUPS = {"indian movies": "Movies", "indian music": "Music", "indian entertainment": "Entertainment"}
+
+
+GENERIC_NAMES = {"", "tv", "live", "live tv", "channel", "stream"}
+INDIAN_LIFESTYLE_NAMES = {"tlc"}
 
 
 def has_account_credentials(url: str) -> bool:
@@ -860,6 +866,10 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
         return None, forbidden
 
     resolved_country = channel_country(a, fallback_country)
+    if canonical_channel_name(name) in GENERIC_NAMES:
+        return None, "name does not identify a channel"
+    if resolved_country == "IN" and canonical_channel_name(name) in INDIAN_LIFESTYLE_NAMES:
+        return None, "Indian lifestyle channel is prohibited"
     # Diaspora status, South Asian language, Fashion and feed labels never
     # override country eligibility. Only channel-level country evidence counts.
     international_news = is_exceptional_international_news(a)

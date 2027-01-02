@@ -53,6 +53,26 @@ class Rejections(unittest.TestCase):
         self.assertIsNotNone(d.evaluate("Bangladesh", {"tvg-id": "X.bd"}, "X", url)[0])
 
 
+class Names(unittest.TestCase):
+    def test_styled_suffix_still_hits_hold_list(self):
+        self.assertEqual(d.canonical_channel_name("Steelbird Music \u1d34\u1d30"), "steelbird music")
+
+    def test_generic_name_rejected(self):
+        self.assertIsNone(d.evaluate("Bangladesh", {"tvg-id": "X.bd"}, "Tv", "https://h/a.m3u8")[0])
+
+
+class ReviewFile(unittest.TestCase):
+    def test_alternate_takes_primary_epg_id(self):
+        import tempfile
+        _, entries, _ = v.parse_playlist(
+            '#EXTM3U\n#EXTINF:-1 tvg-id="NTV.bd" group-title="Bangladesh",NTV\nhttps://h/a.m3u8\n'
+            '#EXTINF:-1 tvg-country="BD" group-title="New Backups",NTV\nhttps://h/b.m3u8\n')
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "r.m3u"
+            v.write_review_file(out, "#EXTM3U", entries, [(entries[1], "HTTP 403")])
+            self.assertIn('tvg-id="NTV.bd"', out.read_text())
+
+
 class MediaCheck(unittest.TestCase):
     def run_check(self, pages):
         def fetch(url):

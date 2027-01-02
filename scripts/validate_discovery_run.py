@@ -676,6 +676,31 @@ def probe_new_iptv_url(url):
     return status, reason
 
 
+def write_review_file(path, header, entries, held):
+    """Unverified candidates for manual checking; never part of a playlist.
+
+    Alternates of a curated primary take its tvg-id so a player shows its EPG.
+    """
+    skip = {"new channels", "new backup", "new backups", "backup", "backups", "review"}
+    ids = {}
+    for e in entries:
+        if e["group"].casefold() not in skip and e["attrs"].get("tvg-id"):
+            for key in bd_discovery.channel_identity_keys(e["attrs"], e["name"]):
+                if key.startswith("name:"):
+                    ids.setdefault(key, e["attrs"]["tvg-id"])
+    rows = [header]
+    held = sorted(held, key=lambda item: (item[0]["attrs"].get("tvg-country") != "BD", item[0]["name"].casefold()))
+    for e, reason in held:
+        keys = bd_discovery.channel_identity_keys(e["attrs"], e["name"])
+        tvg_id = next((ids[k] for k in sorted(keys) if k in ids), e["attrs"].get("tvg-id", ""))
+        country = e["attrs"].get("tvg-country", "??")
+        why = re.sub(r"\s+", " ", reason).replace('"', "'")
+        rows.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{e["name"]}" group-title="{country} unverified" x-reason="{why}",{e["name"]}')
+        rows.extend(l for l in e["block"][1:-1] if l.startswith("#EXTVLCOPT:"))
+        rows.append(e["url"])
+    Path(path).write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+
 def promote_verified_candidates(entries, verified_starts, inconclusive_starts, update_lines, removed_starts=None):
     """Deprecated compatibility shim; production discovery never promotes queue rows."""
     return []
@@ -778,6 +803,12 @@ def probe_mode(playlist, report, baseline, mode):
         for future in concurrent.futures.as_completed(futures):
             e = futures[future]
             results[e["start"]] = future.result()
+    review_path = os.environ.get("IPTV_DISCOVERY_REVIEW_FILE", "").strip()
+    if review_path and mode == "iptv":
+        header = next((l for l in lines if l.startswith("#EXTM3U")), "#EXTM3U")
+        held = [(e, results[e["start"]][1]) for e in probe_targets if results[e["start"]][0] == "unknown"]
+        write_review_file(review_path, header, entries, held)
+
     for e in probe_targets:
         status, reason = results[e["start"]]
         counts[f"stream status: {status}"] += 1
