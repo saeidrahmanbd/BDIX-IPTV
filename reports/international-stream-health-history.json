@@ -865,10 +865,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2027-01-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2026-11-18",
-      "last_ok_date": "2027-01-01",
+      "last_ok_date": "2027-01-02",
       "consecutive_inconclusive": 0
     },
     "8554ed0a7300d22c91ad6d4f3f97f3e87c1bbec90a42321bf59d8d64accc125e": {
@@ -22772,13 +22772,13 @@
       "tvg_id": "DisneyJrLatinAmerica.ar@North",
       "country": "AR",
       "original_group": "Kids",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2027-01-02",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2027-01-02",
-      "last_ok_date": "2027-01-01",
+      "last_ok_date": "2027-01-02",
       "consecutive_inconclusive": 0
     },
     "8626b171c55c35afb5d90cd24ffd05ea91912448a6f09625c0b4d5da349293cb": {
@@ -46338,9 +46338,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2027-01-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2027-01-01",
+      "last_ok_date": "2027-01-02",
       "consecutive_inconclusive": 0
     },
     "79f8db98cc7fa3581f15491d6ce7f3b9eb081a73024051b41bf43d9808c526c5": {
@@ -46364,10 +46364,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2027-01-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2027-01-01",
-      "consecutive_inconclusive": 1,
+      "last_ok_date": "2027-01-02",
+      "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-14"
     },
     "71bae248fde658cebf082f1a8a30215d536c09a460892ddab5dee596ddcd77b9": {
@@ -49433,9 +49433,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2027-01-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2027-01-01",
+      "last_ok_date": "2027-01-02",
       "consecutive_inconclusive": 0
     },
     "80f29c5e91e8c6f02d640d2e9e6051732954f6563d489bcca3eab3971290f1c6": {
@@ -52032,15 +52032,13 @@
       "tvg_id": "KeralaTodayTV.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
-      "consecutive_failures": 3,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
-      "last_checked_date": "2026-12-31",
-      "last_status": "fail",
-      "removed": true,
-      "last_ok_date": "2026-12-28",
-      "last_failure_date": "2026-12-31",
-      "removed_date": "2026-12-31"
+      "last_checked_date": "2027-01-02",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2027-01-02"
     },
     "ce1ea7522094b649a64e10ce3ce7c462d637517f2a366667b3040ece15ccff15": {
       "name": "Malabar Plus",
@@ -54701,16 +54699,14 @@
       "name": "TIGO SPORTS",
       "tvg_id": "TIGOSPORTS.sports",
       "country": "PY",
-      "original_group": "International",
-      "auto_review": true,
-      "consecutive_failures": 3,
+      "original_group": "Sports",
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
-      "last_checked_date": "2026-12-24",
-      "last_status": "fail",
-      "removed": true,
-      "last_ok_date": "2026-12-21",
-      "last_failure_date": "2026-12-24",
-      "removed_date": "2026-12-24"
+      "last_checked_date": "2027-01-02",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2027-01-02"
     },
     "2653f65a1cd97f9dd5e37f6660863a0b70a53f499325e562c3d44af2108a5a8a": {
       "name": "Bicolor+ Premium",
@@ -57488,11 +57484,11 @@
       "original_group": "Backup",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2027-01-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2027-01-01"
+      "last_ok_date": "2027-01-02"
     },
     "e0d441172886c199dcddb331251e0b4fd236bb90bbeb27631329e703d421223e": {
       "name": "beIN SPORTS",
@@ -60659,9 +60655,9 @@
       "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2027-01-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-31"
+      "last_ok_date": "2027-01-02"
     },
     "a7a0b0035ee59aa45d282fb6148815023e7701899547ba927c33755e94d8f783": {
       "name": "FashionTV (India)",
@@ -67018,14 +67014,14 @@
       "tvg_id": "AlfaDramas.gr@SD",
       "country": "GR",
       "original_group": "Greece",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2027-01-02",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2027-01-02",
-      "last_ok_date": "2027-01-01"
+      "last_ok_date": "2027-01-02"
     },
     "5f2156fda0c15f65fed5eca770784781b882b6190112d06b2948c206ac4ce986": {
       "name": "AMC Europe Poland",
