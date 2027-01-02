@@ -120,7 +120,6 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             self.assertIsNone(re.search(r"\(\s*\d{3,4}[pi]\s*\)$", entry["name"]),
                               entry["name"])
 
-
     def test_only_official_hd_brand_suffixes_are_retained(self):
         official = {"nagorik hd", "star gold hd", "star movies hd",
                     "zee bangla hd", "zee telugu hd"}
