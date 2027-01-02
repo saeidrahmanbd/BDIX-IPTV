@@ -653,7 +653,7 @@ AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
     "zbcinema": ("https://server.zillarbarta.com/ZBCINEMA/index.m3u8", "Indian Bangla", "Indian Movies"),
     "zbmusic": ("https://server.zillarbarta.com/zbmusic/index.m3u8", "Indian Bangla", "Indian Music"),
     "zeebanglacinema": ("https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8", "Indian Bangla", "Indian Movies"),
-    "andpicture": ("https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8", "Indian Entertainment", "Indian Movies"),
+    "pictures": ("https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8", "Indian Entertainment", "Indian Movies"),
 })
 AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.update({
     "sanandanews": ("https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8", "Indian Bangla"),
