@@ -105,7 +105,7 @@ EPG_LOCKS = {
     "ATNBanglaUK.uk": ["6753", "ATNBanglaUK.uk", "ATNBanglaUK.uk@SD"],
     # NTV Europe is a UK diaspora service; Sky’s exact GB#4540 identity is locked
     # to this playlist ID despite the historical .bd origin suffix.
-    "NTVEurope.bd": ["4540", "NTVEurope.bd", "NTVEurope.bd@SD"],
+    # "NTVEurope.bd": ["4540", "NTVEurope.bd", "NTVEurope.bd@SD"],  # Retired from Master primary; Review only.
     # Official broadcaster schedules use exact domestic playlist identities.
     "RTV.bd": ["RTV.bd"],
     "BTVNational.bd": ["BTVNational.bd"],
