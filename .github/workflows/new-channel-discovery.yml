@@ -121,12 +121,14 @@ jobs:
       - name: Discover Bangladesh, India and Pakistan candidates into manual-review queues
         env:
           IPTV_DISCOVERY_BASELINE: /tmp/IPTV-Playlist.before.m3u
+          IPTV_DISCOVERY_STATE: reports/discovery-state.json
         run: python scripts/run_bd_discovery_with_policy.py
       - name: Validate exact permanent group order immediately after queue insertion
         run: python scripts/iptv_group_order.py
       - name: Re-probe all discovery queue streams; exclude every unverified or inconclusive candidate
         env:
           IPTV_DISCOVERY_CHECK_MEDIA: '1'
+          IPTV_DISCOVERY_STATE: reports/discovery-state.json
           IPTV_DISCOVERY_REVIEW_FILE: /tmp/discovery-review-candidates.m3u
         run: |
           python scripts/enforce_playlist_attribution.py IPTV-Playlist.m3u
@@ -158,7 +160,7 @@ jobs:
             if ! git diff --cached --quiet; then
               git commit -m 'Record IPTV discovery validation blocker'
               # Do not let the unvalidated in-memory playlist block the report-only rebase.
-              git restore --worktree -- IPTV-Playlist.m3u
+              git restore --worktree -- IPTV-Playlist.m3u reports/discovery-state.json
               for attempt in 1 2 3; do
                 git fetch origin main
                 git pull --rebase origin main || { git rebase --abort || true; exit 1; }
@@ -168,7 +170,7 @@ jobs:
             echo '::error::New discovery candidate validation failed; existing playlist rows were not rewritten.'
             exit 1
           fi
-          git add IPTV-Playlist.m3u reports/iptv-channel-discovery.md
+          git add IPTV-Playlist.m3u reports/iptv-channel-discovery.md reports/discovery-state.json
           if git diff --cached --quiet; then
             echo 'No new Bangladesh/India/Pakistan candidates to publish.'
             exit 0

@@ -24,6 +24,7 @@ from zoneinfo import ZoneInfo
 from country_verification import norm_name, id_country, ISO_CODES
 from stream_url_identity import stream_url_key, stream_endpoint_family_key
 from stream_credential_policy import classify_sensitive_stream_url
+import discovery_state
 
 PLAYLIST = Path("IPTV-Playlist.m3u")
 REPORT = Path("reports/iptv-channel-discovery.md")
@@ -446,6 +447,13 @@ GENRE_PRIMARY_GROUPS = {"indian movies": "Movies", "indian music": "Music", "ind
 
 GENERIC_NAMES = {"", "tv", "live", "live tv", "channel", "stream"}
 INDIAN_LIFESTYLE_NAMES = {"tlc"}
+
+
+def country_evidence(a) -> str:
+    """How the country of an accepted candidate was established."""
+    if any(id_country(a.get(k, "")) for k in ("tvg-id", "channel-id")):
+        return "high, country-coded ID"
+    return "medium, corroborated by streams or a curated channel"
 
 
 def has_account_credentials(url: str) -> bool:
@@ -1319,6 +1327,11 @@ def main() -> int:
         for a, name, url in source_entries
     )
     primaries = primary_identity_index(entries)
+    state = discovery_state.load()
+    feed_health: Counter = Counter()
+    for _, source, source_entries, fetch_error in fetched_sources:
+        feed_health[discovery_state.record_feed(state, source, source_entries, fetch_error)] += 1
+    discovery_state.save(state)
     for source_country, source, source_entries, fetch_error in fetched_sources:
         source_label = f"{source_country} [{source}]"
         if fetch_error:
@@ -1332,6 +1345,8 @@ def main() -> int:
             record = with_url_corroboration(a, name, url, url_index)
             record = with_primary_corroboration(source_country, record, name, primaries)
             normalized, reason = evaluate(source_country, record, name, url, strict_country_provenance=True)
+            if normalized is not None and discovery_state.cooling(state, key):
+                normalized, reason = None, "confirmed dead recently; waiting for retry cooldown"
             if normalized is not None and key not in seen_source_urls and endpoint_family not in seen_endpoint_families:
                 resolved_country = channel_country(normalized, source_country if source_country in COUNTRY_CODE else None)
                 if URL_CORROBORATED_COUNTRY_KEY in normalized:
@@ -1450,6 +1465,11 @@ def main() -> int:
         f"- Rejected/held candidates: **{rejected}**",
         "- Bangladesh allows all genres; India and Pakistan allow only Movies, Music and Entertainment. Country proof is mandatory for every country.",
         "",
+        "## Feed health", "",
+        f"- Retrieved: {len(SOURCES) - feed_health['failed']}; failed: {feed_health['failed']}",
+        f"- Feed hosts: {len({urlparse(u).netloc for _, u in SOURCES})}",
+        f"- Changed since the last recorded run: {feed_health['changed']}; unchanged: {feed_health['unchanged']}",
+        "",
         "## Source coverage", "",
         *(f"- {source}: {count}" for source, count in sorted(source_stats.items())),
         "",
@@ -1457,7 +1477,7 @@ def main() -> int:
         *(f"- {r}: {n}" for r, n in sorted(reasons.items())), "",
         "## New Channels", "",
     ]
-    report.extend(f"- {name} (source feed: {country}) — {url}" for country, _, name, url in new_channels)
+    report.extend(f"- {name} (source feed: {country}; country evidence: {country_evidence(a)}) — {url}" for country, a, name, url in new_channels)
     report += ["", "## New Backups", ""]
     report.extend(f"- {name} (source feed: {country}) — {url}" for country, _, name, url in new_backups)
     report += ["", "## Existing queue policy cleanup", ""]

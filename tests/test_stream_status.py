@@ -28,6 +28,23 @@ class Status(unittest.TestCase):
                          "VERIFIED_LIVE")
 
 
+class State(unittest.TestCase):
+    def test_cooldown_expires_and_changes_are_detected(self):
+        import os, tempfile
+        from datetime import date
+        from unittest.mock import patch
+        import discovery_state as st
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"IPTV_DISCOVERY_STATE": tmp + "/s.json"}):
+            st.record_dead(["http://h/a"], today=date(2027, 1, 1))
+            self.assertTrue(st.cooling(st.load(), "http://h/a", today=date(2027, 1, 7)))
+            self.assertFalse(st.cooling(st.load(), "http://h/a", today=date(2027, 1, 8)))
+        state = {"feeds": {}, "dead": {}}
+        row = [({}, "n", "http://h/a")]
+        self.assertEqual(st.record_feed(state, "f", row, None), "changed")
+        self.assertEqual(st.record_feed(state, "f", row, None), "unchanged")
+        self.assertEqual(st.record_feed(state, "f", [], "boom"), "failed")
+
+
 class Identity(unittest.TestCase):
     def test_aliases_are_explicit_and_similar_names_stay_apart(self):
         self.assertEqual(r.key("Somoy News TV (1080p)"), r.key("Somoy TV"))

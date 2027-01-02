@@ -21,6 +21,7 @@ import discover_bd_in_new_queues as bd_discovery
 import international_group_order as international_group_order
 import iptv_group_order as iptv_group_order
 from stream_url_identity import stream_url_key
+import discovery_state
 
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 LOGOS = Path("logos")
@@ -803,6 +804,10 @@ def probe_mode(playlist, report, baseline, mode):
         for future in concurrent.futures.as_completed(futures):
             e = futures[future]
             results[e["start"]] = future.result()
+    if mode == "iptv":
+        discovery_state.record_dead(
+            stream_url_key(e["url"]) for e in probe_targets if results[e["start"]][0] == "dead")
+
     review_path = os.environ.get("IPTV_DISCOVERY_REVIEW_FILE", "").strip()
     if review_path and mode == "iptv":
         header = next((l for l in lines if l.startswith("#EXTM3U")), "#EXTM3U")
