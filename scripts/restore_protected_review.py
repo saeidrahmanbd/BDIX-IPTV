@@ -237,6 +237,15 @@ def is_authorized_primary_to_backup_migration(
 
 
 AUTHORIZED_PRIMARY_GROUP_MIGRATIONS = {
+    "dhoommusic": ("https://fta.ektv.in/live/378/master.m3u8", "Indian Bangla", "Indian Music"),
+    "sangeetbangla": ("https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8", "Indian Bangla", "Indian Music"),
+    "zbmusic": ("https://server.zillarbarta.com/zbmusic/index.m3u8", "Indian Bangla", "Indian Music"),
+    "snbcinema": ("http://103.182.83.246/hls/snbcinema.m3u8", "Indian Bangla", "Indian Movies"),
+    "zbcinema": ("https://server.zillarbarta.com/ZBCINEMA/index.m3u8", "Indian Bangla", "Indian Movies"),
+    "zeebanglacinema": ("https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8", "Indian Bangla", "Indian Movies"),
+    "sonymovies": ("https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8", "International", "Indian Movies"),
+    "starmovies": ("http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=4166&deviceMac=00%3A1A%3A79%3AF3%3A9F%3AF5", "International", "Indian Movies"),
+
     "bestactiontv": ("https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9a4a5412-ca99-48d3-9013-d1811b95b9d2/manifest.m3u8", "Indian Movies", "International"),
     "moviesnow": ("http://27.124.71.27/Movies_Now/index.m3u8", "Indian Movies", "International"),
     "sonymovies": ("https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8", "Indian Movies", "International"),
