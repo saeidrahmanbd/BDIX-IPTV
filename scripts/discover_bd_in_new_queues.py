@@ -888,7 +888,7 @@ def normalize_queue_display_name(extinf_line: str) -> str:
     if name_match:
         clean_name = QUEUE_RESOLUTION_SUFFIX_RE.sub("", name_match.group(1)).strip()
         head = re.sub(
-            r'\\btvg-name="[^"]*"',
+            r'\btvg-name="[^"]*"',
             lambda _: f'tvg-name="{clean_name}"',
             head,
             count=1,
@@ -916,7 +916,7 @@ def normalize_queue_logo(extinf_line: str, logo_root: Path = Path("logos")) -> s
                 local_logo = "logos/" + rel_path.as_posix()
         if local_logo:
             return re.sub(
-                r'\\btvg-logo="[^"]*"',
+                r'\btvg-logo="[^"]*"',
                 lambda _: f'tvg-logo="{local_logo}"',
                 extinf_line,
                 count=1,
