@@ -1,11 +1,11 @@
 # International Channel Discovery
 
-- Last scan: 2027-01-02T12:49:33+06:00 (Asia/Dhaka)
+- Last scan: 2027-01-02T13:05:32+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 11753
-- Existing playlist records: 4218
+- Existing playlist records: 4160
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2202
+- Exact source URLs already in playlist: 2173
 - Duplicate URLs within source feed: 0
 - New eligible source records after URL/policy filtering: 102
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter permanent groups; verified alternate streams for represented identities enter Backup. Fashion channels are always permitted in International. News, Sports, Kids, Religious, Documentary/Wildlife, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
@@ -41,30 +41,30 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 ## Rejections
 
 - Indian news channel is prohibited: 291
-- Indian religious channel is prohibited: 122
+- Indian religious channel is prohibited: 123
 - News is outside the Movies/Music-only discovery policy: 758
 - Pakistani news channel is prohibited: 23
 - Pakistani religious channel is prohibited: 14
 - TV series is not a dedicated Movie/Music channel: 24
 - ambiguous cross-group identity match: 1
 - channel is not clearly Movies or Music: 57
-- channel is not clearly dedicated to Movies or Music: 45
+- channel is not clearly dedicated to Movies or Music: 46
 - country is unknown or ambiguous: 11
 - general entertainment is not a dedicated Movie/Music channel: 55
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Backup, Indian Entertainment: 1
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Backup, Review: 1
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Review: 24
-- known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1397
+- known Indian prohibited brand/category is prohibited: 20
+- non-Movie/Music genre is outside the discovery policy: 1403
 - non-real/test channel: 1
-- permanently banned channel: 17
+- permanently banned channel: 37
 - source category is not Movies or Music: 6258
 - test/VOD/non-TV name: 307
 - unsafe or tokenized URL: 109
 
 ## Stream verification
 
-- Run timestamp: 2027-01-02T12:50:26+06:00
+- Run timestamp: 2027-01-02T13:06:28+06:00
 - Mode: international
 - New discovery entries probed: 16
 - Verified live media responses: 7
@@ -115,9 +115,9 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2027-01-02T12:50:27+06:00
+- Run timestamp: 2027-01-02T13:06:30+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4226
+- M3U entries parsed: 4168
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
@@ -133,5 +133,5 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ### Blockers
 - International still contains 2 channel name(s) from 'Colombia', which has 18 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Claro Musica TV, Supermusica TV.
-- International still contains 6 channel name(s) from 'United Kingdom', which has 35 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Film 4, Film 4, GREAT! Movies, GREAT! Movies, GREAT! Romance, GREAT! Romance, Totalmusic, Totalmusic 80s, Trace UK, Trace UK.
+- International still contains 6 channel name(s) from 'United Kingdom', which has 32 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Film 4, Film 4, GREAT! Movies, GREAT! Movies, GREAT! Romance, GREAT! Romance, Totalmusic, Totalmusic 80s, Trace UK, Trace UK.
 - International still contains 5 channel name(s) from 'Italy', which has 35 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Kiss Kiss Italia TV, RDS Social TV, RDS Social TV, RDS Social TV, Radio Bruno TV, RadioItaliaTV, V2 Beat, V2 Beat.
