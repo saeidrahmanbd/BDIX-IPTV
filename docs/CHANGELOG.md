@@ -7,28 +7,17 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2027-01-02 — `IPTV-Playlist.m3u`
 
-- New channel identities: **20**
-- Channel identities removed: **1**
-- Stream URLs added / removed: **99 / 2**
+- New channel identities: **2**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **3 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- MBC Bollywood
-- Steelbird Music
-- Totalmusic 2000s
-- BIG TV
-- Darshana TV
-- ETV Plus
-- Periyar Vision
-- Sai TV
-- Sony Entertainment TV
-- Thanima
-
-Removed channel identities (up to 10):
-- Sportivnyy
+- SRK TV
+- TLC
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2027-01-02 — `International-Playlist.m3u`
