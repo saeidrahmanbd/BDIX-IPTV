@@ -63,6 +63,7 @@ EPG_ALIASES = {
     "VasanthTV.in@SD": ["Vasanth.TV.in", "VASANTH.TV.in", "VasanthTV.in", "577216", "144068", "ts499", "LIVETV_LIVETVCHANNEL_VASANTH_TV", "jtv727", "727"],
     "EpicBharat.in@Digital": ["jtv3383"],
     "ThalaaTV.in@HD": ["6601"],
+    "DisneyChannel.in@HD": ["LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL_HD"],
     "KeralaVision.in@SD": ["149044"],
     "ZBMusic.in@HD": ["jtv3319"],
     "AmarBanglaDigital.in": ["jtv1962"],
