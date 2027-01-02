@@ -1,35 +1,36 @@
 # Logo Provenance Review
 
-Generated: **2027-01-02T00:18:41+00:00**
+Generated: **2027-01-02T05:02:27+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **fecbfad0aa6c485aa4c808d7fe34bf12f8304ac96fa5cfa9854b1650a802b1a9**
-- International-Playlist.m3u SHA-256: **2f76bf03a5f4078243c528ee4af4e6220561c63df5c2a20be58dd9e5c8a7af26**
+- IPTV-Playlist.m3u SHA-256: **3498a69f96f8d7e8c4c5108207c63b230c85d422d2974d6a46b1fd59f39d06cf**
+- International-Playlist.m3u SHA-256: **108198eca6345775562b9511273c7e23ebee9b66aecf71d57ba696c52d366755**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 78 | 0 | 1489 |
-| International-Playlist.m3u | 0 | 845 | 5 | 3366 |
+| IPTV-Playlist.m3u | 0 | 75 | 0 | 1489 |
+| International-Playlist.m3u | 0 | 845 | 5 | 3368 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4855**
+- Logos needing attribution review: **4857**
 - Unofficial fallback logos: **5**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4855 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4857 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
+| IPTV-Playlist.m3u | & Pictures | and_picture | and-picture-208f991fbcdf5e4545b9.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &TV | AndTV.in@SD | tv.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 1Mus | 1Mus | 1mus.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 24 Hour Free Movies | custom.24hourfreemovies | 24-hour-free-movies-720p-2a4fdea7cd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -69,7 +70,6 @@ Showing up to 40 of 4855 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 
 ## Shared logo assets across distinct channel identities
 
@@ -81,8 +81,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | atv.png | ATV USA | ATVUSA.us@SD |
 | b4u-kadak.png | B4U Kadak | B4UKadak.in@SD |
 | b4u-kadak.png | Kadak | Kadak |
-| balle-balle.png | Balle Balle HD (1080p) | BalleBalle.in@HD |
-| balle-balle.png | Balle Balle | BalleBalle.in@SD |
 | channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd |
 | channel-118787e52776ee648504.png | Матур ТВ | custom.maturtv |
 | discovery-kids-latin-america-387f33e092.png | Discovery Kids | DiscoveryKids.in |
@@ -104,18 +102,10 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | gtc-punjabi.png | GTC Punjabi | GTCPunjabi.in@SD |
 | gtc-punjabi.png | GTC Punjabi UK | GTCPunjabi.in@UK |
 | gtc-punjabi.png | GTC Punjabi US | GTCPunjabi.in@US |
-| hi-dost.png | Hi Dost! | HiDost.in |
-| hi-dost.png | Hi Dost! | HiDost.in@SD |
-| hum-sitaray.png | HUM Sitaray | HUMSitaray.pk |
-| hum-sitaray.png | Hum Sitaray (480p) | HumSitaray.pk@SD |
-| khushboo-bangla.png | Khushboo Bangla | KhushbooBangla.in |
-| khushboo-bangla.png | Khushboo Bangla | KhushbooBangla.in@SD |
 | m-sports.png | AYM Sports | M-Sports |
 | m-sports.png | M Sports | MSports.pk@SD |
 | nickelodeon-9bff2e9298cee7d7f2d6.png | Nickelodeon Arabia | custom.nickelodeonarabia |
 | nickelodeon-9bff2e9298cee7d7f2d6.png | Nickelodeon Latin America | custom.nickelodeonlatinamerica |
-| pasand-tv.png | Pasand TV | PasandTV.in |
-| pasand-tv.png | Pasand TV | PasandTV.in@SD |
 | ptc-punjabi.png | PTC Punjabi | PTCPunjabi.in@SD |
 | ptc-punjabi.png | PTC Punjabi Canada | PTCPunjabiCanada.ca |
 | setanta-sports-1-eurasia.png | Setanta Sport | SetantaSports.intl |
@@ -125,13 +115,11 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | setanta-sports-1-eurasia.png | Setanta Sports | custom.setantasports |
 | setanta-sports-1-eurasia.png | Setanta Sports 1 | custom.setantasports1 |
 | setanta-sports-1-eurasia.png | Setanta Sports 3 | custom.setantasports3 |
-| spondon.png | Spondon | Spondon.in |
-| spondon.png | Spondon | Spondon.in@SD |
 | sunnah-tv.png | Makkah Live | MakkahLive.sa |
 | sunnah-tv.png | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah |
 | time-television.png | Time Television | TimeTelevision.us |
 | time-television.png | Time Television | timetelevision.bd |
-| vision.png | Vision (India) | Vision.in@SD |
+| vision.png | Vision | Vision.in@SD |
 | vision.png | Vision 24 | vision.24.bd |
 | zee-bangla.png | Zee Bangla, Zee Bangla HD | ZeeBangla.in@HD |
 | zee-bangla.png | Zee Bangla | ZeeBangla.in@SD |
