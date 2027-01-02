@@ -56,6 +56,17 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             "NTV Europe": "Bangladesh",
             "Iqra Bangla": "Religious",
             "Kerala Vision": "Indian Entertainment",
+            "Rupashi Bangla TV": "Bangladesh",
+            "Dhoom Music": "Indian Music",
+            "Sangeet Bangla": "Indian Music",
+            "ZB Music": "Indian Music",
+            "SNB Cinema": "Indian Movies",
+            "ZB Cinema": "Indian Movies",
+            "Zee Bangla Cinema": "Indian Movies",
+            "NewStar": "Indian Entertainment",
+            "Oli TV": "Indian Entertainment",
+            "Zoom": "Indian Entertainment",
+            "Andy Haryana": "Indian Entertainment",
         }
         for name, group in expected.items():
             rows = self.primary_rows(name)
@@ -82,7 +93,7 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
         self.assertGreaterEqual(len(backup), 1)
 
     def test_restricted_indian_news_and_kids_channels_are_quarantined(self):
-        for name in ("Sananda News", "ZB Cartoon"):
+        for name in ("Sananda News", "ZB Cartoon", "R Plus Gold", "Chithiram", "Discovery Kids", "Disney Channel", "Epic Kids", "Green Gold TV", "Pogo", "Sony Yay!", "The Jungle Book"):
             rows = self.rows(name)
             self.assertTrue(rows, name)
             self.assertTrue(all(e["attrs"].get("group-title") == "Review" for e in rows), name)
