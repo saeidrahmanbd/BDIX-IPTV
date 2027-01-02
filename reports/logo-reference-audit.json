@@ -4,7 +4,7 @@
   "logo_image_files": 5811,
   "all_explicitly_referenced_logo_files": 3094,
   "runtime_referenced_logo_files": 3092,
-  "playlist_referenced_logo_files": 2888,
+  "playlist_referenced_logo_files": 2840,
   "apparently_unreferenced_by_any_text_file": 2717,
   "apparently_unreferenced_by_runtime_sources": 2719,
   "missing_explicit_logo_targets": [
@@ -7806,7 +7806,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-mahdi-tv-0df1ad3872fe2f9c36c9.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -7971,7 +7970,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/america-s-got-talent.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/american-heroes-channel-3bf071dd67f685548795.png": [
@@ -7984,7 +7982,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/american-idol.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/american-ninja-warrior-a940b13351.png": [
@@ -8566,7 +8563,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/azahares-radiovisual-multimedia-720p.png": [
@@ -8720,7 +8716,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/baraza-music-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/baraza-tv-1080p.png": [
@@ -10394,7 +10389,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cvr-health.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/d-music-e61046bc15.png": [
@@ -10500,8 +10494,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bharati.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bihar.png": [
@@ -10540,8 +10532,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-india.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-jharkhand.png": [
@@ -10668,7 +10658,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/deadly-women.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/deejay-tv.png": [
@@ -11815,7 +11804,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fight-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fightbox-45d2349fcb.png": [
@@ -12146,7 +12134,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/food-food.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/food-network-czech-republic-20c97211c9.png": [
@@ -12236,7 +12223,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -12425,7 +12411,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/global-punjab-7d78c04b06.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -12440,7 +12425,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/gnt-ae93ca21ea7d536c51ba.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/go3-sport-1-67d7ab5ff2.png": [
@@ -12847,7 +12831,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/highway-thru-hell-57465669971530cb4d6f.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/hindi-hits.png": [
@@ -12891,7 +12874,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/history-hunters-2d7ea250f1724b0908df.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/history-latin-america-1080p-e7eb0f29d9.png": [
@@ -12991,7 +12973,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/hosanna-tv-016e291e22.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -13057,12 +13038,10 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-0402a2fa0cdbea5e1616.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-africa-180192454973a1fd27fd.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -13726,8 +13705,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jan-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/janapriyam-tv-24e16e43cf6a28a44c01.png": [
@@ -13737,12 +13714,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/jeevan-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jeremiah-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jhankar-tv.png": [
@@ -13912,8 +13886,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kaumudy-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kawanua-tv-720p-c2ddafde8d.png": [
@@ -13939,7 +13911,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/kcl-tv.png": [
-      "IPTV-Playlist.m3u"
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/kcm-14b4e9cf80ebb33b7fbe.png": [
       "International-Playlist.m3u",
@@ -14449,8 +14421,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/madhimugam-tv-576p-80c57e3e48.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/madina-live-f1fa36621a.png": [
@@ -14825,7 +14795,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/mei-alai-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/melody-1fa108e209.png": [
@@ -15456,8 +15425,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nandighosha-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nano-e481cc8acc.png": [
@@ -15603,11 +15570,9 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nepal-1.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/network-10.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/network-payyanur-667fe08c3f3ac0d03d4f.png": [
@@ -15817,8 +15782,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nkr-tv-kannada.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nogoumfmtv-5286d22e76.png": [
@@ -15975,8 +15938,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/odisha-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/okko-futbol-9d46a8fffc.png": [
@@ -16142,7 +16103,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pankh-3411631a31.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -16494,7 +16454,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/popflix-7fa330020296dc492f12.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -16656,8 +16615,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pulari-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/punjabi-hits.png": [
@@ -16816,8 +16773,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/raftaar-media.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/rai-movie-07dee09914.png": [
@@ -17325,7 +17280,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/safeer-tv-815e5f4a5adbf5a281a5.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -17411,7 +17365,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/santvani-channel.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sarv-dharm-sangam.png": [
@@ -17486,7 +17439,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sharnam-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/shemaroo-bollywood.png": [
@@ -17575,7 +17527,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/siri-kannada-all-time.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/siri-kannada.png": [
@@ -18537,8 +18488,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/subin-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sun-bangla.png": [
@@ -18706,8 +18655,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tamilan-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tamilvision-tv-1080p.png": [
@@ -19334,7 +19281,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-channel.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
@@ -19396,7 +19342,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/true-history-us.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -19470,7 +19415,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tv-brics-english.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tv-carigso-ecb6aadbb964b9acf232.png": [
@@ -19542,7 +19486,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tvc-arabic-kids.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tvcarib-cinema-00d1d6c83c.png": [
@@ -20856,8 +20799,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-tehzeeb-tv-54651d8dc5.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-the-country-network-1080p-2dfbfe325a.png": [
@@ -21169,7 +21110,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/vokta-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/volksmusik-tv-7b239333b5.png": [
@@ -21483,7 +21423,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/xxtreme-jobs-hindi.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/young-hollywood.png": [
@@ -22054,7 +21993,6 @@
     "logos/afarin-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "docs/index.html",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -22132,7 +22070,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-mahdi-tv-0df1ad3872fe2f9c36c9.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -22304,7 +22241,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/america-s-got-talent.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/american-heroes-channel-3bf071dd67f685548795.png": [
@@ -22317,7 +22253,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/american-idol.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/american-ninja-warrior-a940b13351.png": [
@@ -22908,7 +22843,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/azahares-radiovisual-multimedia-720p.png": [
@@ -23066,7 +23000,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/baraza-music-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/baraza-tv-1080p.png": [
@@ -24753,7 +24686,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cvr-health.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/d-music-e61046bc15.png": [
@@ -24861,8 +24793,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bharati.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bihar.png": [
@@ -24901,8 +24831,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-india.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-jharkhand.png": [
@@ -25029,7 +24957,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/deadly-women.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/deejay-tv.png": [
@@ -25541,6 +25468,7 @@
     "logos/duronto-tv-2b3c7dd202.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dust-1080p.png": [
@@ -26185,7 +26113,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fight-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fightbox-45d2349fcb.png": [
@@ -26516,7 +26443,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/food-food.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/food-network-czech-republic-20c97211c9.png": [
@@ -26606,7 +26532,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -26799,7 +26724,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/global-punjab-7d78c04b06.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -26814,7 +26738,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/gnt-ae93ca21ea7d536c51ba.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/go3-sport-1-67d7ab5ff2.png": [
@@ -27228,7 +27151,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/highway-thru-hell-57465669971530cb4d6f.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/hindi-hits.png": [
@@ -27272,7 +27194,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/history-hunters-2d7ea250f1724b0908df.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/history-latin-america-1080p-e7eb0f29d9.png": [
@@ -27372,7 +27293,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/hosanna-tv-016e291e22.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -27440,12 +27360,10 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-0402a2fa0cdbea5e1616.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-africa-180192454973a1fd27fd.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -28113,8 +28031,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jan-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/janapriyam-tv-24e16e43cf6a28a44c01.png": [
@@ -28124,12 +28040,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/jeevan-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jeremiah-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jhankar-tv.png": [
@@ -28299,8 +28212,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kaumudy-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kawanua-tv-720p-c2ddafde8d.png": [
@@ -28326,7 +28237,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/kcl-tv.png": [
-      "IPTV-Playlist.m3u"
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/kcm-14b4e9cf80ebb33b7fbe.png": [
       "International-Playlist.m3u",
@@ -28840,8 +28751,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/madhimugam-tv-576p-80c57e3e48.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/madina-live-f1fa36621a.png": [
@@ -29218,7 +29127,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/mei-alai-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/melody-1fa108e209.png": [
@@ -29851,8 +29759,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nandighosha-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nano-e481cc8acc.png": [
@@ -30000,11 +29906,9 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nepal-1.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/network-10.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/network-payyanur-667fe08c3f3ac0d03d4f.png": [
@@ -30214,8 +30118,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nkr-tv-kannada.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nogoumfmtv-5286d22e76.png": [
@@ -30372,8 +30274,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/odisha-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/okko-futbol-9d46a8fffc.png": [
@@ -30539,7 +30439,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pankh-3411631a31.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -30898,7 +30797,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/popflix-7fa330020296dc492f12.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -31060,8 +30958,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pulari-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/punjabi-hits.png": [
@@ -31222,8 +31118,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/raftaar-media.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/rai-movie-07dee09914.png": [
@@ -31736,7 +31630,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/safeer-tv-815e5f4a5adbf5a281a5.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -31822,7 +31715,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/santvani-channel.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sarv-dharm-sangam.png": [
@@ -31897,7 +31789,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sharnam-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/shemaroo-bollywood.png": [
@@ -31987,7 +31878,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/siri-kannada-all-time.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/siri-kannada.png": [
@@ -32960,8 +32850,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/subin-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sun-bangla.png": [
@@ -33133,8 +33021,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tamilan-tv.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tamilvision-tv-1080p.png": [
@@ -33762,7 +33648,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-channel.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
@@ -33824,7 +33709,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/true-history-us.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -33898,7 +33782,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tv-brics-english.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tv-carigso-ecb6aadbb964b9acf232.png": [
@@ -33972,7 +33855,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tvc-arabic-kids.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tvcarib-cinema-00d1d6c83c.png": [
@@ -35288,8 +35170,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-tehzeeb-tv-54651d8dc5.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-the-country-network-1080p-2dfbfe325a.png": [
@@ -35601,7 +35481,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/vokta-tv.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/volksmusik-tv-7b239333b5.png": [
@@ -35917,7 +35796,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/xxtreme-jobs-hindi.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/young-hollywood.png": [
