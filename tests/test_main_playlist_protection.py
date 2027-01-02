@@ -754,7 +754,7 @@ class MainPlaylistProtectionTests(unittest.TestCase):
     def test_friends_tv_exact_direct_primary_addition_is_allowed(self):
         url = "https://server.playontv.in/friendstv/index.m3u8"
         before = [("Indian Bangla", "Aakaash Aath", "https://a.example/a.m3u8", "1033", "AakaashAath.in@SD")]
-        after = before + [("Indian Bangla", "Friends TV", url, "1086", "FriendsTV.in")]
+        after = before + [("Indian Bangla", "Friends TV", url, "1088", "FriendsTV.in")]
         self.run_guard(before, after)
         info = '#EXTINF:-1 tvg-id="FriendsTV.in" channel-id="FriendsTV.in" tvg-name="Friends TV" group-title="Indian Bangla",Friends TV'
         self.assertTrue(guard.authorized_direct_primary_addition(info, url, "Indian Bangla"))
