@@ -569,7 +569,7 @@ def main(argv=None):
         if threshold_issues:
             raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
 
-    missing_master = missing_master_primary_identities(master_blocks, blocks)
+    missing_master = [] if args.metadata_only else missing_master_primary_identities(master_blocks, blocks)
     if missing_master:
         sample = ", ".join(missing_master[:12])
         raise SystemExit(
