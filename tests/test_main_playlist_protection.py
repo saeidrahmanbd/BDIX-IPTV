@@ -17,10 +17,13 @@ class MainPlaylistProtectionTests(unittest.TestCase):
     def write(self, path, rows, categories=None):
         categories = categories or guard.CATEGORY_ORDER
         text = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(categories) + "\n"
-        for group, name, url, number, channel_id in rows:
+        for row in rows:
+            group, name, url, number, channel_id = row[:5]
+            extra_attrs = row[5] if len(row) > 5 else {}
             number_attr = f' tvg-chno="{number}"' if number else ""
             id_attr = f' tvg-id="{channel_id}" channel-id="{channel_id}"' if channel_id else ""
-            text += f'#EXTINF:-1{number_attr}{id_attr} tvg-name="{name}" group-title="{group}",{name}\n{url}\n'
+            extra_attr_text = "".join(f' {key}="{value}"' for key, value in extra_attrs.items())
+            text += f'#EXTINF:-1{number_attr}{id_attr}{extra_attr_text} tvg-name="{name}" group-title="{group}",{name}\n{url}\n'
         path.write_text(text, encoding="utf-8")
 
     def run_guard(self, before, after):
@@ -240,7 +243,7 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         )
 
     def test_current_backup_rows_match_a_primary_identity_or_are_quarantined(self):
-        from restore_protected_review import authorized_backup_migration_target
+        from restore_protected_review import authorized_backup_migration_target, is_authorized_primary_to_review_migration
 
         playlist = Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u"
         rows = guard.records(playlist)
@@ -257,6 +260,12 @@ class MainPlaylistProtectionTests(unittest.TestCase):
                 name_key = normalize(row["name"])
                 if name_key:
                     primary_keys.add("name:" + name_key)
+            elif row["group"] == "Review" and is_authorized_primary_to_review_migration(row["info"], row["url"], "Backup"):
+                # Exact owner-approved orphan Backup streams are quarantined in Review.
+                pending_migration_keys.update(canonical_id(value) for value in row["ids"])
+                name_key = normalize(row["name"])
+                if name_key:
+                    pending_migration_keys.add("name:" + name_key)
             elif row["group"] == "Backup" and authorized_backup_migration_target(row["info"], row["url"]):
                 # An exact owner-approved candidate may wait in Backup until
                 # its local-logo and live-stream checks pass in maintenance.
@@ -677,6 +686,70 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         self.assertFalse(guard.is_authorized_removal(info, url + "?token=changed"))
         self.assertFalse(guard.is_authorized_removal(info.replace('New Channels','New Backups'), url))
         self.assertFalse(guard.is_authorized_removal(info.replace('SteelbirdMusic.in','other.in'), url))
+
+
+
+
+    def test_exact_owner_authorized_direct_primary_additions_are_allowed(self):
+        before = [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")]
+        after = before + [
+            ("Bangladesh", "BTV Chattogram", "https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8", "1082", "BTVChattogram.bd"),
+            ("Bangladesh", "Channel 24", "https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8", "1083", "Channel24.bd"),
+            ("Bangladesh", "Star News", "https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8", "1084", "StarNews.bd@SD"),
+        ]
+        self.run_guard(before, after)
+
+    def test_direct_primary_addition_allowlist_requires_exact_url(self):
+        self.assert_guard_blocks(
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")],
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("Bangladesh", "BTV Chattogram", "https://wrong.example/btv.m3u8", "1082", "BTVChattogram.bd")],
+        )
+
+    def test_me_tv_review_row_can_be_promoted_with_exact_owner_approval(self):
+        url = "http://103.175.242.10:8080/metv/index.m3u8"
+        self.run_guard(
+            [("Review", "Me TV", url, "", "MeTV.bd")],
+            [("Bangladesh", "Me TV", url, "1085", "MeTV.bd")],
+        )
+
+    def test_exact_owner_authorized_direct_backup_additions_are_allowed(self):
+        before = [
+            ("Indian Bangla", "Zee Bangla", "https://primary.example/zee.m3u8", "1063", "ZeeBangla.in@HD"),
+            ("Pakistani", "Ary Digital", "https://primary.example/ary.m3u8", "424", "ary.digital.pk"),
+            ("Sports", "Ten Sports", "https://primary.example/ten.m3u8", "588", "TenSports.pk"),
+            ("Religious", "Peace TV Bangla", "https://primary.example/peace.m3u8", "985", "PeaceTVBangla.ae"),
+        ]
+        after = before + [
+            ("Backup", "Ary Digital", "https://live.incableinternet.com/ary-digital/master.m3u8", "", "ary.digital.pk"),
+            ("Backup", "Peace TV Bangla", "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8", "", "PeaceTVBangla.ae"),
+            ("Backup", "Ten Sports", "https://cdn4.mjunoon.tv:8087/streamtest/157-3M/chunks.m3u8", "", "TenSports.pk"),
+            ("Backup", "Zee Bangla", "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8", "", "ZeeBangla.in@HD"),
+        ]
+        self.run_guard(before, after)
+
+    def test_direct_backup_addition_requires_exact_url_and_primary_identity(self):
+        self.assert_guard_blocks(
+            [("Indian Bangla", "Zee Bangla", "https://primary.example/zee.m3u8", "1063", "ZeeBangla.in@HD")],
+            [("Indian Bangla", "Zee Bangla", "https://primary.example/zee.m3u8", "1063", "ZeeBangla.in@HD"),
+             ("Backup", "Zee Bangla", "https://wrong.example/changed.m3u8", "", "ZeeBangla.in@HD")],
+        )
+        self.assert_guard_blocks(
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")],
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("Backup", "Zee Bangla", "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8", "", "ZeeBangla.in@HD")],
+        )
+
+    def test_orphan_backup_rows_cannot_be_moved_to_review_without_allowlist(self):
+        before = [
+            ("Backup", "ATN News", "https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8", "", "ATNNews.bd"),
+            ("Backup", "Bangla Vision", "https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8", "", "BanglaVision.bd"),
+        ]
+        after = [
+            ("Review", "ATN News", "https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8", "", "ATNNews.bd"),
+            ("Review", "Bangla Vision", "https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8", "", "BanglaVision.bd"),
+        ]
+        self.assert_guard_blocks(before, after)
 
 if __name__ == "__main__":
     unittest.main()
