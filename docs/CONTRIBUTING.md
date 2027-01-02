@@ -4,6 +4,8 @@ Thanks for helping improve the project.
 
 ## Before changing playlists
 
+Read the [Repository Quality Standards](REPOSITORY-QUALITY-STANDARDS.md) for the full validation, automation-safety, EPG, logo and release-acceptance requirements.
+
 - Preserve each playlist’s own `#PLAYLIST-STUDIO-CATEGORIES` registry. For `IPTV-Playlist.m3u`, the permanent group order and exact titles are: Bangladesh → Indian Bangla → Indian Movies → Indian Music → Indian Entertainment → Pakistani → Sports → International → Documentaries → Kids → Religious → Backup → New Channels → New Backups → Review. `New Channels` and `New Backups` remain in the registry even when empty.
 - `International-Playlist.m3u` has a separate, independent permanent group order. Never copy the Master Playlist order into it or let either playlist inherit the other playlist’s category registry. Its automation must place new eligible primary channels directly into permanent country/category groups and represented-identity alternates into `Backup`; it must never create `New Channels` or `New Backups`.
 - For `IPTV-Playlist.m3u`, automation may repair metadata and authentic local logos, improve EPG mappings and stage eligible discoveries in `New Channels` / `New Backups`. It must never delete/replace an existing stream or make unapproved group/number/order changes. Exact owner-approved Backup orphan promotions and duplicate-feed moves to Backup are allowed only through the explicit migration rules in `scripts/restore_protected_review.py`; discovery and Review rows are never promoted automatically.
