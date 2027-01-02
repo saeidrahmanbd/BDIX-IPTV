@@ -133,6 +133,7 @@ def promote(text: str, probe_fn=probe):
     }
     next_number = max(used_numbers, default=0) + 1
     claimed_candidate_ids = set()
+    claimed_primary_indices = set()
 
     for i, row in enumerate(records):
         a = metadata(row)
@@ -153,7 +154,7 @@ def promote(text: str, probe_fn=probe):
             and metadata(other).get("group-title", "").strip() in PRIMARY
             and bool(ids & identity(other))
         ]
-        if len(matches) > 1:
+        if len(matches) > 1 or (matches and matches[0] in claimed_primary_indices):
             continue
         if matches:
             old = records[matches[0]]
@@ -171,6 +172,8 @@ def promote(text: str, probe_fn=probe):
             next_number += 1
         candidates.append((i, matches[0] if matches else None, target, number))
         claimed_candidate_ids.update(ids)
+        if matches:
+            claimed_primary_indices.add(matches[0])
 
     if not candidates:
         return text, []
