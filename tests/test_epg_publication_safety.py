@@ -104,11 +104,13 @@ class EPGPublicationSafetyTests(unittest.TestCase):
         self.assertIn("HAVE_PUBLISHED_FALLBACK=false", refresh)
         top_level, jobs = refresh.split("\njobs:", 1)
         refresh_job = jobs.split("\n  # assets/dashboard.svg and reports", 1)[0]
-        self.assertIn("group: epg-refresh-run-v2", top_level)
-        self.assertIn("cancel-in-progress: false", top_level)
-        self.assertNotIn("queue: max", top_level)
+        # Wrapper events must not replace a queued daily schedule with a no-op.
+        self.assertNotIn("\nconcurrency:", top_level)
+        # Serialize only actual EPG publishers and retain queued scheduled work.
+        self.assertIn("group: epg-refresh-publisher-v3", refresh_job)
+        self.assertIn("cancel-in-progress: false", refresh_job)
+        self.assertIn("queue: max", refresh_job)
         self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
-        self.assertNotIn("queue: max", refresh_job)
         self.assertNotIn("Cancel superseded queued EPG callbacks", refresh)
         self.assertNotIn("gh api --paginate", refresh)
         self.assertNotIn("gh api --method POST", refresh)

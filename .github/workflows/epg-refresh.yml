@@ -6,12 +6,9 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Manual dispatch remains available for an owner-requested immediate rebuild.
 # Do not trigger XMLTV generation for every playlist/report/logo push.
 
-# Serialize EPG builds without cancelling an active publication. Keep one
-# active run and one newest pending run; the superseded guard rechecks main and
-# validates the primary playlist fingerprint before any XMLTV publication.
-concurrency:
-  group: epg-refresh-run-v2
-  cancel-in-progress: false
+# Do not serialize whole workflow wrappers: a no-op push/callback must not
+# replace the daily scheduled obligation while its writer job is pending.
+# The refresh job below serializes actual XMLTV publishers and retains queued work.
 
 on:
   push:
@@ -94,6 +91,10 @@ jobs:
           esac
   daily_guard:
     runs-on: ubuntu-latest
+    concurrency:
+      group: epg-refresh-daily-guard-v1
+      cancel-in-progress: false
+      queue: max
     permissions:
       actions: read
       contents: read
@@ -116,6 +117,10 @@ jobs:
     # The scheduled run follows the daily discovery job; manual dispatch is
     # available for an owner-requested immediate refresh.
     if: ${{ always() && ((github.event_name == 'workflow_run' && needs.verify_upstream.outputs.verified == 'true') || (github.event_name == 'push' && !startsWith(github.event.head_commit.message, '[master-audit]') && !startsWith(github.event.head_commit.message, 'Run IPTV playlist maintenance') && !startsWith(github.event.head_commit.message, 'Synchronize IPTV generated reports')) || (github.event_name != 'push' && github.event_name != 'workflow_run' && needs.daily_guard.outputs.should_run == 'true')) }}
+    concurrency:
+      group: epg-refresh-publisher-v3
+      cancel-in-progress: false
+      queue: max
     # EPG generation only writes XMLTV and derived reports, never either M3U.
     # The publish loop rebases and revalidates the primary playlist fingerprint before push;
     # if a playlist changed during generation, it refuses the stale candidate.

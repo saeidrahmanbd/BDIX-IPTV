@@ -967,11 +967,16 @@ class EpgConfigTests(unittest.TestCase):
     def test_epg_refresh_coalesces_obsolete_runs_without_blocking_playlist_writers(self):
         workflow = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
         top_level, jobs = workflow.split("\njobs:", 1)
-        refresh_job = jobs.split("\n  # assets/dashboard.svg and reports", 1)[0]
+        daily_guard = jobs.split("\n  refresh:", 1)[0]
+        refresh_job = jobs.split("\n  # assets/dashboard.svg and reports", 1)[0].split("\n  refresh:", 1)[1]
         self.assertNotIn("group: iptv-epg-refresh-${{ github.ref }}", workflow)
-        self.assertIn("group: epg-refresh-run-v2", top_level)
-        self.assertIn("cancel-in-progress: false", top_level)
-        self.assertNotIn("queue: max", top_level)
+        self.assertNotIn("\nconcurrency:", top_level)
+        self.assertIn("group: epg-refresh-daily-guard-v1", daily_guard)
+        self.assertIn("cancel-in-progress: false", daily_guard)
+        self.assertIn("queue: max", daily_guard)
+        self.assertIn("group: epg-refresh-publisher-v3", refresh_job)
+        self.assertIn("cancel-in-progress: false", refresh_job)
+        self.assertIn("queue: max", refresh_job)
         self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
         self.assertIn("validate_report_freshness.py --mode epg", refresh_job)
         self.assertIn("Skip superseded queued EPG refresh", workflow)
