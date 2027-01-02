@@ -1101,6 +1101,7 @@ def main():
     ]
     for path in PLAYLISTS:
         records = playlist_records(path)
+        # Keep the published mapping report limited to active master identities; Review/Backup rows are not EPG targets.
         active_for_file = [x for x in records if x["tvg_id"] and x["group"] not in INACTIVE_GROUPS]
         active_for_file_ids = {x["tvg_id"] for x in active_for_file}
         mapped_for_file = {cid for cid in active_for_file_ids if mapping_by_id.get(cid, {}).get("epg_id")}
