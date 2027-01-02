@@ -52,6 +52,10 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             "Mahaa Max": "Indian Entertainment",
             "Swantham": "Indian Entertainment",
             "Express Entertainment": "Pakistani",
+            "ATN Bangla UK": "Bangladesh",
+            "NTV Europe": "Bangladesh",
+            "Iqra Bangla": "Religious",
+            "Kerala Vision": "Indian Entertainment",
         }
         for name, group in expected.items():
             rows = self.primary_rows(name)
