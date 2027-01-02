@@ -17,7 +17,7 @@ def read_entries():
             if current:
                 entries.append(current)
             head, display = line.split(",", 1)
-            attrs = dict(re.findall(r'([\\w-]+)="([^"]*)"', head))
+            attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', head))
             current = {"name": display.strip(), "attrs": attrs, "url": ""}
         elif current and line.strip() and not line.startswith("#"):
             current["url"] = line.strip()
@@ -119,6 +119,23 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
         for entry in self.entries:
             self.assertIsNone(re.search(r"\(\s*\d{3,4}[pi]\s*\)$", entry["name"]),
                               entry["name"])
+
+
+    def test_only_official_hd_brand_suffixes_are_retained(self):
+        official = {"nagorik hd", "star gold hd", "star movies hd",
+                    "zee bangla hd", "zee telugu hd"}
+        for entry in self.entries:
+            name = entry["attrs"]["tvg-name"].casefold()
+            if name in official:
+                continue
+            self.assertIsNone(re.search(r"\\s+(?:\\d{3,4}[pi]|fhd|uhd|hd|sd)$", name, re.I),
+                              entry["name"])
+
+    def test_enter10_backup_uses_the_primary_epg_identity(self):
+        rows = [e for e in self.rows("Enterr10 Bangla")
+                if e["attrs"].get("group-title") == "Backup"]
+        self.assertTrue(rows)
+        self.assertTrue(all(e["attrs"].get("tvg-id") == "Enter10Bangla.in" for e in rows))
 
 
 if __name__ == "__main__":
