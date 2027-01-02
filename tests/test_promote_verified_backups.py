@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import patch
 
-from scripts.promote_verified_backups import identity, metadata, parse_records, promote
+from scripts.promote_verified_backups import metadata, parse_records, promote
 
 
 class VerifiedBackupPromotionTests(unittest.TestCase):
