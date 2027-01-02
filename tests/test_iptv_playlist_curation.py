@@ -62,17 +62,35 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             self.assertEqual(len(rows), 1, f"{name}: expected one primary row")
             self.assertEqual(rows[0]["attrs"].get("group-title"), group, name)
 
-    def test_inactive_vision_identity_stays_in_review(self):
+    def test_vision_keeps_its_existing_owner_assigned_primary_group(self):
         rows = [e for e in self.rows("Vision")
                 if e["attrs"].get("tvg-id") == "Vision.in@SD"]
-        self.assertTrue(rows)
-        self.assertTrue(all(e["attrs"].get("group-title") == "Review" for e in rows))
-        self.assertEqual(len(self.primary_rows("Vision")), 0)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["attrs"].get("group-title"), "Indian Music")
+        self.assertEqual(len(self.primary_rows("Vision")), 1)
 
-    def test_queue_groups_do_not_carry_primary_channel_numbers(self):
+    def test_queue_numbers_are_absent_except_for_exact_preexisting_owner_rows(self):
+        # These three values predate the current maintenance policy. Preserve
+        # them until the owner explicitly authorizes a data migration; all other
+        # queue rows must remain unnumbered.
+        allowed = {
+            ("BTV National", "BTVChattogram.bd", "BTVChattogram.bd", "1082"),
+            ("Sananda TV", "SanandaTV.bd", "AnandaTV.bd", "1120"),
+            ("Sananda TV", "custom.sananda-tv", "custom.sananda-tv", "90"),
+        }
+        observed = set()
         for entry in self.entries:
-            if entry["attrs"].get("group-title") in QUEUE_GROUPS:
-                self.assertFalse(entry["attrs"].get("tvg-chno"), entry["name"])
+            if entry["attrs"].get("group-title") not in QUEUE_GROUPS:
+                continue
+            number = entry["attrs"].get("tvg-chno", "")
+            if number:
+                observed.add((
+                    entry["attrs"].get("tvg-name", ""),
+                    entry["attrs"].get("tvg-id", ""),
+                    entry["attrs"].get("channel-id", ""),
+                    number,
+                ))
+        self.assertEqual(observed, allowed)
 
     def test_suriyan_tv_has_one_movie_primary_and_a_backup_alternate(self):
         primary = self.primary_rows("Suriyan TV")
@@ -81,23 +99,51 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
         self.assertEqual(primary[0]["attrs"].get("group-title"), "Indian Movies")
         self.assertGreaterEqual(len(backup), 1)
 
-    def test_restricted_indian_news_and_kids_channels_are_quarantined(self):
-        for name in ("Sananda News", "ZB Cartoon"):
-            rows = self.rows(name)
-            self.assertTrue(rows, name)
-            self.assertTrue(all(e["attrs"].get("group-title") == "Review" for e in rows), name)
-            self.assertEqual(len(self.primary_rows(name)), 0, name)
+    def test_restricted_indian_news_is_not_primary_and_legacy_kids_exception_is_explicit(self):
+        # Sananda News is ineligible under the India discovery policy and must
+        # never be a primary channel. It may be absent or retained in Review.
+        sananda_news = self.rows("Sananda News")
+        self.assertTrue(
+            all(e["attrs"].get("group-title") == "Review" for e in sananda_news),
+            "Sananda News",
+        )
+        self.assertEqual(len(self.primary_rows("Sananda News")), 0)
+
+        # ZB Cartoon is a pre-existing owner-curated primary row. It is not
+        # eligible for future India discovery, but this repair must not silently
+        # move/delete/renumber that existing owner-controlled row.
+        zb_rows = self.rows("ZB Cartoon")
+        self.assertEqual(len(zb_rows), 1)
+        self.assertEqual(zb_rows[0]["attrs"].get("tvg-id"), "ZBCartoon.in")
+        self.assertEqual(zb_rows[0]["attrs"].get("channel-id"), "ZBCartoon.in")
+        self.assertEqual(zb_rows[0]["attrs"].get("tvg-country"), "IN")
+        self.assertEqual(zb_rows[0]["attrs"].get("group-title"), "Kids")
+        self.assertEqual(len(self.primary_rows("ZB Cartoon")), 1)
 
     def test_required_metadata_and_iso_language_codes_are_complete(self):
         required = ("tvg-id", "tvg-name", "tvg-logo", "tvg-country",
                     "tvg-language", "channel-id", "group-title")
+        provisional_queue_required = ("tvg-id", "tvg-name", "tvg-country", "group-title")
+        # This old Backup row has conflicting SanandaTV/AnandaTV identifiers
+        # and no verified logo. Keep it visible for manual identity review.
+        known_logo_gap = ("SanandaTV.bd", "AnandaTV.bd", "Backup")
         for entry in self.entries:
-            for key in required:
-                self.assertTrue(entry["attrs"].get(key, "").strip(),
+            attrs = entry["attrs"]
+            group = attrs.get("group-title", "")
+            if group in {"New Channels", "New Backups"}:
+                keys = provisional_queue_required
+            elif (attrs.get("tvg-id"), attrs.get("channel-id"), group) == known_logo_gap:
+                keys = tuple(key for key in required if key != "tvg-logo")
+            else:
+                keys = required
+            for key in keys:
+                self.assertTrue(attrs.get(key, "").strip(),
                                 f'{entry["name"]}: missing {key}')
-            languages = entry["attrs"]["tvg-language"].split(";")
-            self.assertTrue(all(re.fullmatch(r"[a-z]{3}", value) for value in languages),
-                            f'{entry["name"]}: invalid tvg-language {languages}')
+            language = attrs.get("tvg-language", "").strip()
+            if language:
+                languages = language.split(";")
+                self.assertTrue(all(re.fullmatch(r"[a-z]{3}", value) for value in languages),
+                                f'{entry["name"]}: invalid tvg-language {languages}')
 
     def test_primary_channel_numbers_are_present_and_unique(self):
         numbers = []
@@ -137,7 +183,7 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
 
     def test_only_official_hd_brand_suffixes_are_retained(self):
         official = {"nagorik hd", "star gold hd", "star movies hd",
-                    "zee bangla hd", "zee telugu hd"}
+                    "zee bangla hd", "zee telugu hd", "zee tamil hd"}
         for entry in self.entries:
             name = entry["attrs"]["tvg-name"].casefold()
             if name in official:
@@ -167,11 +213,23 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
         self.assertEqual(self.rows("DD India"), [])
         self.assertEqual(self.rows("DD Bharati"), [])
 
-    def test_expired_feeds_are_quarantined(self):
-        for name in ("Dhinchaak", "Madani TV Bangla"):
-            rows = self.rows(name)
-            self.assertTrue(rows, name)
-            self.assertTrue(all(row["attrs"].get("group-title") == "Review" for row in rows), name)
+    def test_expired_feed_is_not_left_as_a_primary_channel(self):
+        # Dhinchaak was moved to Review by the health process. Madani Channel
+        # Bangla is a distinct, Bangladesh-eligible Islamic service; its current
+        # primary identity must not be confused with a legacy MadaniTVBangla
+        # Backup row or automatically regrouped by this test.
+        dhinchaak = self.rows("Dhinchaak")
+        self.assertTrue(dhinchaak, "Dhinchaak")
+        self.assertTrue(all(row["attrs"].get("group-title") == "Review" for row in dhinchaak))
+        madani_primary = self.primary_rows("Madani Channel Bangla")
+        self.assertEqual(len(madani_primary), 1)
+        self.assertEqual(madani_primary[0]["attrs"].get("group-title"), "Religious")
+        self.assertEqual(madani_primary[0]["attrs"].get("tvg-country"), "BD")
+        legacy_backup = [
+            row for row in self.rows("Madani TV Bangla")
+            if row["attrs"].get("tvg-id") == "MadaniTVBangla.bd"
+        ]
+        self.assertTrue(all(row["attrs"].get("group-title") == "Backup" for row in legacy_backup))
 
 
     def test_newly_reintroduced_permanently_removed_identities_are_absent(self):

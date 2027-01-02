@@ -193,6 +193,45 @@ def verify(playlist: Path, state: Path):
     before, after = saved["rows"], records(playlist)
     failures = []
 
+    # Existing owner-assigned numbers are immutable. Blank primary numbers may
+    # be filled only after the previous maximum, sequentially in the original
+    # playlist row order. This implements the workflow's documented
+    # fill-missing-only exception without authorizing renumbering or queue edits.
+    baseline_primary_numbers = [
+        int(str(row.get("number", "")).strip())
+        for row in before
+        if str(row.get("group", "")).strip() in PRIMARY_GROUPS
+        and str(row.get("number", "")).strip().isdigit()
+        and int(str(row.get("number", "")).strip()) > 0
+    ]
+    baseline_primary_max = max(baseline_primary_numbers, default=0)
+    blank_primary_fills = []
+    for old_row in before:
+        old_group = str(old_row.get("group", "")).strip()
+        if old_group not in PRIMARY_GROUPS or str(old_row.get("number", "")).strip():
+            continue
+        matches = [
+            row for row in after
+            if str(row.get("url", "")) == str(old_row.get("url", ""))
+            and str(row.get("group", "")).strip() == old_group
+        ]
+        if len(matches) == 1:
+            number = str(matches[0].get("number", "")).strip()
+            if number:
+                blank_primary_fills.append((str(old_row.get("url", "")), number))
+    expected_fill_numbers = [
+        str(baseline_primary_max + index + 1)
+        for index in range(len(blank_primary_fills))
+    ]
+    valid_blank_primary_fills = (
+        {
+            (url, number)
+            for url, number in blank_primary_fills
+        }
+        if [number for _, number in blank_primary_fills] == expected_fill_numbers
+        else set()
+    )
+
     current_registry = category_registry(playlist)
     expected_registry = list(saved.get("category_registry") or [])
     # A one-time migration from the legacy registry to the owner-approved
@@ -498,10 +537,15 @@ def verify(playlist: Path, state: Path):
                     (backup_promotion or review_promotion or new_channel_promotion or new_backup_primary_promotion)
                     and new_number.isdigit() and int(new_number) > 0
                 )
-                # Existing primary rows are owner-curated: a blank channel number is
-                # immutable during routine maintenance. Only an explicitly approved
-                # Backup-to-primary promotion may receive a new primary number.
-                if not valid_promotion_number:
+                valid_blank_primary_fill = (
+                    old_group in PRIMARY_GROUPS
+                    and new_group == old_group
+                    and (url, new_number) in valid_blank_primary_fills
+                )
+                # Existing numbers are immutable. A blank primary value may be
+                # backfilled only as the next sequential number after the previous
+                # maximum; the group, stream URL and row order remain unchanged.
+                if not (valid_promotion_number or valid_blank_primary_fill):
                     failures.append(f"Invalid number fill for {new['name']}: {new_number!r}.")
 
     before_conflicts = saved.get("identity_conflicts", {})

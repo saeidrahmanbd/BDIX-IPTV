@@ -183,6 +183,9 @@ IPTV_KNOWN_INDIAN_CATEGORY_IDS = {
     "vtu.in": "education", "dishatv.in": "religious", "shekinahtv.in": "religious", "darshanatv.in": "religious",
     "ddkisan.in": "knowledge", "krishidarshan.in": "knowledge", "cvrhealth.in": "knowledge",
     "ayushnextcommunicationnetwork.in": "knowledge",
+    # Exact provider IDs verified as Indian news and non-Islamic religious TV.
+    "apn.in": "news",
+    "nijamtv.in": "religious",
 }
 
 
@@ -973,7 +976,31 @@ def normalize_queue_logo(extinf_line: str, logo_root: Path = Path("logos")) -> s
     )
 
 
+QUEUE_RESOLUTION_RE = re.compile(r"\s*\(\s*\d{3,4}[pi]\s*\)", re.I)
+QUEUE_DISPLAY_GROUPS = {"new channels", "new backup", "new backups"}
 
+
+def normalize_queue_display_name(extinf_line: str) -> str:
+    """Remove technical resolution labels from discovery-queue names only."""
+    head, display = split_extinf(extinf_line)
+    group = (attrs(head).get("group-title") or "").strip().casefold()
+    if group not in QUEUE_DISPLAY_GROUPS:
+        return extinf_line
+
+    def clean(value: str) -> str:
+        return re.sub(r"\s{2,}", " ", QUEUE_RESOLUTION_RE.sub("", str(value or ""))).strip()
+
+    display = clean(display)
+    match = re.search(r'\btvg-name="([^"]*)"', head)
+    if match:
+        tvg_name = clean(match.group(1))
+        head = re.sub(
+            r'\btvg-name="[^"]*"',
+            lambda _: f'tvg-name="{tvg_name}"',
+            head,
+            count=1,
+        )
+    return head + "," + display
 
 def set_group_title(extinf_line: str, group: str) -> str:
     return re.sub(
@@ -1047,6 +1074,11 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
                 block[0] = set_group_title(block[0], "New Channels")
                 moved_to_channels.append(name)
                 kept_new_channel_keys.update(keys)
+        # Apply queue-only display cleanup after original names were used for
+        # identity classification and audit reporting.
+        info_index = next((i for i, line in enumerate(block) if line.startswith("#EXTINF:")), None)
+        if info_index is not None:
+            block[info_index] = normalize_queue_display_name(block[info_index])
         kept.append(block)
 
     # Reclassified rows must remain in contiguous queue blocks. Preserve the
@@ -1134,7 +1166,7 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
             if reason:
                 removed.append(name or "(unnamed)")
                 continue
-            block[0] = normalize_queue_logo(extinf_line)
+            block[0] = normalize_queue_display_name(normalize_queue_logo(extinf_line))
         kept.extend(block)
     result = "\n".join(prefix + kept).rstrip() + "\n"
     return result, removed
@@ -1161,8 +1193,9 @@ def extinf(a: dict[str, str], name: str, group: str, country: str) -> str:
 
 
 def queue_extinf(a: dict[str, str], name: str, group: str, country: str, logo_root: Path = Path("logos")) -> str:
-    """Build a candidate row and enforce the local-authentic-logo-only queue rule."""
-    return normalize_queue_logo(extinf(a, name, group, country), logo_root)
+    """Build a candidate row and enforce queue-name and local-authentic-logo rules."""
+    line = normalize_queue_display_name(extinf(a, name, group, country))
+    return normalize_queue_logo(line, logo_root)
 
 
 def insert_queue_rows(current_lines, group, additions, registry):

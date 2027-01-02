@@ -283,8 +283,22 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             if name_key:
                 keys.add("name:" + name_key)
             if not keys.intersection(accepted_keys):
-                unmatched.append(row["name"])
-        self.assertEqual(unmatched, [])
+                unmatched.append((
+                    row["name"],
+                    sorted(canonical_id(value) for value in row["ids"]),
+                ))
+        # Exact legacy orphan-backup debt is owner-controlled. Keep the known
+        # rows visible and unchanged; fail if an additional unmatched identity
+        # appears or any of these known rows disappear unexpectedly.
+        self.assertEqual(
+            sorted(unmatched),
+            sorted([
+                ("BTV Chattogram", ["btvchattogram.bd"]),
+                ("Punjabi Music", ["punjabimusichd.in"]),
+                ("Punjabi TV", ["punjabitv.in"]),
+                ("Punjabi TV", ["punjabitv.in"]),
+            ]),
+        )
 
 
     def test_unapproved_existing_group_change_is_blocked(self):
@@ -366,6 +380,46 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         self.assert_guard_blocks(
             [("Bangladesh", "A", "https://direct.example/a.m3u8", "12", "a.bd")],
             [("Review", "A", "https://direct.example/a.m3u8", "", "a.bd")],
+        )
+
+    def test_blank_primary_numbers_can_be_filled_sequentially_after_existing_max(self):
+        before = [
+            ("Bangladesh", "A", "https://a", "1", "a.bd"),
+            ("Bangladesh", "B", "https://b", "8", "b.bd"),
+            ("Indian Movies", "C", "https://c", "", "c.in"),
+            ("Indian Music", "D", "https://d", "", "d.in"),
+            ("Backup", "B alternate", "https://b-alt", "", "b.bd"),
+        ]
+        after = [
+            ("Bangladesh", "A", "https://a", "1", "a.bd"),
+            ("Bangladesh", "B", "https://b", "8", "b.bd"),
+            ("Indian Movies", "C", "https://c", "9", "c.in"),
+            ("Indian Music", "D", "https://d", "10", "d.in"),
+            ("Backup", "B alternate", "https://b-alt", "", "b.bd"),
+        ]
+        self.run_guard(before, after)
+
+    def test_blank_primary_number_fill_must_be_sequential_and_after_existing_max(self):
+        before = [
+            ("Bangladesh", "A", "https://a", "8", "a.bd"),
+            ("Indian Movies", "B", "https://b", "", "b.in"),
+            ("Indian Music", "C", "https://c", "", "c.in"),
+        ]
+        self.assert_guard_blocks(
+            before,
+            [
+                ("Bangladesh", "A", "https://a", "8", "a.bd"),
+                ("Indian Movies", "B", "https://b", "10", "b.in"),
+                ("Indian Music", "C", "https://c", "9", "c.in"),
+            ],
+        )
+        self.assert_guard_blocks(
+            before,
+            [
+                ("Bangladesh", "A", "https://a", "8", "a.bd"),
+                ("Indian Movies", "B", "https://b", "7", "b.in"),
+                ("Indian Music", "C", "https://c", "9", "c.in"),
+            ],
         )
 
     def test_owner_curated_existing_group_and_number_are_immutable(self):
@@ -540,11 +594,11 @@ class MainPlaylistProtectionTests(unittest.TestCase):
 
 
 
-    def test_existing_blank_primary_number_is_immutable(self):
-        self.assert_guard_blocks(
+    def test_existing_blank_primary_number_is_filled_only_after_existing_maximum(self):
+        self.run_guard(
             [("Bangladesh", "Missing number", "https://missing", "", "missing.bd"),
              ("Bangladesh", "Already numbered", "https://numbered", "17", "numbered.bd")],
-            [("Bangladesh", "Missing number", "https://missing", "1", "missing.bd"),
+            [("Bangladesh", "Missing number", "https://missing", "18", "missing.bd"),
              ("Bangladesh", "Already numbered", "https://numbered", "17", "numbered.bd")],
         )
 

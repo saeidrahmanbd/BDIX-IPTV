@@ -299,7 +299,8 @@ jobs:
             chmod 0444 /tmp/International-Playlist.maint-pre.m3u
             python scripts/normalize_metadata.py
             # Credential-bearing routes stay in owner-selected groups; audit/risk reports flag them for manual review.
-            # IPTV is owner-curated: never assign or change existing channel numbers.
+            # Existing owner-assigned numbers are immutable. Blank primary numbers only
+            # may be filled sequentially after the current maximum, without moving rows.
             if grep -Eiq 'group-title="New"' IPTV-Playlist.m3u; then echo '::error::Forbidden staging playlist category detected after normalization.'; exit 1; fi
             python scripts/country_verification.py validate IPTV-Playlist.m3u
             # Exact owner-authorized Backup candidates are promoted only after live stream and local-logo verification.
@@ -324,6 +325,10 @@ jobs:
             # fingerprint report against both completed playlist byte streams.
             python scripts/iptv_metadata_backfill.py
             python scripts/backfill_cross_playlist_metadata.py
+            # Fill only blank primary channel numbers after the existing maximum.
+            # The protection guard separately verifies no existing number, group,
+            # playlist row order or stream URL was changed.
+            python scripts/renumber_active_channels.py --fill-missing-only
             # Convert all referenced logos, including the three supplied assets, to verified PNGs.
             python scripts/convert_referenced_logos_to_png.py
             # Cross-playlist backfill may correct IPTV metadata after the IPTV-specific
