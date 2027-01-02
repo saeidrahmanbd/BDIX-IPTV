@@ -678,5 +678,71 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         self.assertFalse(guard.is_authorized_removal(info.replace('New Channels','New Backups'), url))
         self.assertFalse(guard.is_authorized_removal(info.replace('SteelbirdMusic.in','other.in'), url))
 
+
+    def test_exact_owner_authorized_direct_primary_additions_are_allowed(self):
+        before = [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")]
+        after = before + [
+            ("Bangladesh", "BTV Chattogram", "https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8", "1082", "BTVChattogram.bd"),
+            ("Bangladesh", "Channel 24", "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/playlist.m3u8", "1083", "Channel24.bd"),
+            ("Bangladesh", "Star News", "https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8", "1084", "StarNews.bd@SD"),
+        ]
+        self.run_guard(before, after)
+
+    def test_direct_primary_addition_allowlist_requires_exact_url(self):
+        self.assert_guard_blocks(
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")],
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("Bangladesh", "BTV Chattogram", "https://wrong.example/btv.m3u8", "1082", "BTVChattogram.bd")],
+        )
+
+    def test_me_tv_review_row_can_be_promoted_with_exact_owner_approval(self):
+        url = "http://103.175.242.10:8080/metv/index.m3u8"
+        self.run_guard(
+            [("Review", "Me TV", url, "", "MeTV.bd")],
+            [("Bangladesh", "Me TV", url, "1085", "MeTV.bd")],
+        )
+
+    def test_exact_owner_authorized_direct_backup_additions_are_allowed(self):
+        me_url = "http://103.175.242.10:8080/metv/index.m3u8"
+        before = [
+            ("Bangladesh", "Channel I", "https://primary.example/channel-i.m3u8", "19", "ChannelI.bd"),
+            ("Indian Bangla", "Prime TV", "https://primary.example/prime.m3u8", "86", "custom.tentvprime"),
+            ("Indian Bangla", "Zee Bangla", "https://primary.example/zee.m3u8", "1063", "ZeeBangla.in@HD"),
+            ("Pakistani", "Ary Digital", "https://primary.example/ary.m3u8", "424", "ary.digital.pk"),
+            ("Sports", "Ten Sports", "https://primary.example/ten.m3u8", "588", "TenSports.pk"),
+            ("Religious", "Peace TV Bangla", "https://primary.example/peace.m3u8", "985", "PeaceTVBangla.ae"),
+            ("Review", "Me TV", me_url, "", "MeTV.bd"),
+        ]
+        after = [
+            ("Bangladesh", "Channel I", "https://primary.example/channel-i.m3u8", "19", "ChannelI.bd"),
+            ("Bangladesh", "Me TV", me_url, "1085", "MeTV.bd"),
+            ("Indian Bangla", "Prime TV", "https://primary.example/prime.m3u8", "86", "custom.tentvprime"),
+            ("Indian Bangla", "Zee Bangla", "https://primary.example/zee.m3u8", "1063", "ZeeBangla.in@HD"),
+            ("Pakistani", "Ary Digital", "https://primary.example/ary.m3u8", "424", "ary.digital.pk"),
+            ("Sports", "Ten Sports", "https://primary.example/ten.m3u8", "588", "TenSports.pk"),
+            ("Religious", "Peace TV Bangla", "https://primary.example/peace.m3u8", "985", "PeaceTVBangla.ae"),
+            ("Backup", "Ary Digital", "https://live.incableinternet.com/ary-digital/master.m3u8", "", "ary.digital.pk"),
+            ("Backup", "Channel I", "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8", "", "ChannelI.bd"),
+            ("Backup", "Me TV", "https://iptvbd.live/metv1080/1080.m3u8", "", "MeTV.bd"),
+            ("Backup", "Peace TV Bangla", "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8", "", "PeaceTVBangla.ae"),
+            ("Backup", "Prime TV", "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/playlist.m3u8", "", "custom.tentvprime"),
+            ("Backup", "Ten Sports", "https://cdn4.mjunoon.tv:8087/streamtest/157-3M/chunks.m3u8", "", "TenSports.pk"),
+            ("Backup", "Zee Bangla", "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8", "", "ZeeBangla.in@HD"),
+        ]
+        self.run_guard(before, after)
+
+    def test_direct_backup_addition_requires_exact_url_and_primary_identity(self):
+        url = "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8"
+        self.assert_guard_blocks(
+            [("Bangladesh", "Channel I", "https://primary.example/channel-i.m3u8", "19", "ChannelI.bd")],
+            [("Bangladesh", "Channel I", "https://primary.example/channel-i.m3u8", "19", "ChannelI.bd"),
+             ("Backup", "Channel I", "https://wrong.example/changed.m3u8", "", "ChannelI.bd")],
+        )
+        self.assert_guard_blocks(
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")],
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("Backup", "Channel I", url, "", "ChannelI.bd")],
+        )
+
 if __name__ == "__main__":
     unittest.main()

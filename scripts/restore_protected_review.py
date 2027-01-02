@@ -167,6 +167,7 @@ AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
     "keralatodaytv": ("https://live.skystream.in/live/krlatoday/index.m3u8", "Review", "Indian Entertainment"),
     "zeebangla": ("https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8", "Review", "Indian Bangla"),
     "sindhtv": ("https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8", "Review", "Pakistani"),
+    "metv": ("http://103.175.242.10:8080/metv/index.m3u8", "Review", "Bangladesh"),
     # Reachable streams with verified identities; restore them to their proper groups.
     "shikortvcanada": (
         "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/tracks-v1a1/mono.m3u8",
@@ -280,6 +281,57 @@ def authorized_review_to_primary_target(
     ):
         return None
     return target_group
+
+
+
+# Exact owner-authorized direct additions are pinned by channel identity,
+# canonical IDs, exact URL and destination group.
+AUTHORIZED_DIRECT_PRIMARY_ADDITIONS = {
+    "btvchattogram": ("https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8", "BTVChattogram.bd", "Bangladesh"),
+    "channel24": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/playlist.m3u8", "Channel24.bd", "Bangladesh"),
+    "starnews": ("https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8", "StarNews.bd@SD", "Bangladesh"),
+}
+
+
+def authorized_direct_primary_addition(info: str, url: str, target_group: str) -> bool:
+    key = normalize_name(display_name(info))
+    rule = AUTHORIZED_DIRECT_PRIMARY_ADDITIONS.get(key)
+    if not rule:
+        return False
+    expected_url, expected_id, expected_group = rule
+    meta = attrs(info)
+    return (
+        group_of(info) == target_group == expected_group
+        and url.strip() == expected_url
+        and meta.get("tvg-id", "").strip() == expected_id
+        and meta.get("channel-id", "").strip() == expected_id
+    )
+
+
+AUTHORIZED_DIRECT_BACKUP_ADDITIONS = {
+    "channeli": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8", "ChannelI.bd"),
+    "metv": ("https://iptvbd.live/metv1080/1080.m3u8", "MeTV.bd"),
+    "primetv": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/playlist.m3u8", "custom.tentvprime"),
+    "zeebangla": ("https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8", "ZeeBangla.in@HD"),
+    "arydigital": ("https://live.incableinternet.com/ary-digital/master.m3u8", "ary.digital.pk"),
+    "peacetvbangla": ("https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8", "PeaceTVBangla.ae"),
+    "tensports": ("https://cdn4.mjunoon.tv:8087/streamtest/157-3M/chunks.m3u8", "TenSports.pk"),
+}
+
+
+def is_authorized_direct_backup_addition(info: str, url: str) -> bool:
+    key = normalize_name(display_name(info))
+    rule = AUTHORIZED_DIRECT_BACKUP_ADDITIONS.get(key)
+    if not rule:
+        return False
+    expected_url, expected_id = rule
+    meta = attrs(info)
+    return (
+        group_of(info) == "Backup"
+        and url.strip() == expected_url
+        and meta.get("tvg-id", "").strip() == expected_id
+        and meta.get("channel-id", "").strip() == expected_id
+    )
 
 
 AUTHORIZED_REVIEW_TO_BACKUP_MIGRATIONS = {
