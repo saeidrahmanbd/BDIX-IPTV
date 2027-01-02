@@ -42,9 +42,12 @@ SOURCE_FETCH_TIMEOUT_SECONDS = 90
 SOURCE_FETCH_WORKERS = 8
 
 EPG_ALIASES = {
+    # Keys are exact active master playlist tvg-id values.
     "SiSoloCalcio.it": ["Si Solo Calcio.it"],
     "DDHimachalPradesh.in@SD": ["ts1217", "1217", "LIVETV_LIVETVCHANNEL_DD_SHIMLA"],
-    "KappaTV.in@ALT1": ["jtv786", "786", "377"], "IqraBangla.uk": ["3914", "IqraBangla.uk", "IqraBangla.uk@SD"], "DeenTV.uk": ["1235", "DeenTV.uk", "DeenTV.uk@SD"],
+    "KappaTV.in@ALT1": ["jtv786", "786", "377"],
+    "IqraBangla.uk": ["3914", "IqraBangla.uk", "IqraBangla.uk@SD"],
+    "DeenTV.uk": ["1235", "DeenTV.uk", "DeenTV.uk@SD"],
     "ATNBanglaUK.uk": ["6753"],
     "SonyKALHindi.us": ["US1#Sony.KAL.us"],
     "SouthStation.in": ["SouthStation.in@HD"],
@@ -58,33 +61,23 @@ EPG_ALIASES = {
     "ShemarooTV.in@SD": ["Shemaroo.TV.in", "ShemarooTV.in", "577145", "143778", "ts818", "LIVETV_LIVETVCHANNEL_SHEMAROO_TV", "jtv1961", "1961"],
     "9XJalwa.in": ["9X.Jalwa.in", "407811", "9XJalwa.in", "INBC2800013L6", "LIVETV_LIVETVCHANNEL_9X_JALWA", "jtv440", "440"],
     "VasanthTV.in@SD": ["Vasanth.TV.in", "VASANTH.TV.in", "VasanthTV.in", "577216", "144068", "ts499", "LIVETV_LIVETVCHANNEL_VASANTH_TV", "jtv727", "727"],
-    # Exact display-name matches (after stripping quality tags) in fresh India
-    # provider feeds that are already in SOURCES (airtel/jiotv/yupptv). Checked
-    # 2026-10-26 against the feed repo's current files: each ID had >=20
-    # programme rows in the next 7 days and sample titles matched the channel.
-    # All are Indian-service (.in) playlist IDs; none is a Bangladesh identity.
     "EpicBharat.in@Digital": ["jtv3383"],
     "ThalaaTV.in@HD": ["6601"],
-    "DisneyChannel.in@HD": ["LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL_HD"],
-    # SunDirect GO / airtel exact-name matches (2026-10-26). Epic Music titles
-    # agree across both feeds (Astro Tunes, Sunrise 90's); airtel has more rows.
     "KeralaVision.in@SD": ["149044"],
     "ZBMusic.in@HD": ["jtv3319"],
-    # Verified against current JioTV/Dish TV source IDs for the same channels.
     "AmarBanglaDigital.in": ["jtv1962"],
     "EpicBhojpuriDigital.in": ["157803", "jtv3384"],
     "custom.historytv18hindi": ["History.TV18.HD.Hindi.in"],
     "custom.beinsports1": ["beIN_SPORTS1_DIGITAL_Mono_EN.bein"],
     "custom.beinsports2": ["beIN_SPORTS2_DIGITAL_Mono_EN.bein"],
     "custom.beinsports3": ["beIN_SPORTS3_DIGITAL_Mono_EN.bein"],
-    "custom.lequipe": ["L\'Equipe.fr"],
+    "custom.lequipe": ["L'Equipe.fr"],
     "custom.m4sport": ["m4.hu"],
     "custom.maxsport2": ["MAX.Sport.2.bg"],
     "custom.maxsport3": ["MAX.Sport.3.bg"],
     "custom.maxsport4": ["MAX.Sport.4.bg"],
     "custom.spiler1": ["Spíler1.TV.hu"],
     "custom.spiler2": ["Spíler2.TV.hu"],
-    # Verified India EPG source identities for the 2026-11-22 playlist import.
     "DDKashir.in@SD": ["DD.Kashir.in", "577429", "142788", "LIVETV_LIVETVCHANNEL_DD_KASHIR", "jtv716", "716"],
     "ETVPlus.in@HD": ["ETV.PLUS.in", "577159", "143030", "LIVETV_LIVETVCHANNEL_ETV_PLUS", "jtv2956", "jtv692", "692"],
     "ETVBeats.in@HD": ["IN4900002RV", "3559"],
@@ -96,17 +89,10 @@ EPG_ALIASES = {
 }
 
 EPG_LOCKS = {
-    # Retain existing provider IDs and accept the exact XMLTV IDs verified in
-    # the 2026-11-01 M3U4U export. These are UK diaspora services.
+    # Keys are exact active master playlist tvg-id values.
     "IqraBangla.uk": ["3914", "IqraBangla.uk", "IqraBangla.uk@SD"],
-    # ATN Bangla UK sits in the Bangladesh display group, so it must use
-    # explicit IDs only. The M3U4U ID is an exact match for this UK service.
-    # This does not relax matching for ATNBangla.bd or other domestic channels.
     "ATNBanglaUK.uk": ["6753", "ATNBanglaUK.uk", "ATNBanglaUK.uk@SD"],
-    # NTV Europe is a UK diaspora service; Sky’s exact GB#4540 identity is locked
-    # to this playlist ID despite the historical .bd origin suffix.
     "NTVEurope.bd": ["4540", "NTVEurope.bd", "NTVEurope.bd@SD"],
-    # Official broadcaster schedules use exact domestic playlist identities.
     "RTV.bd": ["RTV.bd"],
     "BTVNational.bd": ["BTVNational.bd"],
     "MaasrangaTV.bd": ["MaasrangaTV.bd"],
