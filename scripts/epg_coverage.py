@@ -44,7 +44,8 @@ SOURCE_FETCH_WORKERS = 8
 EPG_ALIASES = {
     "SiSoloCalcio.it": ["Si Solo Calcio.it"],
     "DDHimachalPradesh.in@SD": ["ts1217", "1217", "LIVETV_LIVETVCHANNEL_DD_SHIMLA"],
-    "KappaTV.in@ALT1": ["jtv786", "786", "377"], "DeenTV.uk": ["1235", "DeenTV.uk", "DeenTV.uk@SD"],
+    "KappaTV.in@ALT1": ["jtv786", "786", "377"], "IqraBangla.uk": ["3914", "IqraBangla.uk", "IqraBangla.uk@SD"], "DeenTV.uk": ["1235", "DeenTV.uk", "DeenTV.uk@SD"],
+    "ATNBanglaUK.uk": ["6753"],
     "SonyKALHindi.us": ["US1#Sony.KAL.us"],
     "SouthStation.in": ["SouthStation.in@HD"],
     "Enter10Bangla.in": ["ENTER10.BANGLA.in", "Enterr10Bangla.in", "Enterr10Bangla.in@SD"],
@@ -67,6 +68,7 @@ EPG_ALIASES = {
     "DisneyChannel.in@HD": ["LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL_HD"],
     # SunDirect GO / airtel exact-name matches (2026-10-26). Epic Music titles
     # agree across both feeds (Astro Tunes, Sunrise 90's); airtel has more rows.
+    "KeralaVision.in@SD": ["149044"],
     "ZBMusic.in@HD": ["jtv3319"],
     # Verified against current JioTV/Dish TV source IDs for the same channels.
     "AmarBanglaDigital.in": ["jtv1962"],
@@ -94,6 +96,13 @@ EPG_ALIASES = {
 }
 
 EPG_LOCKS = {
+    # Retain existing provider IDs and accept the exact XMLTV IDs verified in
+    # the 2026-11-01 M3U4U export. These are UK diaspora services.
+    "IqraBangla.uk": ["3914", "IqraBangla.uk", "IqraBangla.uk@SD"],
+    # ATN Bangla UK sits in the Bangladesh display group, so it must use
+    # explicit IDs only. The M3U4U ID is an exact match for this UK service.
+    # This does not relax matching for ATNBangla.bd or other domestic channels.
+    "ATNBanglaUK.uk": ["6753", "ATNBanglaUK.uk", "ATNBanglaUK.uk@SD"],
     # NTV Europe is a UK diaspora service; Sky’s exact GB#4540 identity is locked
     # to this playlist ID despite the historical .bd origin suffix.
     "NTVEurope.bd": ["4540", "NTVEurope.bd", "NTVEurope.bd@SD"],
