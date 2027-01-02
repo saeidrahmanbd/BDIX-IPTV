@@ -789,19 +789,25 @@ class EpgConfigTests(unittest.TestCase):
         self.assertNotIn("EPGPW_SOURCE_IDS", COV + GEN)
         self.assertNotIn("normalize_epgpw_source", COV + GEN)
 
-    def test_inactive_master_review_identities_are_not_epg_alias_targets(self):
+    def test_vision_is_active_but_not_an_epg_alias_without_schedule_evidence(self):
         aliases = epg_coverage.EPG_ALIASES
         self.assertNotIn("Vision.in@SD", aliases)
         self.assertNotIn("custom.willowextra", aliases)
         self.assertNotIn("custom.bbcworld", aliases)
         iptv = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
-        for channel_id in ("Vision.in@SD", "custom.willowextra"):
-            row = next(line for line in iptv.splitlines() if line.startswith("#EXTINF:") and f'tvg-id="{channel_id}"' in line)
-            self.assertIn('group-title="Review"', row)
-        # The International playlist may independently retain or retire these
-        # services: its health automation removes timed-out rows, so presence
-        # there is live state, not policy. The EPG builder is scoped to active
-        # Master identities, which the alias assertions above enforce.
+        vision = next(
+            line for line in iptv.splitlines()
+            if line.startswith("#EXTINF:") and 'tvg-id="Vision.in@SD"' in line
+        )
+        willow = next(
+            line for line in iptv.splitlines()
+            if line.startswith("#EXTINF:") and 'tvg-id="custom.willowextra"' in line
+        )
+        self.assertIn('group-title="Indian Music"', vision)
+        self.assertIn('group-title="Review"', willow)
+        # Vision remains an active owner-assigned playlist row, but this is not
+        # proof of a schedule source. Keep the EPG alias absent until exact
+        # current/future programmes are verified.
 
     def test_shared_source_cache_reuses_download_without_exposing_private_url(self):
         with tempfile.TemporaryDirectory() as tmp:
