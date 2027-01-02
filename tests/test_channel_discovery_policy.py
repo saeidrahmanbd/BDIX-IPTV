@@ -596,12 +596,38 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.org/nijam.m3u8\n"
             '#EXTINF:-1 tvg-id="PermittedMusic.in" tvg-name="Permitted Music" tvg-country="IN" group-title="New Channels",Permitted Music\n'
             "https://example.org/music.m3u8\n"
+            '#EXTINF:-1 tvg-id="APN.in@SD" tvg-name="APN" tvg-country="IN" group-title="Backup",APN\n'
+            "https://example.org/apn-backup.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(queue)
         self.assertEqual(removed, ["APN", "Nijam TV KB"])
-        self.assertNotIn(",APN", filtered)
-        self.assertNotIn(",Nijam TV KB", filtered)
+        self.assertNotIn('group-title="New Channels",APN', filtered)
+        self.assertNotIn('group-title="New Channels",Nijam TV KB', filtered)
         self.assertIn(",Permitted Music", filtered)
+        # Legacy Backup rows remain owner-controlled even when a discovery ID
+        # is later classified as ineligible for new-channel discovery.
+        self.assertIn('group-title="Backup",APN', filtered)
+
+    def test_known_exact_id_logo_fallback_uses_only_existing_repository_artwork(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / "logos"
+            root.mkdir()
+            logo = root / "abzy-dhakad-7dca30448c8821ab3ced.png"
+            logo.write_bytes(b"verified repository asset")
+            attrs = {
+                "tvg-id": "AbzyDhakad.in@SD",
+                "tvg-name": "Abzy Dhakad (480p)",
+                "tvg-country": "IN",
+            }
+            normalized = queue_extinf(attrs, "Abzy Dhakad (480p)", "New Channels", "India", root)
+            unknown = queue_extinf(
+                {"tvg-id": "DifferentBrand.in", "tvg-name": "Abzy Dhakad"},
+                "Abzy Dhakad", "New Channels", "India", root,
+            )
+        self.assertIn('tvg-name="Abzy Dhakad"', normalized)
+        self.assertIn('tvg-logo="logos/abzy-dhakad-7dca30448c8821ab3ced.png"', normalized)
+        self.assertTrue(normalized.endswith(",Abzy Dhakad"))
+        self.assertNotIn("tvg-logo=", unknown)
 
     def test_discovery_queue_display_names_drop_resolution_but_keep_official_branding(self):
         queue = (

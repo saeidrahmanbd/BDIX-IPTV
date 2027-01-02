@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
+Generated: **2027-01-02T16:20:22+06:00** (Asia/Dhaka)
 
 - Sources: 44 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.
@@ -14,9 +14,9 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.
 - Country-group threshold: **5** legitimate primary identities
 - Only newly qualified, country-verified, policy-compliant and playback-verified candidates are appended. Existing New Channels rows are rechecked against permanent bans, country identity, genre policy and channel type before the baseline is protected.
-- New channels: **95**
-- New backups: **356**
-- Rejected/held candidates: **84436**
+- New channels: **93**
+- New backups: **353**
+- Rejected/held candidates: **84441**
 - Bangladesh allows all genres; India and Pakistan allow only Movies, Music and Entertainment. Country proof is mandatory for every country.
 
 ## Source coverage
@@ -34,8 +34,6 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - India [https://iptv-org.github.io/iptv/countries/in.m3u]: eligible unique streams: 8
 - India [https://iptv-org.github.io/iptv/countries/in.m3u]: records: 833
 - India [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u]: records: 657
-- India [https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/India.m3u8]: country inherited from identical stream URL in another feed: 1
-- India [https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/India.m3u8]: eligible unique streams: 1
 - India [https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/India.m3u8]: records: 250
 - India [https://raw.githubusercontent.com/amazeyourself/m3u/main/ashokadigital.m3u]: records: 237
 - India [https://raw.githubusercontent.com/amazeyourself/m3u/main/ektv.m3u]: records: 275
@@ -83,8 +81,8 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - South Asia [https://raw.githubusercontent.com/SC-MX02/IPTV-BD/main/all_tv_playlist.m3u]: country inherited from identical stream URL in another feed: 73
 - South Asia [https://raw.githubusercontent.com/SC-MX02/IPTV-BD/main/all_tv_playlist.m3u]: eligible unique streams: 73
 - South Asia [https://raw.githubusercontent.com/SC-MX02/IPTV-BD/main/all_tv_playlist.m3u]: records: 18359
-- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: country inherited from identical stream URL in another feed: 8
-- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: eligible unique streams: 8
+- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: country inherited from identical stream URL in another feed: 6
+- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: eligible unique streams: 6
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: records: 11535
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u]: country inherited from identical stream URL in another feed: 3
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u]: eligible unique streams: 3
@@ -94,8 +92,8 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: records: 326
 - South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: records: 1390
 - South Asia [https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u]: records: 309
-- South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: country inherited from identical stream URL in another feed: 5
-- South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: eligible unique streams: 5
+- South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: country inherited from identical stream URL in another feed: 3
+- South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: eligible unique streams: 3
 - South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: records: 2021
 
 ## Rejection reasons
@@ -105,7 +103,8 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - Indian business channel is prohibited: 171
 - Indian education channel is prohibited: 294
 - Indian knowledge channel is prohibited: 40
-- Indian news channel is prohibited: 5358
+- Indian news channel is prohibited: 5365
+- Indian religious channel is prohibited: 4
 - PK country claim is not independently corroborated by a country-coded ID or matching streams on two source hosts: 2
 - Pakistani news channel is prohibited: 199
 - bad word (vod/test/proxy/...): 2
@@ -298,9 +297,9 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - country is unknown, conflicting, or outside Bangladesh/India/Pakistan: 24407
 - documentary/knowledge channels are not eligible for India/Pakistan discovery: 234
 - duplicate channel identity already staged in a discovery queue: 24
-- duplicate stream URL: 4229
+- duplicate stream URL: 4231
 - exceptional international news channel is excluded from automatic discovery: 22
-- genre is not positively verified as Movies, Music or Entertainment: 4659
+- genre is not positively verified as Movies, Music or Entertainment: 4651
 - held from automatic discovery until country identity is independently verified: 89
 - kids channels are not eligible for India/Pakistan discovery: 204
 - known Indian prohibited MH One Prime channel is prohibited: 17
@@ -322,7 +321,6 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - Star News (1080p) (source feed: Bangladesh) — http://103.135.253.32:8080/Star-News/index.m3u8
 - Aaj Entertainment (1080p) (source feed: Pakistan) — https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8
 - Abzy Dhakad (480p) (source feed: India) — https://d2lk5u59tns74c.cloudfront.net/out/v1/4fe6ab07a13543d6bdb2ec63b3e2df44/index.m3u8
-- APN (source feed: India) — https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
 - Asianet Plus (1080p) (source feed: India) — http://217.20.112.199/asianet/index.m3u8
 - Bflix Movies (576p) (source feed: India) — http://103.151.60.162:2122/play/a01e/index.m3u8?hls
 - Box Cinema (1080p) (source feed: India) — https://d3s7x6kmqcnb6b.cloudfront.net/d/distro001a/QK2TKFREGRYXDI8IJGHW/hls3/now,-1m/m.m3u8?ads.vf=l_Bw4LbbQO8
@@ -362,7 +360,6 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - Movies Now HD (1080p) (source feed: India) — http://103.135.253.32:8080/MOVIES-NOW/index.m3u8
 - Nakshatra Digital TV (576p) (source feed: India) — http://51.75.127.199:3141/nakshatradigitaltv/index.m3u8
 - NH BollyGold (1080p) (source feed: India) — https://0dc330e6408b4c3b9ac31fd37b121368.mediatailor.ap-south-1.amazonaws.com/v1/master/d367f9b863a7a04827f71ecab4cbeeb11f78a827/nh-bollygold-airtel/playlist.m3u8
-- Nijam TV KB (source feed: India) — https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
 - N Vision (1080p) (source feed: India) — https://ipcloud.live/nvision/nvisionhd/index.m3u8
 - One TV (720p) (source feed: India) — http://137.59.86.218:1935/live/onetv/playlist.m3u8
 - Pashto 1 (1080p) (source feed: Pakistan) — http://103.250.28.74:8000/play/a00t/index.m3u8
@@ -660,7 +657,6 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - Sony SAB HD (1080p) (source feed: India) — http://116.90.120.149:8000/play/a128/index.m3u8
 - Sony SAB (720p) (source feed: India) — https://drk6xq0vhn.gpcdn.net/live/sub_hd_abr/index.m3u8
 - Spondon (1080p) (source feed: India) — https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8
-- SRK TV (source feed: India) — https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8
 - Star Bharat HD (1080p) (source feed: India) — https://live.dinesh29.com.np/stream/jiotvplus/starbharathd/master.m3u8
 - Star Gold 2 (576p) (source feed: India) — http://51.75.127.199:3141/stargold2/index.m3u8
 - Star Gold 2 (576p) (source feed: India) — http://66.102.126.10:8000/play/a00g/index.m3u8
@@ -711,14 +707,12 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 - Star Vijay HD (1080p) (source feed: India) — http://149.71.34.166:8000/play/a06i/index.m3u8
 - Star Vijay (576p) (source feed: India) — http://51.75.127.199:3141/starvijay/index.m3u8
 - Star Vijay HD (1080p) (source feed: India) — https://live.dinesh29.com.np/stream/jiotvplus/starvijayhd/master.m3u8
-- Steelbird Music ᴴᴰ (source feed: India) — https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
 - Studio One + (720p) (source feed: India) — https://cdn-1.pishow.tv/live/276/master.m3u8
 - Studio Yuva (576p) (source feed: India) — https://mumt01.tangotv.in/STUDIOYUVA/index.m3u8
 - Sun TV HD (1080p) (source feed: India) — https://d2px1d6ssc60fw.cloudfront.net/SunTV/SunTV-HDR10-IN-index.m3u8
 - Suriyan TV (576p) (source feed: India) — https://stream.sscloud7.com/live/suriyantv/index.m3u8
 - Thanthi One (576p) (source feed: India) — https://mumbai-edge.smartplaytv.in/thanthione/index.m3u8
 - Thanthi One (576p) (source feed: India) — https://mumt02.tangotv.in/THANTHIONE/index.m3u8
-- TLC (source feed: India) — http://45.251.32.131:8096/TLC/index.m3u8
 - Tunes 6 (720p) (source feed: India) — https://stream.d6-pro.com/tunes6music/live/video.m3u8
 - &TV (576p) (source feed: India) — http://103.151.60.162:2122/play/a020/index.m3u8?hls
 - &TV (576p) (source feed: India) — http://103.229.254.25:7001/play/a09v/index.m3u8
@@ -777,263 +771,257 @@ Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2027-01-02T15:49:44+06:00
+- Run timestamp: 2027-01-02T16:31:45+06:00
 - Mode: iptv
-- New discovery entries probed: 451
-- Verified live media responses: 11
-- Verified first-time identities retained in New Channels: 8
-- Verified alternate streams retained in New Backups: 3
-- Inconclusive candidates excluded from discovery queues: 322
+- New discovery entries probed: 446
+- Verified live media responses: 5
+- Verified first-time identities retained in New Channels: 5
+- Verified alternate streams retained in New Backups: 0
+- Inconclusive candidates excluded from discovery queues: 329
 - Inconclusive new International candidates excluded from automatic queues: 0
 - Alternate streams classified as New Backups (primary queued this run): 0
 - Alternates excluded because no surviving primary identity remained: 0
 - Unverified Adult candidates excluded: 0
-- Unverified candidates excluded before manual-queue insertion: 322
-- Definitively dead new candidates removed: 118
+- Unverified candidates excluded before manual-queue insertion: 329
+- Definitively dead new candidates removed: 112
 - Duplicate newly discovered stream entries removed: 0
 - Duplicate primary candidates reclassified as alternate streams: 0
 - Existing country groups changed by discovery: 0
-- Probed entries localized to authentic repository logo assets (including entries later removed): 6
+- Probed entries localized to authentic repository logo assets (including entries later removed): 4
 - Probed entries excluded without authentic local logos: 0
-- Probed entries retained without authentic local logos (no placeholder used): 5
+- Probed entries retained without authentic local logos (no placeholder used): 1
 
 ### Probe results by host
-- 51.75.127.199: unknown=50; examples: Nakshatra Digital TV (576p), RS Bharat (576p), Sidharth Gold (576p)
-- 103.72.101.252: unknown=34; examples: Colors Gujarati Cinema (360p), Colors Kannada Cinema (576p), &flix HD (1080p)
-- 103.151.60.162: unknown=20; examples: Bflix Movies (576p), Epic Parivar (576p), Star Gold 2 HD (1080p)
-- live.dinesh29.com.np: unknown=19; examples: Vijay Takkar (576p), Asianet HD (1080p), Asianet Movies HD (1080p)
-- 149.71.34.166: unknown=17; examples: MNX HD (1080p), Pravah Picture HD (1080p), &xplor HD (1080p)
-- 103.135.253.32: unknown=14; examples: Star News (1080p), Movies Now + (1080p), Movies Now HD (1080p)
-- 103.213.31.109: unknown=12; examples: B4U Movies (720p), B4U Music (576p), Bhojpuri Cinema (720p)
-- owrcovcrpy.gpcdn.net: unknown=12; examples: Bangla Vision (1080p), BTV National (1080p), Channel 9 (1080p)
-- 66.102.126.10: unknown=11; examples: Star Gold Romance (576p), B4U Music (576p), Colors HD (1080p)
-- bozztv.com: dead=11; examples: Somoy News TV (1080p), Ananda TV (1080p), ATN News (1080p)
-- cdn-1.pishow.tv: dead=11; examples: Dhamaal (576p), Dhamaka Movies B4U (576p), DD National SD (576p)
-- cdn-3.pishow.tv: dead=10; examples: MK Tunes (720p) [Not 24/7], MK TV (720p) [Not 24/7], Public TV (720p)
-- cdn-2.pishow.tv: dead=9; examples: B4U Kadak, B4U Movies, B4U Music (576p)
-- mumt01.tangotv.in: dead=9; examples: Dabangg (576p), Maiboli (576p), Punjabi Beats HD (720p)
-- tvsen6.aynaott.com: dead=9; examples: Asian TV (720p), Bangla TV (720p), Bijoy TV (720p)
-- cdn-4.pishow.tv: dead=8; examples: Aakaash Aath (720p), Bhojpuri Cinema, Khushboo Bangla (720p)
-- mumt03.tangotv.in: dead=7; examples: Jaihind TV (576p), All Time Movies (576p), All Time Movies (576p)
-- mumt04.tangotv.in: dead=7; examples: E 24 (576p), Insync (576p), Movieplex (576p)
-- mumbai-edge.smartplaytv.in: dead=6; examples: Jaya Plus (576p), ETV Cinema HD (1080p), ETV Music (1080p)
-- mumt02.tangotv.in: unknown=6; examples: Brio TV (576p), DD Malayalam (576p), Mastiii (576p)
-- playyonogames.in: unknown=6; examples: &prive HD (1080p), &flix (1080p), &pictures (1080p)
-- trs1.aynaott.com: unknown=5; examples: Duronto TV (720p), All Time Movies (576p), E 24 (576p)
-- 103.185.24.134: unknown=4; examples: Enterr 10 Rangeela (1080p), Sony Max HD (1080p), Star Movies (India) HD (1080p)
-- 116.90.120.149: unknown=4; examples: Zee Power HD (1080p), Sony SAB HD (1080p), Star Gold Thrills (576p)
-- cdnb4u.wiseplayout.com: unknown=4; examples: B4U Bhojpuri (1080p), B4U Kadak (1080p) [Not 24/7], B4U Movies India (1080p)
-- fta.ektv.in: dead=4; examples: Captain (576p), Anmol TV (576p), Maha Punjabi (576p)
-- ml-pull-dvc-myco.io: unknown=4; examples: Aaj Entertainment (1080p), SAB TV (1080p), Bol Entertainment (1080p)
-- tvsen5.aynascope.net: dead=4; examples: ATN Bangla (720p), Maasranga TV (720p), NTV Europe (576p)
-- 103.157.248.140: unknown=3; examples: Romedy Now (576p), Star Gold Thrills (576p), Star Movies HD (1080p)
-- 103.165.93.31: unknown=3; examples: Colors Bangla HD (1080p), Sony Aath (576p), Zee Bangla HD (1080p)
-- 103.250.28.74: unknown=3; examples: Filmazia (576p), Pashto 1 (1080p), Play Entertainment (576p)
-- 116.90.120.151: unknown=3; examples: Geo Kahani (576p), Anmol Cinema (576p), Movies Now + (1080p)
-- 202.70.146.135: unknown=3; examples: Colors Cineplex Bollywood (576p), StarPlus HD (1080i), &TV HD (1080p)
-- 59.103.38.46: unknown=3; examples: Colors HD, MNX (576p), Sony Pal (576p)
-- 9xjio.wiseplayout.com: unknown=3; examples: 9X Jhakaas (1080p), 9XM, 9X Tashan (1080p)
-- drk6xq0vhn.gpcdn.net: dead=3; examples: Anmol TV (720p), Sony SAB (720p), &TV (720p)
-- mumbai-edge.smartplaytv.in: unknown=3; examples: Captain (576p), Public Music (576p), Thanthi One (576p)
-- nonprod-sports-cohort.jiocinema.com: unknown=3; examples: Colors Cineplex (1080p), Colors Cineplex Bollywood (576p), Colors Cineplex Superhits (576p)
-- tvsen3.aynaott.com: unknown=3; examples: B4U Music (576p), Music India (576p) [Geo-blocked], &pictures (720p)
-- 103.161.153.165: unknown=2; examples: Movies Now + (1080p), Movies Now HD (1080p)
-- 103.229.254.25: unknown=2; examples: Star Gold Select HD, &TV (576p)
-- 27.124.71.27: dead=2; examples: Movies Now HD (576p), Sony Aath (1080p)
-- cdn-6.pishow.tv: dead=2; examples: Fakt Marathi (720p) [Not 24/7], Maha Movie (576p)
-- d1g8wgjurz8via.cloudfront.net: unknown=2; examples: Zee Bangla Sonar (576p), Zee Cinema (576p)
-- d27zlkxhgwrfgo.cloudfront.net: unknown=2; examples: ETV Cinema HD (1080p), ETV Telugu HD (1080p)
-- epiconvh.akamaized.net: dead=2; examples: Ishara TV (1080p), ShowBox
-- live.maxtn.in: unknown=2; examples: Max Movies (1080p), Max Music (1080p)
-- live.yettelevision.com: unknown=2; examples: YET Max (720p), YET TV (720p)
-- live20.bozztv.com: unknown=2; examples: BS Film (576p), Deewana HD (540p)
-- sablive-ddpb.akamaized.net: unknown=2; examples: Maiboli (720p), Mastiii (1080p)
-- tvn3.chowdhury-shaheb.com: unknown=2; examples: DBC News (480p), RTV (480p)
-- tvsen4.aynaott.com: unknown=2; examples: Duronto TV (720p), Star Jalsha HD (720p)
-- tvsen5.aynaott.com: dead=2; examples: Duronto TV (720p), T Sports (1080p)
-- view.rcserver.in: dead=2; examples: RC Music (720p), RC Music (720p)
-- 0dc330e6408b4c3b9ac31fd37b121368.mediatailor.ap-south-1.amazonaws.com: dead=1; examples: NH BollyGold (1080p)
-- 103.121.6.5: unknown=1; examples: Star Maa Gold (576p)
-- 103.154.3.101: unknown=1; examples: Zee Biskope (576p)
-- 103.159.180.34: unknown=1; examples: Sony Max 1 (720p)
-- 103.16.24.4: unknown=1; examples: Zee Bangla (1080p)
-- 103.175.73.12: dead=1; examples: MoviePlex (576p)
-- 103.175.73.12: verified=1; examples: Zee Biskope (576p)
+- 51.75.127.199: unknown=50; examples: Nakshatra Digital TV, RS Bharat, Sidharth Gold
+- 103.72.101.252: unknown=34; examples: Colors Gujarati Cinema, Colors Kannada Cinema, &flix HD
+- 103.151.60.162: unknown=20; examples: Bflix Movies, Epic Parivar, Star Gold 2 HD
+- live.dinesh29.com.np: unknown=19; examples: Vijay Takkar, Asianet HD, Asianet Movies HD
+- 149.71.34.166: unknown=17; examples: MNX HD, Pravah Picture HD, &xplor HD
+- 103.135.253.32: unknown=14; examples: Star News, Movies Now +, Movies Now HD
+- 103.213.31.109: unknown=12; examples: B4U Movies, B4U Music, Bhojpuri Cinema
+- owrcovcrpy.gpcdn.net: unknown=12; examples: Bangla Vision, BTV National, Channel 9
+- 66.102.126.10: unknown=11; examples: Star Gold Romance, B4U Music, Colors HD
+- bozztv.com: dead=11; examples: Somoy News TV, Ananda TV, ATN News
+- cdn-1.pishow.tv: dead=11; examples: Dhamaal, Dhamaka Movies B4U, DD National SD
+- cdn-3.pishow.tv: dead=10; examples: MK Tunes [Not 24/7], MK TV [Not 24/7], Public TV
+- cdn-2.pishow.tv: dead=9; examples: B4U Kadak, B4U Movies, B4U Music
+- mumbai-edge.smartplaytv.in: unknown=9; examples: Jaya Plus, Captain, ETV Cinema HD
+- mumt01.tangotv.in: dead=9; examples: Dabangg, Maiboli, Punjabi Beats HD
+- tvsen6.aynaott.com: dead=9; examples: Asian TV, Bangla TV, Bijoy TV
+- cdn-4.pishow.tv: dead=8; examples: Aakaash Aath, Bhojpuri Cinema, Khushboo Bangla
+- mumt03.tangotv.in: dead=7; examples: Jaihind TV, All Time Movies, All Time Movies
+- mumt04.tangotv.in: dead=7; examples: E 24, Insync, Movieplex
+- mumt02.tangotv.in: unknown=6; examples: Brio TV, DD Malayalam, Mastiii
+- playyonogames.in: unknown=6; examples: &prive HD, &flix, &pictures
+- trs1.aynaott.com: unknown=5; examples: Duronto TV, All Time Movies, E 24
+- 103.185.24.134: unknown=4; examples: Enterr 10 Rangeela, Sony Max HD, Star Movies (India) HD
+- 116.90.120.149: unknown=4; examples: Zee Power HD, Sony SAB HD, Star Gold Thrills
+- cdnb4u.wiseplayout.com: unknown=4; examples: B4U Bhojpuri, B4U Kadak [Not 24/7], B4U Movies India
+- fta.ektv.in: dead=4; examples: Captain, Anmol TV, Maha Punjabi
+- ml-pull-dvc-myco.io: unknown=4; examples: Aaj Entertainment, SAB TV, Bol Entertainment
+- tvsen5.aynascope.net: dead=4; examples: ATN Bangla, Maasranga TV, NTV Europe
+- 103.157.248.140: unknown=3; examples: Romedy Now, Star Gold Thrills, Star Movies HD
+- 103.165.93.31: unknown=3; examples: Colors Bangla HD, Sony Aath, Zee Bangla HD
+- 103.250.28.74: unknown=3; examples: Filmazia, Pashto 1, Play Entertainment
+- 116.90.120.151: unknown=3; examples: Geo Kahani, Anmol Cinema, Movies Now +
+- 202.70.146.135: unknown=3; examples: Colors Cineplex Bollywood, StarPlus HD, &TV HD
+- 59.103.38.46: unknown=3; examples: Colors HD, MNX, Sony Pal
+- 9xjio.wiseplayout.com: unknown=3; examples: 9X Jhakaas, 9XM, 9X Tashan
+- drk6xq0vhn.gpcdn.net: dead=3; examples: Anmol TV, Sony SAB, &TV
+- nonprod-sports-cohort.jiocinema.com: unknown=3; examples: Colors Cineplex, Colors Cineplex Bollywood, Colors Cineplex Superhits
+- tvsen3.aynaott.com: unknown=3; examples: B4U Music, Music India [Geo-blocked], &pictures
+- 103.161.153.165: unknown=2; examples: Movies Now +, Movies Now HD
+- 103.229.254.25: unknown=2; examples: Star Gold Select HD, &TV
+- 27.124.71.27: dead=2; examples: Movies Now HD, Sony Aath
+- cdn-6.pishow.tv: dead=2; examples: Fakt Marathi [Not 24/7], Maha Movie
+- d1g8wgjurz8via.cloudfront.net: unknown=2; examples: Zee Bangla Sonar, Zee Cinema
+- d27zlkxhgwrfgo.cloudfront.net: unknown=2; examples: ETV Cinema HD, ETV Telugu HD
+- epiconvh.akamaized.net: dead=2; examples: Ishara TV, ShowBox
+- live.maxtn.in: unknown=2; examples: Max Movies, Max Music
+- live.yettelevision.com: unknown=2; examples: YET Max, YET TV
+- live20.bozztv.com: unknown=2; examples: BS Film, Deewana HD
+- sablive-ddpb.akamaized.net: unknown=2; examples: Maiboli, Mastiii
+- tvn3.chowdhury-shaheb.com: unknown=2; examples: DBC News, RTV
+- tvsen4.aynaott.com: unknown=2; examples: Duronto TV, Star Jalsha HD
+- tvsen5.aynaott.com: dead=2; examples: Duronto TV, T Sports
+- view.rcserver.in: dead=2; examples: RC Music, RC Music
+- 0dc330e6408b4c3b9ac31fd37b121368.mediatailor.ap-south-1.amazonaws.com: dead=1; examples: NH BollyGold
+- 103.121.6.5: unknown=1; examples: Star Maa Gold
+- 103.154.3.101: unknown=1; examples: Zee Biskope
+- 103.159.180.34: unknown=1; examples: Sony Max 1
+- 103.16.24.4: unknown=1; examples: Zee Bangla
+- 103.175.73.12: dead=1; examples: MoviePlex
+- 103.175.73.12: verified=1; examples: Zee Biskope
 - 103.199.161.254: unknown=1; examples: Isai Aruvi
-- 103.99.249.139: unknown=1; examples: Ananda TV (480p)
-- 137.59.86.218: unknown=1; examples: One TV (720p)
-- 202.70.146.135: dead=1; examples: Vijay Super (576p)
-- 217.20.112.199: dead=1; examples: Asianet Plus (1080p)
-- 217.20.112.199: unknown=1; examples: Zee Bangla HD (720p)
+- 103.99.249.139: unknown=1; examples: Ananda TV
+- 137.59.86.218: unknown=1; examples: One TV
+- 202.70.146.135: dead=1; examples: Vijay Super
+- 217.20.112.199: dead=1; examples: Asianet Plus
+- 217.20.112.199: unknown=1; examples: Zee Bangla HD
 - 27.116.22.53: unknown=1; examples: Sony Max 1
-- 45.251.32.131: verified=1; examples: TLC
 - amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv: unknown=1; examples: Zee Comedy Nation ᶠᴴᴰ
 - amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv: unknown=1; examples: Zee Cine Classic ᶠᴴᴰ
-- amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv: unknown=1; examples: Zee South Flix (1080p)
-- amg00877-b4unew-amg00877c2-lg-in-5260.playouts.now.amagi.tv: unknown=1; examples: B4U Movies (1080p) [Geo-blocked]
-- amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv: unknown=1; examples: B4U Movies (1080p)
-- amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv: unknown=1; examples: B4U Music (1080p)
-- amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv: unknown=1; examples: B4U Kadak (1080p)
-- amg01117-amg01117c1-amgplt0165.playout.now3.amagi.tv: unknown=1; examples: &TV (1080p)
-- amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv: unknown=1; examples: B4U Music (1080p)
-- amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv: unknown=1; examples: B4U Kadak (1080p)
-- amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv: unknown=1; examples: B4U Movies (1080p)
-- amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv: verified=1; examples: Cine Jomjomat (1080p)
-- amg17931-zee-amg17931c8-samsung-th-6526.playouts.now.amagi.tv: unknown=1; examples: Zee Bollymovies (1080p) [Geo-blocked]
+- amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv: unknown=1; examples: Zee South Flix
+- amg00877-b4unew-amg00877c2-lg-in-5260.playouts.now.amagi.tv: unknown=1; examples: B4U Movies [Geo-blocked]
+- amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv: unknown=1; examples: B4U Movies
+- amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv: unknown=1; examples: B4U Music
+- amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv: unknown=1; examples: B4U Kadak
+- amg01117-amg01117c1-amgplt0165.playout.now3.amagi.tv: unknown=1; examples: &TV
+- amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv: unknown=1; examples: B4U Music
+- amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv: unknown=1; examples: B4U Kadak
+- amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv: unknown=1; examples: B4U Movies
+- amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv: verified=1; examples: Cine Jomjomat
+- amg17931-zee-amg17931c8-samsung-th-6526.playouts.now.amagi.tv: unknown=1; examples: Zee Bollymovies [Geo-blocked]
 - b.jsrdn.com: unknown=1; examples: 9X Jalwa HD
-- cdn-7.pishow.tv: unknown=1; examples: Mazhavil Manorama HD (1080p)
-- cdn2.in: verified=1; examples: Steelbird Music ᴴᴰ
-- d12ee3o8yfkkhd.cloudfront.net: unknown=1; examples: ETV Plus HD (1080p)
-- d14c63magvk61v.cloudfront.net: unknown=1; examples: YRF Music (1080p)
-- d1msejlow1t3l4.cloudfront.net: verified=1; examples: APN
-- d1q7j6ha51ro6f.cloudfront.net: unknown=1; examples: ETV Cinema HD (1080p)
-- d2lk5u59tns74c.cloudfront.net: verified=1; examples: Abzy Dhakad (480p)
-- d2o8pibksxtln6.cloudfront.net: unknown=1; examples: Zee Tamil HD (1080p)
-- d2px1d6ssc60fw.cloudfront.net: unknown=1; examples: Sun TV HD (1080p)
-- d35j504z0x2vu2.cloudfront.net: unknown=1; examples: Balle Balle (1080p)
-- d3kdywbtdfbp9z.cloudfront.net: unknown=1; examples: Raj TV (1080p)
-- d3s7x6kmqcnb6b.cloudfront.net: unknown=1; examples: Box Cinema (1080p)
-- d8wpu6ewxtzy0.cloudfront.net: unknown=1; examples: Mahaa Max (1080p)
-- da86m1sqpm3o0.cloudfront.net: dead=1; examples: Asianet Movies HD (720p)
-- da86m1sqpm3o0.cloudfront.net: verified=1; examples: Zee Tamil HD (720p)
-- epiconvh.akamaized.net: verified=1; examples: Filamchi Bhojpuri (1080p)
-- ipcloud.live: unknown=1; examples: N Vision (1080p)
-- jk3lz82elw79-hls-live.5centscdn.com: dead=1; examples: Geo Kahani (360p)
-- lbgo.bozztv.com: unknown=1; examples: BS Film (576p)
+- cdn-7.pishow.tv: unknown=1; examples: Mazhavil Manorama HD
+- d12ee3o8yfkkhd.cloudfront.net: unknown=1; examples: ETV Plus HD
+- d14c63magvk61v.cloudfront.net: unknown=1; examples: YRF Music
+- d1q7j6ha51ro6f.cloudfront.net: unknown=1; examples: ETV Cinema HD
+- d2lk5u59tns74c.cloudfront.net: verified=1; examples: Abzy Dhakad
+- d2o8pibksxtln6.cloudfront.net: unknown=1; examples: Zee Tamil HD
+- d2px1d6ssc60fw.cloudfront.net: unknown=1; examples: Sun TV HD
+- d35j504z0x2vu2.cloudfront.net: unknown=1; examples: Balle Balle
+- d3kdywbtdfbp9z.cloudfront.net: unknown=1; examples: Raj TV
+- d3s7x6kmqcnb6b.cloudfront.net: unknown=1; examples: Box Cinema
+- d8wpu6ewxtzy0.cloudfront.net: unknown=1; examples: Mahaa Max
+- da86m1sqpm3o0.cloudfront.net: dead=1; examples: Asianet Movies HD
+- da86m1sqpm3o0.cloudfront.net: verified=1; examples: Zee Tamil HD
+- epiconvh.akamaized.net: verified=1; examples: Filamchi Bhojpuri
+- ipcloud.live: unknown=1; examples: N Vision
+- jk3lz82elw79-hls-live.5centscdn.com: dead=1; examples: Geo Kahani
+- lbgo.bozztv.com: unknown=1; examples: BS Film
 - live-e24.dailyhunt.in: unknown=1; examples: E 24
-- live.skystream.in: unknown=1; examples: CC NET (1080p)
-- livestream10.sunnxt.com: unknown=1; examples: Surya TV (1080p)
-- mtlivestream.site: unknown=1; examples: Asian TV (720p)
+- live.skystream.in: unknown=1; examples: CC NET
+- livestream10.sunnxt.com: unknown=1; examples: Surya TV
+- mtlivestream.site: unknown=1; examples: Asian TV
 - mtv.sunplex.live: dead=1; examples: MAASRANGA HD
 - mytvbangla.com: unknown=1; examples: MY TV
-- nijamtv.indiamatrix.in: verified=1; examples: Nijam TV KB
-- nktv.smartstream.video: unknown=1; examples: Spondon (1080p)
+- nktv.smartstream.video: unknown=1; examples: Spondon
 - prod-runn.cdn.runn.tv: unknown=1; examples: Shemaroo Filmi Gaane ᶠᴴᴰ
-- s3.ideationtec.live: unknown=1; examples: Filmax (576p)
-- s3.itcnbd.live: unknown=1; examples: Zee Bollywood (580p)
-- srktv.net: verified=1; examples: SRK TV
-- stream.d6-pro.com: unknown=1; examples: Tunes 6 (720p)
-- stream.onecloudlive.in: verified=1; examples: Powran Media (720p) [Not 24/7]
-- stream.sscloud7.com: unknown=1; examples: Suriyan TV (576p)
-- streams.tangotv.in: dead=1; examples: All Time Movies (576p)
-- tplay.live: unknown=1; examples: Ekhon TV (1080p)
-- tvsen6.aynaott.com: unknown=1; examples: Dhamaal (576p) [Geo-blocked]
+- s3.ideationtec.live: unknown=1; examples: Filmax
+- s3.itcnbd.live: unknown=1; examples: Zee Bollywood
+- stream.d6-pro.com: unknown=1; examples: Tunes 6
+- stream.onecloudlive.in: unknown=1; examples: Powran Media [Not 24/7]
+- stream.sscloud7.com: unknown=1; examples: Suriyan TV
+- streams.tangotv.in: dead=1; examples: All Time Movies
+- tplay.live: unknown=1; examples: Ekhon TV
+- tvsen6.aynaott.com: unknown=1; examples: Dhamaal [Geo-blocked]
 - tvsen7.aynaott.com: dead=1; examples: T Sports HD
-- tvsen7.aynascope.net: dead=1; examples: Star Jalsha HD (720p)
-- www.btvlive.gov.bd: unknown=1; examples: BTV World (1080p)
+- tvsen7.aynascope.net: dead=1; examples: Star Jalsha HD
+- www.btvlive.gov.bd: unknown=1; examples: BTV World
 - y5w8j4a9.ssl.hwcdn.net: unknown=1; examples: Zee Cinema HD (2)
 - z5amshls.akamaized.net: unknown=1; examples: Zee Cinema HD (1)
 
 ### Stream probe details
-- Excluded BTV World (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
+- Excluded BTV World from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
 - Removed newly discovered MAASRANGA HD from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered Somoy News TV (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Star News (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Aaj Entertainment (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept Abzy Dhakad (480p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept APN in New Channels without tvg-logo — no authentic local repository asset was available.
-- Removed newly discovered Asianet Plus (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Bflix Movies (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Box Cinema (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Brio TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded BS Film (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered Captain (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded CC NET (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
-- Excluded Colors Gujarati Cinema (360p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Colors Kannada Cinema (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered Dabangg (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered Dhamaal (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered Dhamaka Movies B4U (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Enterr 10 Rangeela (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Epic Parivar (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Filmax (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Filmazia (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded &flix HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Flowers TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Geo Kahani (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered Ishara TV (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered Jaihind TV (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Janapriyam TV (480p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Jaya Max (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered Jaya Plus (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Jaya TV (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded J Movie (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered Maiboli (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Max Movies (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Max Music (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered MK Tunes (720p) [Not 24/7] from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered MK TV (720p) [Not 24/7] from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded MNX HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered MoviePlex (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Movies Now + (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Movies Now HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Nakshatra Digital TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered NH BollyGold (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Kept Nijam TV KB in New Channels without tvg-logo — no authentic local repository asset was available.
-- Excluded N Vision (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
-- Excluded One TV (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Pashto 1 (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Play Entertainment (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept Powran Media (720p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
-- Excluded Pravah Picture HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded &prive HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered Public TV (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered Punjabi Beats HD (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered RC Music (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Romedy Now (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded RS Bharat (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded SAB TV (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Somoy News TV from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Star News from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Aaj Entertainment from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Kept Abzy Dhakad in New Channels without tvg-logo — no authentic local repository asset was available.
+- Removed newly discovered Asianet Plus from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Bflix Movies from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Box Cinema from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Brio TV from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded BS Film from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Captain from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded CC NET from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
+- Excluded Colors Gujarati Cinema from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Colors Kannada Cinema from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Dabangg from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Dhamaal from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Dhamaka Movies B4U from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Enterr 10 Rangeela from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Epic Parivar from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Filmax from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Filmazia from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded &flix HD from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Flowers TV from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Geo Kahani from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Ishara TV from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Jaihind TV from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Janapriyam TV from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Jaya Max from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Jaya Plus from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Jaya TV from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded J Movie from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Maiboli from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Max Movies from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Max Music from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered MK Tunes [Not 24/7] from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered MK TV [Not 24/7] from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded MNX HD from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered MoviePlex from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Movies Now + from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Movies Now HD from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Nakshatra Digital TV from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered NH BollyGold from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded N Vision from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
+- Excluded One TV from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Pashto 1 from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Play Entertainment from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Powran Media [Not 24/7] from New Channels — playback was not verified (not confirmed dead or live: HTTP 503; access/availability could not be confirmed).
+- Excluded Pravah Picture HD from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded &prive HD from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Public TV from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Punjabi Beats HD from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered RC Music from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Romedy Now from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded RS Bharat from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded SAB TV from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Shemaroo Filmi Gaane ᶠᴴᴰ from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
 - Removed newly discovered ShowBox from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Sidharth Gold (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Sidharth TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Sony Max 1 (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Star Gold 2 HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Star Gold Romance (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Star Gold Thrills (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Star Kiran (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Star Maa Gold (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Star Maa Music (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Star Suvarna (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Star Suvarna Plus (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Sun TV HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Surya TV (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Removed newly discovered Vijay Super (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Vijay Takkar (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
-- Excluded &xplor HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded YET Max (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded YET TV (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Zee Bangla Sonar (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Zee Biskope (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Zee Bollymovies (1080p) [Geo-blocked] from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Zee Bollywood (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Sidharth Gold from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Sidharth TV from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Sony Max 1 from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Gold 2 HD from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Star Gold Romance from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Gold Thrills from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Star Kiran from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Star Maa Gold from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Maa Music from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Suvarna from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Suvarna Plus from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Sun TV HD from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Surya TV from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Removed newly discovered Vijay Super from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Vijay Takkar from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
+- Excluded &xplor HD from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded YET Max from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded YET TV from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Bangla Sonar from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Biskope from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Bollymovies [Geo-blocked] from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Bollywood from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Zee Cine Classic ᶠᴴᴰ from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Zee Cinemalu (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Cinemalu from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Zee Comedy Nation ᶠᴴᴰ from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Zee Keralam HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Zee Power HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Zee Punjabi (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Zee Sarthak (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Zee South Flix (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Zee Talkies HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Zee Tamil HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Zee Yuva (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Ananda TV (480p) from New Backups — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered Ananda TV (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Asian TV (720p) from New Backups — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Removed newly discovered Asian TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered ATN Bangla (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered ATN News (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered Bangla TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Zee Keralam HD from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Power HD from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Punjabi from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Sarthak from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee South Flix from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Zee Talkies HD from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Tamil HD from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Zee Yuva from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Ananda TV from New Backups — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Ananda TV from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Asian TV from New Backups — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Asian TV from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered ATN Bangla from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered ATN News from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Bangla TV from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Bangla Vision from New Backups — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Removed newly discovered Bijoy TV from New Backups — HTTP 404 confirmed by 3 independent attempts.
 
 ## Final validation
 
-- Run timestamp: 2027-01-02T15:49:44+06:00
+- Run timestamp: 2027-01-02T16:31:45+06:00
 - Validation status: PASS
-- New manual-review candidates retained: 11
+- New manual-review candidates retained: 5
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
-- New candidates missing an authentic local logo: 11 (warning only)
+- New candidates missing an authentic local logo: 5 (warning only)
 - New candidates with non-local logo references: 0 (warning only)
 - New candidates with country metadata requiring manual review: 0 (warning only)
 - New candidates outside New Channels/New Backups or approved Review holds: 0

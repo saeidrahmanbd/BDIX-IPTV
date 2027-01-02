@@ -94,18 +94,23 @@ class ReliabilityFoundationTests(unittest.TestCase):
                     self.assertIn("cancel-in-progress: false", writer_jobs)
                     self.assertIn("queue: max", writer_jobs)
                     continue
-                self.assertIn("concurrency:", top_level)
                 if item["id"] == "epg_refresh":
-                    # EPG publishes only XMLTV/reports and validates playlist fingerprints
-                    # after rebasing; it must not hold the shared playlist-writer lock.
-                    self.assertIn("cancel-in-progress: false", top_level)
-                    self.assertNotIn("queue: max", top_level)
-                    refresh_body = writer_jobs.split("\n  # assets/dashboard.svg and reports", 1)[0]
+                    # Guard and XMLTV publisher queue independently. The publisher
+                    # must not hold the shared playlist-writer lock; dashboard
+                    # snapshots remain serialized by their dedicated writer job.
+                    self.assertNotIn("concurrency:", top_level)
+                    guard_body = writer_jobs.split("\n  refresh:", 1)[0]
+                    self.assertIn("group: epg-refresh-daily-guard-v1", guard_body)
+                    self.assertIn("queue: max", guard_body)
+                    refresh_body = writer_jobs.split("\n  refresh:", 1)[1].split("\n  publish_dashboard:", 1)[0]
+                    self.assertIn("group: epg-refresh-publisher-v3", refresh_body)
+                    self.assertIn("cancel-in-progress: false", refresh_body)
+                    self.assertIn("queue: max", refresh_body)
                     self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_body)
                     self.assertIn("validate_report_freshness.py --mode epg", refresh_body)
-                    # The dashboard snapshot moved to a locked job that runs after it.
-                    self.assertIn("group: iptv-playlist-main-writer-v5", writer_jobs.split("\n  # assets/dashboard.svg and reports", 1)[1])
+                    self.assertIn("group: iptv-playlist-main-writer-v5", writer_jobs.split("\n  publish_dashboard:", 1)[1])
                     continue
+                self.assertIn("concurrency:", top_level)
                 self.assertIn("cancel-in-progress: false", top_level)
                 if item["id"] in {"playlist_logo_localization", "iptv_playlist_maintenance"}:
                     # These workflows receive no-op workflow_run callbacks as well as real push events.

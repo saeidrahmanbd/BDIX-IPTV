@@ -102,6 +102,26 @@ class ActiveChannelNumberingTests(unittest.TestCase):
             [line for line in updated.splitlines() if line.startswith("http")],
         )
 
+    def test_fill_missing_numbers_preserves_legacy_numbered_backup_rows(self):
+        sample = (
+            '#EXTM3U\n'
+            '#EXTINF:-1 tvg-id="a.bd" tvg-name="A" tvg-chno="8" group-title="Bangladesh",A\n'
+            'https://stream.example/a.m3u8\n'
+            '#EXTINF:-1 tvg-id="backup.bd" tvg-name="Legacy Backup" tvg-chno="1120" group-title="Backup",Legacy Backup\n'
+            'https://stream.example/backup.m3u8\n'
+            '#EXTINF:-1 tvg-id="queue.bd" tvg-name="Unnumbered Queue" group-title="New Backups",Unnumbered Queue\n'
+            'https://stream.example/queue.m3u8\n'
+            '#EXTINF:-1 tvg-id="b.bd" tvg-name="B" group-title="Indian Movies",B\n'
+            'https://stream.example/b.m3u8\n'
+        )
+        updated, assigned = fill_missing_primary_numbers_preserving_order(sample)
+        self.assertEqual(assigned, 1)
+        _, records = parse_records(updated)
+        by_name = {attrs(record[0]).get("tvg-name"): attrs(record[0]) for record in records}
+        self.assertEqual(by_name["Legacy Backup"]["tvg-chno"], "1120")
+        self.assertNotIn("tvg-chno", by_name["Unnumbered Queue"])
+        self.assertEqual(by_name["B"]["tvg-chno"], "9")
+
     def test_current_playlist_keeps_unique_owner_numbers_without_rewriting_metadata(self):
         current = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
         _, records = parse_records(current)

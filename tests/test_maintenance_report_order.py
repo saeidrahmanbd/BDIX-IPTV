@@ -69,21 +69,27 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         source = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
         top_level, jobs = source.split("\njobs:", 1)
         refresh_job = jobs.split("\n  # assets/dashboard.svg and reports", 1)[0]
-        self.assertIn("group: epg-refresh-run-v2", top_level)
-        self.assertIn("cancel-in-progress: false", top_level)
-        self.assertNotIn("queue: max", top_level)
+        self.assertNotIn("concurrency:", top_level)
+        daily_guard = jobs.split("\n  refresh:", 1)[0]
+        self.assertIn("group: epg-refresh-daily-guard-v1", daily_guard)
+        self.assertIn("cancel-in-progress: false", daily_guard)
+        self.assertIn("queue: max", daily_guard)
+        self.assertIn("group: epg-refresh-publisher-v3", refresh_job)
+        self.assertIn("cancel-in-progress: false", refresh_job)
+        self.assertIn("queue: max", refresh_job)
         self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
         self.assertIn("validate_report_freshness.py --mode epg", refresh_job)
 
     def test_guarded_workflows_serialize_the_full_run_before_daily_deduplication(self):
-        expected = {
-            "epg-refresh.yml": "epg-refresh-run-v2",
-        }
-        for filename, group in expected.items():
-            source = (ROOT / ".github" / "workflows" / filename).read_text(encoding="utf-8")
-            match = re.search(r"(?m)^concurrency:\n  group:\s*([^\s#]+)", source)
-            self.assertIsNotNone(match, f"{filename}: full workflow must serialize its daily guard")
-            self.assertEqual(match.group(1), group)
+        source = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
+        top_level, jobs = source.split("\njobs:", 1)
+        self.assertNotIn("concurrency:", top_level)
+        daily_guard = jobs.split("\n  refresh:", 1)[0]
+        self.assertIn("group: epg-refresh-daily-guard-v1", daily_guard)
+        self.assertIn("queue: max", daily_guard)
+        refresh = jobs.split("\n  refresh:", 1)[1].split("\n  publish_dashboard:", 1)[0]
+        self.assertIn("group: epg-refresh-publisher-v3", refresh)
+        self.assertIn("queue: max", refresh)
 
         # New Channel Discovery must not coalesce its whole run: a workflow-level
         # group keeps only the newest pending run, so a later event could replace
