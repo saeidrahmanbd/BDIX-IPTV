@@ -2654,7 +2654,7 @@ https://stream.ottlive.co.in/sanaplus/index.m3u8
 https://galaxyott.live/hls/sanatv.m3u8
 #EXTINF:-1 tvg-id="custom.sananda-tv" tvg-name="Sananda TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sananda-tv-af0df4f34c.png" channel-id="custom.sananda-tv" tvg-country="IN" tvg-language="ben" group-title="Backup",Sananda TV
 https://live.sanandatelevision.in/sananda/index.m3u8
-#EXTINF:-1 channel-id="AnandaTV.bd" tvg-id="SanandaTV.bd" tvg-name="Sananda TV" tvg-chno="1120" tvg-language="ben" tvg-country="IN" group-title="Backup",Sananda TV
+#EXTINF:-1 channel-id="AnandaTV.bd" tvg-id="SanandaTV.bd" tvg-name="Sananda TV" tvg-chno="1120" tvg-language="ben" tvg-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sananda-tv-af0df4f34c.png" group-title="Backup",Sananda TV
 http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8
 #EXTINF:-1 tvg-id="custom.sananda-tv" tvg-name="Sananda TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sananda-tv-af0df4f34c.png" tvg-chno="90" channel-id="custom.sananda-tv" tvg-country="IN" tvg-language="ben" group-title="Backup",Sananda TV
 http://115.187.41.216:8080/sanandatv.ts

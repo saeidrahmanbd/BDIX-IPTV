@@ -13111,7 +13111,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/inplus-pakistan.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/inrating-tv-8cb7b5db72.png": [
       "International-Playlist.m3u",
@@ -18099,7 +18100,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-news-d2ebe2c9db7489d967a9.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/star-pravah.png": [
@@ -18786,6 +18786,7 @@
     ],
     "logos/thanima-83afbf82b637391714f3.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/thanthi-one.png": [
@@ -27318,7 +27319,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/inplus-pakistan.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/inrating-tv-8cb7b5db72.png": [
       "International-Playlist.m3u",
@@ -32344,7 +32346,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-news-d2ebe2c9db7489d967a9.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/star-pravah.png": [
@@ -33038,6 +33039,7 @@
     ],
     "logos/thanima-83afbf82b637391714f3.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/thanthi-one.png": [
