@@ -624,6 +624,42 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn('tvg-name="Primary (720p)"', normalized)
         self.assertIn(",Primary (720p)\n", normalized)
 
+    def test_exact_provider_id_logo_fallback_uses_only_existing_local_assets(self):
+        mappings = {
+            "AbzyDhakad.in@SD": "abzy-dhakad-7dca30448c8821ab3ced.png",
+            "CineJomjomat.in@SD": "cine-jomjomat.png",
+            "FilamchiBhojpuri.in@SD": "filamchi-bhojpuri.png",
+            "ZeeBiskope.in@SD": "zee-biskope.png",
+            "ZeeTamil.in@HD": "zee-tamil.png",
+            "SRKTV.in": "srk-tv-f30ff7145477e90b31d8.png",
+            "SteelbirdMusic.in": "steelbird-music.png",
+            "TLC.in": "tlc-india.png",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / "logos"
+            root.mkdir()
+            for filename in mappings.values():
+                (root / filename).write_bytes(b"verified local test image")
+            for channel_id, filename in mappings.items():
+                with self.subTest(channel_id=channel_id):
+                    line = queue_extinf(
+                        {"tvg-id": channel_id, "tvg-name": filename.rsplit(".", 1)[0]},
+                        filename.rsplit(".", 1)[0],
+                        "New Channels",
+                        "India",
+                        root,
+                    )
+                    self.assertIn(f'tvg-logo="logos/{filename}"', line)
+                    self.assertTrue((root / filename).is_file())
+            unknown = queue_extinf(
+                {"tvg-id": "UnmappedChannel.in", "tvg-name": "Abzy Dhakad"},
+                "Abzy Dhakad",
+                "New Channels",
+                "India",
+                root,
+            )
+            self.assertNotIn("tvg-logo=", unknown)
+
     def test_cvr_health_and_vokta_tv_are_permanently_rejected_and_purged(self):
         examples = [("CVR Health (576p)", "CVRHealth.in@SD"), ("Vokta TV (720p)", "voktatv.bd@SD")]
         for name, channel_id in examples:
