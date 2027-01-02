@@ -84,7 +84,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/somoy-tv.png" alt="Somoy TV channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asian-tv.png" alt="Asian TV channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-bangla.png" alt="ATN Bangla channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+56</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+57</strong><br>more channels</td>
 </tr></table>
 </div>
 
