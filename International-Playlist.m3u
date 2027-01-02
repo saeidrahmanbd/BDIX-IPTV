@@ -1774,8 +1774,6 @@ https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playli
 https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 #EXTINF:-1 tvg-id="JaihindTV.in@SD" tvg-language="mal" channel-id="JaihindTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jaihind-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Jaihind TV",Jaihind TV
 https://fta.ektv.in/live/700/master.m3u8
-#EXTINF:-1 tvg-id="JanTV.in@SD" tvg-language="hin" channel-id="JanTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jan-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Jan TV",Jan TV
-https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8
 #EXTINF:-1 tvg-id="JeevanTV.in@SD" tvg-language="mal" channel-id="JeevanTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jeevan-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Jeevan TV",Jeevan TV
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8
 #EXTINF:-1 tvg-id="Jonack.in@SD" tvg-language="asm" channel-id="Jonack.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jonack.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Jonack",Jonack
