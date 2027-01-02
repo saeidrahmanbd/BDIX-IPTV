@@ -734,19 +734,16 @@ class MainPlaylistProtectionTests(unittest.TestCase):
              ("Backup", "Zee Bangla", "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8", "", "ZeeBangla.in@HD")],
         )
 
-    def test_exact_orphan_backup_rows_can_be_quarantined_to_review(self):
-        rows = [
-            ("ATN News", "https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8", "ATNNews.bd"),
-            ("Bangla Vision", "https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8", "BanglaVision.bd"),
-            ("Channel 52", "https://tvsen6.aynaott.com/channel52zdfg/index.m3u8", "Channel52.bd"),
-            ("NTV", "https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/index.m3u8", "NTV.bd"),
+    def test_orphan_backup_rows_cannot_be_moved_to_review_without_allowlist(self):
+        before = [
+            ("Backup", "ATN News", "https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8", "", "ATNNews.bd"),
+            ("Backup", "Bangla Vision", "https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8", "", "BanglaVision.bd"),
         ]
-        before = [("Backup", name, url, "", channel_id) for name, url, channel_id in rows]
         after = [
-            ("Review", name, url, "", channel_id, {"x-discovery-hold-reason": "unverified-backup-stream"})
-            for name, url, channel_id in rows
+            ("Review", "ATN News", "https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8", "", "ATNNews.bd"),
+            ("Review", "Bangla Vision", "https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8", "", "BanglaVision.bd"),
         ]
-        self.run_guard(before, after)
+        self.assert_guard_blocks(before, after)
 
 if __name__ == "__main__":
     unittest.main()
