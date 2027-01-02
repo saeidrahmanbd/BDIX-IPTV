@@ -637,6 +637,47 @@ AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "themovieclub2": "Backup",
 })
 
+
+# Owner-requested orphan Backup promotions. Exact URL, local logo and live probe are required.
+# One canonical endpoint per identity; alternate URLs remain in Backup.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "atnbanglauk": (
+        "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
+        "Bangladesh",
+    ),
+    "channels": [
+        ("https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8", "Bangladesh"),
+        ("https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8", "Bangladesh"),
+    ],
+    "gtv": [
+        ("https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8", "Review"),
+        ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8", "Bangladesh"),
+    ],
+    "iqrabangla": (
+        "https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8",
+        "Religious",
+    ),
+    "keralavision": (
+        "https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8",
+        "Indian Entertainment",
+    ),
+    "nrbtv": (
+        "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/playlist.m3u8",
+        "Bangladesh",
+    ),
+    "rupashibanglatv": (
+        "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8",
+        "Bangladesh",
+    ),
+})
+AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
+    "atnbanglauk": "Backup",
+    "iqrabangla": "Backup",
+    "keralavision": "Backup",
+    "nrbtv": "Backup",
+    "rupashibanglatv": "Backup",
+})
+
 def authorized_backup_migration_target(info: str | dict[str, str], url: str) -> str | None:
     """Return the target group only for an explicitly allowlisted name + exact URL."""
     key = normalize_name(display_name(info))
