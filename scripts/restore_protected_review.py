@@ -1335,7 +1335,6 @@ if __name__ == "__main__":
 AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
     "marutamtv": ("https://mntv.livebox.co.in/mntvhls/live.m3u8", "Indian Movies", "Indian Entertainment"),
     "mango": ("https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8", "Indian Movies", "Indian Entertainment"),
-    "mahuaplay": ("https://cdn.ottlive.co.in/mahuaplay/index.m3u8", "Indian Movies", "Indian Entertainment"),
     "mahaamax": ("https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8", "Indian Movies", "Indian Entertainment"),
     "swantham": ("http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8", "Indian Movies", "Indian Entertainment"),
     "expressentertainment": ("https://live.msnetworks.net/express-ent/master.m3u8", "Indian Entertainment", "Pakistani"),
