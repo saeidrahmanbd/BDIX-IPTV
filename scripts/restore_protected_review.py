@@ -647,13 +647,23 @@ AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
     "zbmusic": ("https://server.zillarbarta.com/zbmusic/index.m3u8", "Indian Bangla", "Indian Music"),
     "zeebanglacinema": ("https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8", "Indian Bangla", "Indian Movies"),
     "andpicture": ("https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8", "Indian Entertainment", "Indian Movies"),
-    "zing": ("https://livetv.shamon-cable.net:8443/Zing/index.m3u8", "Indian Entertainment", "Indian Music"),
     "zbcartoon": ("https://server.zillarbarta.com/zbcatun/video.m3u8", "Indian Bangla", "Kids"),
 })
 AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.update({
     "sanandanewshd": ("https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8", "Indian Bangla"),
+    "rplusgold": [
+        ("https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8", "Indian Bangla"),
+        ("http://103.175.73.12:8080/live/198/198_0.m3u8", "Backup"),
+        ("https://cdn.pishow.tv/ott/live/1231/master.m3u8", "Backup"),
+        ("https://stream.ottlive.co.in/rplusgold/index.m3u8", "Backup"),
+        ("https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5552ef1c-ee8a-4743-8321-08b260d3b1f3/0.m3u8", "Backup"),
+    ],
 })
 AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "gtv": [
+        ("https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8", "Review"),
+        ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8", "Bangladesh"),
+    ],
     "atnbanglauk": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8", "Bangladesh"),
     "channel52": [
         ("http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
