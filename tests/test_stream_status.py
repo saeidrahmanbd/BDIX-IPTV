@@ -21,7 +21,7 @@ class Status(unittest.TestCase):
         self.assertEqual(run(403), "GEO_OR_NETWORK_UNCONFIRMED")
         self.assertEqual(run(503), "TEMPORARY_FAILURE")
         self.assertEqual(run(401), "AUTH_REQUIRED")
-        self.assertEqual(run(403, "http://h/a.m3u8?expires=1"), "EXPIRED_URL")
+        self.assertEqual(run(403, "http://h/a.m3u8?expires=1000000000"), "EXPIRED_URL")
         self.assertEqual(run(TimeoutError()), "GEO_OR_NETWORK_UNCONFIRMED")
         self.assertEqual(run({"http://h/a.m3u8": b"<html>"}), "INVALID_MEDIA")
         self.assertEqual(run({"http://h/a.m3u8": b"#EXTM3U\n#EXTINF:4,\ns.ts\n", "http://h/s.ts": b"G" * 400}),
@@ -53,6 +53,70 @@ class Identity(unittest.TestCase):
     def test_tokens_and_credentials_are_unsafe(self):
         self.assertFalse(r.safe("http://h/live/u/p/1.ts"))
         self.assertFalse(r.safe("http://h/a.m3u8?token=1"))
+
+
+class Media(unittest.TestCase):
+    PLAYLIST = b"#EXTM3U\n#EXTINF:4,\ns.ts\n"
+
+    def segment(self, data, playlist=None):
+        return run({"http://h/a.m3u8": playlist or self.PLAYLIST, "http://h/s.ts": data})
+
+    def test_malformed_hls(self):
+        for body in (b"#EXTM3U\n", b"#EXTM3U\nnotes.txt\n",
+                     b"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1\n", b"{\"error\": \"#EXTM3U\"}"):
+            self.assertEqual(run({"http://h/a.m3u8": body}), "INVALID_MEDIA", body)
+
+    def test_html_error_payloads_and_invalid_segments(self):
+        self.assertEqual(run({"http://h/a.m3u8": b"\n<!DOCTYPE html><title>403</title>"}), "INVALID_MEDIA")
+        self.assertEqual(self.segment(b"<html>denied</html>"), "TEMPORARY_FAILURE")
+        self.assertEqual(self.segment(b"Access denied " * 100), "INVALID_MEDIA")
+        self.assertEqual(self.segment(b"\x00" * 4096), "INVALID_MEDIA")
+        self.assertEqual(self.segment(b"G" * 100), "INVALID_MEDIA")
+
+    def test_plausible_containers(self):
+        self.assertEqual(self.segment(b"\x00\x00\x00\x18ftypiso6" + b"\x00" * 64), "VERIFIED_LIVE")
+        self.assertEqual(self.segment(b"ID3\x04" + b"\x00" * 64), "VERIFIED_LIVE")
+
+    def test_encrypted_and_drm(self):
+        aes = b'#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI="k"\n#EXTINF:4,\ns.ts\n'
+        drm = b'#EXTM3U\n#EXT-X-KEY:METHOD=SAMPLE-AES,URI="k"\n#EXTINF:4,\ns.ts\n'
+        self.assertEqual(self.segment(b"\x9a" * 4096, aes), "GEO_OR_NETWORK_UNCONFIRMED")
+        self.assertEqual(self.segment(b"\x9a" * 4096, drm), "AUTH_REQUIRED")
+
+    def test_second_variant_is_tried(self):
+        master = b"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1\nmissing.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2\nb.m3u8\n"
+
+        def fetch(url, headers):
+            pages = {"http://h/a.m3u8": master, "http://h/b.m3u8": self.PLAYLIST, "http://h/s.ts": b"G" * 400}
+            if url not in pages:
+                raise urllib.error.HTTPError(url, 404, "x", {}, None)
+            return url, pages[url]
+
+        self.assertEqual(s.check("http://h/a.m3u8", fetch=fetch, sleep=lambda _: None)[0], "VERIFIED_LIVE")
+
+    def test_redirects(self):
+        self.assertEqual(run(302), "INVALID_MEDIA")
+
+        def fetch(url, headers):
+            pages = {"http://h/a.m3u8": ("http://cdn/x/index.m3u8", self.PLAYLIST),
+                     "http://cdn/x/s.ts": ("http://cdn/x/s.ts", b"G" * 400)}
+            return pages[url]
+
+        self.assertEqual(s.check("http://h/a.m3u8", fetch=fetch)[0], "VERIFIED_LIVE")
+
+    def test_expiry_needs_an_exact_parameter(self):
+        self.assertIsNone(s.expiry_time("http://h/a.m3u8?type=1000000000&name=x"))
+        self.assertEqual(run(403, "http://h/a.m3u8?hdnts=exp=1000000000~hmac=x"), "EXPIRED_URL")
+        self.assertEqual(run(403, "http://h/a.m3u8?e=4000000000"), "GEO_OR_NETWORK_UNCONFIRMED")
+
+    def test_one_missing_response_is_not_permanent(self):
+        seen = []
+
+        def fetch(url, headers):
+            seen.append(url)
+            raise urllib.error.HTTPError(url, 404 if len(seen) < 3 else 503, "x", {}, None)
+
+        self.assertEqual(s.check("http://h/a.m3u8", fetch=fetch, sleep=lambda _: None)[0], "TEMPORARY_FAILURE")
 
 
 if __name__ == "__main__":

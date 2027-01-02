@@ -22,6 +22,7 @@ import international_group_order as international_group_order
 import iptv_group_order as iptv_group_order
 from stream_url_identity import stream_url_key
 import discovery_state
+import stream_status
 
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 LOGOS = Path("logos")
@@ -643,34 +644,17 @@ def insert_review_hold_blocks(lines, review_hold_blocks):
     return lines[:insert_at] + additions + lines[insert_at:]
 
 
-def check_hls_media(url, fetch=None, depth=0):
-    """Confirm an HLS playlist leads to retrievable media, following variants."""
-    def _fetch(target):
-        req = urllib.request.Request(target, headers={"User-Agent": "Mozilla/5.0 (compatible; BDIX-IPTV-Discovery-Validator/1.0)"})
-        with urllib.request.urlopen(req, timeout=9) as response:
-            return response.geturl(), response.read(262144 if b".m3u8" in target.encode() else 4096)
-    fetch = fetch or _fetch
-    try:
-        final_url, body = fetch(url)
-        text = body.decode("utf-8", "replace")
-        uris = [l.strip() for l in text.splitlines() if l.strip() and not l.startswith("#")]
-        if "#EXTM3U" not in text[:2048] or not uris:
-            return "unknown", "playlist lists no media"
-        if "#EXT-X-ENDLIST" in text:
-            return "unknown", "finite (on-demand) playlist, not a live stream"
-        if "#EXT-X-STREAM-INF" in text:
-            if depth >= 2:
-                return "unknown", "variant playlists nest too deeply"
-            return check_hls_media(urllib.parse.urljoin(final_url, uris[0]), fetch, depth + 1)
-        _, segment = fetch(urllib.parse.urljoin(final_url, uris[-1]))
-        if not segment or segment.lstrip().lower().startswith((b"<!doctype", b"<html")):
-            return "unknown", "media segment was empty or an error page"
-        return "verified", "live HLS playlist and media segment retrieved"
-    except Exception as exc:
-        return "unknown", f"media segment check failed: {type(exc).__name__}"
+def check_hls_media(url, fetch=None):
+    """Confirm an address leads to plausible live media, following variants."""
+    wrapped = (lambda target, headers: fetch(target)) if fetch else stream_status._get
+    status, reason = stream_status.inspect(url, fetch=wrapped)
+    return ("verified" if status == "VERIFIED_LIVE" else "unknown"), reason
 
 
 def probe_new_iptv_url(url):
+    expires = stream_status.expiry_time(url)
+    if expires and expires <= time.time():
+        return "unknown", "the expiry time in the address has passed"
     status, reason = probe_url(url)
     if status == "verified" and reason == "HLS playlist response":
         return check_hls_media(url)

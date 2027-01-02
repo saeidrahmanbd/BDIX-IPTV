@@ -88,7 +88,7 @@ class MediaCheck(unittest.TestCase):
     def test_variant_and_segment(self):
         self.assertEqual(self.run_check({
             "http://h/a.m3u8": b"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1\nb.m3u8\n",
-            "http://h/b.m3u8": b"#EXTM3U\n#EXTINF:4,\ns.ts\n", "http://h/s.ts": b"G" * 188}), "verified")
+            "http://h/b.m3u8": b"#EXTM3U\n#EXTINF:4,\ns.ts\n", "http://h/s.ts": b"G" * 400}), "verified")
 
     def test_missing_segment_and_vod_are_not_verified(self):
         self.assertEqual(self.run_check({"http://h/a.m3u8": b"#EXTM3U\n#EXTINF:4,\ns.ts\n"}), "unknown")
