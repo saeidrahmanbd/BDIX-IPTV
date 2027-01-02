@@ -31,6 +31,24 @@ def key(name):
     return ALIASES.get(name, name)
 
 
+# Country domains where a short name such as NTV, News 24 or Global TV is a different station.
+FOREIGN_TLDS = {"al", "at", "au", "br", "ca", "de", "it", "mn", "mv", "np", "pe", "pl", "ru", "sk", "tr", "ua", "ug", "ke"}
+FOREIGN_NAMES = re.compile(r"\((canada|maldives|kenya|uganda|albania|usa|uk)\)|^n-tv\b|skynews|news24/livestream", re.I)
+
+
+def identity(a, name, url, source_country):
+    """'foreign', 'bd' (something besides the name says Bangladesh) or 'name-only'."""
+    suffix = re.search(r"\.([a-z]{2})(?:@|$)", a.get("tvg-id", "").casefold())
+    suffix = suffix.group(1) if suffix else ""
+    tld = (urllib.parse.urlparse(url).hostname or "").rsplit(".", 1)[-1]
+    if tld in FOREIGN_TLDS or suffix not in {"", "bd"} or FOREIGN_NAMES.search(name) or FOREIGN_NAMES.search(url):
+        return "foreign"
+    group = a.get("group-title", "").casefold()
+    if suffix == "bd" or tld == "bd" or source_country == "Bangladesh" or re.search(r"bangla|^bd\b", group):
+        return "bd"
+    return "name-only"
+
+
 def safe(url):
     p = urllib.parse.urlparse(url)
     return (p.scheme in {"http", "https"} and bool(p.netloc)
@@ -68,11 +86,12 @@ def main(input_file, out_dir):
     taken = {key(n) for a, n, _ in entries if a.get("group-title") != "Review"}
     epg_ids = set(re.findall(r'<channel id="([^"]+)"', Path("epg/epg.xml").read_text(encoding="utf-8")))
 
+    countries = {u: c for c, u in d.SOURCES}
     feeds = [u for _, u in d.SOURCES] + PROBATION + [Path(input_file).resolve().as_uri()]
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
         fetched = dict(pool.map(fetch_feed, feeds))
 
-    candidates, unsafe = {}, 0
+    candidates, unsafe, foreign = {}, 0, set()
     for source, rows in fetched.items():
         label = "manual-input" if source.startswith("file:") else "/".join(source.split("/")[3:5])
         for a, name, url in rows or []:
@@ -90,12 +109,17 @@ def main(input_file, out_dir):
             if not safe(url):
                 unsafe += 1
                 continue
+            who = identity(a, name, url, "Bangladesh" if label == "manual-input" else countries.get(source))
+            if who == "foreign":
+                foreign.add(d.stream_url_key(url))
+                continue
             # One row per stream: renditions of one address are not separate alternates.
             c = candidates.setdefault(d.stream_endpoint_family_key(url), dict(
                 name=name, key=k, url=url, kind=kind, headers=headers_of(a),
-                options=a.get("_discovery-player-options", []), feeds=set(),
+                options=a.get("_discovery-player-options", []), feeds=set(), bd=False,
                 tvg_id=primaries.get(k, ("", a.get("tvg-id", "")))[1]))
             c["feeds"].add(label)
+            c["bd"] = c["bd"] or who == "bd"
 
     rows = list(candidates.values())
     with concurrent.futures.ThreadPoolExecutor(24) as pool:
@@ -111,7 +135,9 @@ def main(input_file, out_dir):
               f"- Existing Bangladesh channels investigated: {len(primaries)}",
               f"- Alternate URLs not already in the playlist: {sum(c['kind'] == 'alternate' for c in rows)}",
               f"- Unique hosts among them: {len({host(c) for c in rows if c['kind'] == 'alternate'})}",
-              f"- Verified alternates: {sum(c['kind'] == 'alternate' for c in live)}",
+              f"- Links that answered, alternates with Bangladesh evidence: {sum(c['kind'] == 'alternate' and c['bd'] for c in live)}",
+              f"- Links that answered, alternates matched by name only: {sum(c['kind'] == 'alternate' and not c['bd'] for c in live)}",
+              f"- Links set aside as another country's station: {len(foreign)}",
               f"- New identities found: {len({c['key'] for c in rows if c['kind'] == 'new'})}",
               f"- New identities with a verified link: {len({c['key'] for c in live if c['kind'] == 'new'})}",
               f"- Links refused (credentials, tokens, proxies): {unsafe}",
@@ -126,7 +152,7 @@ def main(input_file, out_dir):
         report.append(f"| {name} | {len(mine)} | {len(good)} | {', '.join(sorted({host(c) for c in good})) or '-'} "
                       f"| {why} | {'yes' if tvg_id in epg_ids else 'no'} |")
     report += ["", "## Verified links", ""]
-    report += [f"- [{c['kind']}] {c['name']} — {host(c)} — from {', '.join(sorted(c['feeds']))}" for c in live] or ["- none"]
+    report += [f"- [{c['kind']}, {'BD evidence' if c['bd'] else 'name only'}] {c['name']} — {host(c)} — from {', '.join(sorted(c['feeds']))}" for c in live] or ["- none"]
     report += ["", "## Verified links per feed", ""]
     report += [f"- {f}: {n}" for f, n in Counter(f for c in live for f in c["feeds"]).most_common()] or ["- none"]
     close = sorted({(c["name"], primaries[m][0]) for c in rows if c["kind"] == "new"
@@ -139,7 +165,7 @@ def main(input_file, out_dir):
     m3u = [next(l for l in playlist.splitlines() if l.startswith("#EXTM3U"))]
     order = {"VERIFIED_LIVE": 0, "GEO_OR_NETWORK_UNCONFIRMED": 1, "TEMPORARY_FAILURE": 2}
     for c in sorted((c for c in rows if c["status"] in order), key=lambda c: (order[c["status"]], c["name"].casefold())):
-        m3u += [f'#EXTINF:-1 tvg-id="{c["tvg_id"]}" tvg-name="{c["name"]}" group-title="TEST {c["status"]}",{c["name"]}',
+        m3u += [f'#EXTINF:-1 tvg-id="{c["tvg_id"]}" tvg-name="{c["name"]}" group-title="TEST {c["status"]}{"" if c["bd"] else " - name only"}",{c["name"]}',
                 *c["options"], c["url"]]
     (out / "bd-manual-test.m3u").write_text("\n".join(m3u) + "\n", encoding="utf-8")
     print("\n".join(report))

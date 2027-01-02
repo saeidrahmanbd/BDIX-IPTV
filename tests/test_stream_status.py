@@ -57,3 +57,15 @@ class Identity(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_bd_research_identity_and_portal_links():
+    import bd_alternative_research as r
+    d = r.d
+    assert d.has_account_credentials("http://h.example/live.ts?uid=1&deviceMac=00:11")
+    assert d.has_account_credentials("https://h.example/index.m3u8?e=2077050299&s=abc")
+    assert r.identity({}, "Global TV", "https://cdn.example.mn/a.m3u8", None) == "foreign"
+    assert r.identity({"tvg-id": "News24.al"}, "News 24", "https://h.example.com/a.m3u8", None) == "foreign"
+    assert r.identity({}, "n-tv", "https://h.example.com/a.m3u8", "Bangladesh") == "foreign"
+    assert r.identity({"group-title": "Bangla"}, "NTV", "https://h.example.com/a.m3u8", None) == "bd"
+    assert r.identity({}, "NTV", "https://h.example.com/a.m3u8", None) == "name-only"

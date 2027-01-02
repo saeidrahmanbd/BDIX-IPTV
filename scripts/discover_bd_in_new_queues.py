@@ -457,8 +457,13 @@ def country_evidence(a) -> str:
 
 
 def has_account_credentials(url: str) -> bool:
+    p = urlparse(url)
+    query = {k.casefold(): v for k, v in parse_qsl(p.query)}
+    # A device MAC logs in to a portal account; "e" (expiry epoch) plus "s" is a signed link.
     return bool(classify_sensitive_stream_url(url) == "xtream-credential-path"
-                or ACCOUNT_PATH_RE.search(urlparse(url).path))
+                or ACCOUNT_PATH_RE.search(p.path)
+                or query.keys() & {"mac", "devicemac"}
+                or ("s" in query and re.fullmatch(r"\d{10}", query.get("e", ""))))
 
 
 def primary_identity_index(entries) -> dict[str, tuple[str, str]]:
