@@ -593,6 +593,72 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
 
+    def test_final_validation_exempts_master_international_rows_but_blocks_unmatched_rows(self):
+        import os
+        import tempfile
+
+        master = (
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="ClaroMusicaTV.co@SD" channel-id="ClaroMusicaTV.co@SD" tvg-name="Claro Musica TV" tvg-country="CO" group-title="International",Claro Musica TV\n'
+            "https://master.example/claro.m3u8\n"
+            '#EXTINF:-1 tvg-id="SupermusicaTV.co@SD" channel-id="SupermusicaTV.co@SD" tvg-name="Supermusica TV" tvg-country="CO" group-title="International",Supermusica TV\n'
+            "https://master.example/supermusica.m3u8\n"
+        )
+        international = (
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["Colombia","International","Review","Backup"]\n'
+            + "".join(
+                f'#EXTINF:-1 tvg-id="colombia.music{i}.co" tvg-name="Colombia Music {i}" tvg-country="CO" tvg-content="Music" group-title="Colombia",Colombia Music {i}\n'
+                f"https://colombia.example/music-{i}.m3u8\n"
+                for i in range(1, 6)
+            )
+            + '#EXTINF:-1 tvg-id="ClaroMusicaTV.co@SD" channel-id="ClaroMusicaTV.co@SD" tvg-name="Claro Musica TV" tvg-country="CO" tvg-content="Music" group-title="International",Claro Musica TV\n'
+            + "https://master.example/claro.m3u8\n"
+            + '#EXTINF:-1 tvg-id="SupermusicaTV.co@SD" channel-id="SupermusicaTV.co@SD" tvg-name="Supermusica TV" tvg-country="CO" tvg-content="Music" group-title="International",Supermusica TV\n'
+            + "https://master.example/supermusica.m3u8\n"
+        )
+
+        def run(root, current, baseline):
+            playlist = root / "International-Playlist.m3u"
+            before = root / "before.m3u"
+            master_path = root / "IPTV-Playlist.m3u"
+            report = root / "report.md"
+            playlist.write_text(current, encoding="utf-8")
+            before.write_text(baseline, encoding="utf-8")
+            master_path.write_text(master, encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
+            previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
+            os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
+            old_cwd = Path.cwd()
+            os.chdir(root)
+            try:
+                final_mode(str(playlist), str(report), str(before), "international")
+            finally:
+                os.chdir(old_cwd)
+                if previous is None:
+                    os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
+                else:
+                    os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
+            return report.read_text(encoding="utf-8")
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            passed = run(root, international, international)
+            self.assertIn("- Validation status: PASS", passed)
+            self.assertNotIn("Claro Musica TV", passed)
+            self.assertNotIn("Supermusica TV", passed)
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            additional = (
+                '#EXTINF:-1 tvg-id="NewColombiaMusic.co" tvg-name="New Colombia Music" tvg-country="CO" tvg-content="Music" group-title="International",New Colombia Music\n'
+                "https://new.example/colombia-music.m3u8\n"
+            )
+            failed = run(root, international + additional, international)
+            self.assertIn("- Validation status: FAIL", failed)
+            self.assertIn("New Colombia Music", failed)
+            self.assertNotIn("Claro Musica TV, Supermusica TV", failed)
+
     def test_country_group_is_promoted_when_five_primary_identities_exist_after_probe(self):
         import tempfile
         with tempfile.TemporaryDirectory() as directory:
