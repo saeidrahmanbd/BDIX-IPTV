@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2027-01-02T05:12:30+00:00**
+Generated: **2027-01-02T05:24:33+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **3498a69f96f8d7e8c4c5108207c63b230c85d422d2974d6a46b1fd59f39d06cf**
+- IPTV-Playlist.m3u SHA-256: **0fad2f7d4889cf24e87e04c0026cfb16a46278476238e250a82273e096efa900**
 - International-Playlist.m3u SHA-256: **49cd975ae1f5d660e3200079bf6de5d58c567372087c623089cfee39ae4748df**
 
 ## Summary
@@ -1067,6 +1067,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Nexus TV | nexus-tv.png | Bangladesh |
 | IPTV-Playlist.m3u | Probashi TV | probashi-tv.png | Bangladesh |
 | IPTV-Playlist.m3u | Rajdhani TV | rajdhani-tv.png | Bangladesh |
+| IPTV-Playlist.m3u | Rupashi Bangla TV | rupashi-bangla-tv.png | Bangladesh |
 | IPTV-Playlist.m3u | SA TV | sa-tv.png | Bangladesh |
 | IPTV-Playlist.m3u | Sangsad TV | btv-sangsad.png | Bangladesh |
 | IPTV-Playlist.m3u | Shikor TV Canada | shikor-tv-canada.png | Bangladesh |
@@ -1091,6 +1092,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Pitaara | pitaara-tv.png | Indian Movies |
 | IPTV-Playlist.m3u | Shubh Cinema TV | shubh-cinema-tv.png | Indian Movies |
 | IPTV-Playlist.m3u | Sony Pix | sony-pix-hd.png | Indian Movies |
+| IPTV-Playlist.m3u | Star Movies | star-movies-india-hd-1080p.png | Indian Movies |
 | IPTV-Playlist.m3u | Suriyan TV | suriyan-tv.png | Indian Movies |
 | IPTV-Playlist.m3u | Thalaa TV | thalaa-tv.png | Indian Movies |
 | IPTV-Playlist.m3u | Tolly TV | tolly-tv.png | Indian Movies |
@@ -1300,7 +1302,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | RumbaMix TV | rumbamix-tv-732689360a.png | International |
 | IPTV-Playlist.m3u | Shanson TV | shanson-tv-576p-3c01614e19.png | International |
 | IPTV-Playlist.m3u | Sky Folk TV | sky-folk-tv-93e92c79b3.png | International |
-| IPTV-Playlist.m3u | Star Movies | star-movies-india-hd-1080p.png | International |
 | IPTV-Playlist.m3u | Stingray Today's Latin Pop | stingray-urban-beat-9bd52aa87f.png | International |
 | IPTV-Playlist.m3u | Supermusica TV | supermusica-tv-52340ed26b.png | International |
 | IPTV-Playlist.m3u | TRT Müzik | trt-muzik.png | International |
@@ -1499,7 +1500,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Rongeen TV | rongeen-tv.png | Backup |
 | IPTV-Playlist.m3u | Rongeen TV | rongeen-tv.png | Backup |
 | IPTV-Playlist.m3u | Rongeen TV | rongeen-tv.png | Backup |
-| IPTV-Playlist.m3u | Rupashi Bangla TV | rupashi-bangla-tv.png | Backup |
 | IPTV-Playlist.m3u | SA TV | sa-tv.png | Backup |
 | IPTV-Playlist.m3u | Safari TV | safari-tv.png | Backup |
 | IPTV-Playlist.m3u | Sana TV | sana-tv.png | Backup |

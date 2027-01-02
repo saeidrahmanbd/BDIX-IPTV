@@ -21707,6 +21707,7 @@
     "logos/1mus.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/24-hour-free-movies-720p-2a4fdea7cd.png": [
@@ -32209,7 +32210,6 @@
     "logos/sony-movies-563051ab.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "docs/index.html",
       "reports/logo-authenticity-manifest.json"
     ],
