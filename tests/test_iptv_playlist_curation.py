@@ -144,6 +144,31 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
                 languages = language.split(";")
                 self.assertTrue(all(re.fullmatch(r"[a-z]{3}", value) for value in languages),
                                 f'{entry["name"]}: invalid tvg-language {languages}')
+            logo = attrs.get("tvg-logo", "").strip()
+            if logo:
+                raw_prefix = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
+                if logo.startswith("logos/"):
+                    relative_logo = logo[len("logos/"):]
+                else:
+                    self.assertTrue(logo.startswith(raw_prefix),
+                                    f'{entry["name"]}: non-local logo reference {logo}')
+                    relative_logo = logo[len(raw_prefix):]
+                self.assertTrue(relative_logo and not relative_logo.startswith("/")
+                                and ".." not in Path(relative_logo).parts,
+                                f'{entry["name"]}: unsafe local logo path {logo}')
+                logo_path = (ROOT / "logos" / relative_logo).resolve()
+                self.assertTrue((ROOT / "logos").resolve() in logo_path.parents
+                                and logo_path.is_file(),
+                                f'{entry["name"]}: missing local logo asset {logo}')
+
+    def test_ineligible_apn_news_and_nijam_religious_candidates_are_not_in_discovery_queue(self):
+        for channel_id in ("APN.in@SD", "NijamTV.in"):
+            rows = [entry for entry in self.entries
+                    if entry["attrs"].get("tvg-id") == channel_id]
+            self.assertFalse(
+                any(entry["attrs"].get("group-title") == "New Channels" for entry in rows),
+                channel_id,
+            )
 
     def test_primary_channel_numbers_are_present_and_unique(self):
         numbers = []
