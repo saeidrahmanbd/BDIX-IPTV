@@ -1347,5 +1347,43 @@ AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS["durontotv"] = (
     "Kids",
 )
 
+
+# Owner-approved orphan Backup promotions requested on 2027-01-02.
+# One primary per channel identity; additional same-ID feeds remain Backup.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "alltimemovies": ("https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8?e=1784102597&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=18f202477e23fba0f1d6d5e94ac5c4f3", "Indian Movies"),
+    "anandatv": ("http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8", "Bangladesh"),
+    "atnbangla": ("https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8", "Bangladesh"),
+    "atnbanglauk": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8", "Bangladesh"),
+    "channel1": ("https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8", "Bangladesh"),
+    "channeli": ("https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8", "Bangladesh"),
+    "dbcnews": ("https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8", "Bangladesh"),
+    "deshtv": ("https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8", "Bangladesh"),
+    "ekhontv": ("https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8", "Bangladesh"),
+    "etvplus": ("https://yupplivegcpusa.yuppcdn.net/100823/smil:etvplus.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b", "Indian Entertainment"),
+    "iqrabangla": ("https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8", "Religious"),
+    "keralavision": ("https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8", "Indian Entertainment"),
+    "madanitvbangla": ("https://tvsen7.aynaott.com/MadaniTV/index.m3u8?e=1784102568&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=53ed67e964fe885411421a49f01856fb", "Religious"),
+    "musicbangla": ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8", "Bangladesh"),
+    "mytv": ("https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8", "Bangladesh"),
+})
+AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
+    "alltimemovies": "Backup",
+    "anandatv": "Backup",
+    "atnbangla": "Backup",
+    "atnbanglauk": "Backup",
+    "channel1": "Backup",
+    "channeli": "Backup",
+    "dbcnews": "Backup",
+    "deshtv": "Backup",
+    "ekhontv": "Backup",
+    "etvplus": "Backup",
+    "iqrabangla": "Backup",
+    "keralavision": "Backup",
+    "madanitvbangla": "Backup",
+    "musicbangla": "Backup",
+    "mytv": "Backup",
+})
+
 if __name__ == "__main__":
     restore()
