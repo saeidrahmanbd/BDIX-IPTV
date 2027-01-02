@@ -204,19 +204,17 @@ def is_authorized_primary_to_review_migration(
     if group_of(info) != "Review":
         return False
     if source_group in (PRIMARY_GROUPS | {"Backup"}) and classify_sensitive_stream_url(url):
-        # Credential/token routes are quarantined by classification, not by
-        # storing their raw URLs in a permanent allowlist.
         return True
     key = normalize_name(display_name(info))
     rule = AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.get(key)
     if not rule:
         return False
-    expected_url, expected_source_group = rule
-    return (
+    rules = rule if isinstance(rule, list) else [rule]
+    return any(
         source_group == expected_source_group
         and stream_url_key(url) == stream_url_key(expected_url)
+        for expected_url, expected_source_group in rules
     )
-
 
 
 def is_authorized_primary_to_backup_migration(
