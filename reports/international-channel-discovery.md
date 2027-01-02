@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2027-01-02T13:52:51+06:00 (Asia/Dhaka)
+- Last scan: 2027-01-02T14:45:10+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 11753
 - Existing playlist records: 4160
@@ -64,7 +64,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2027-01-02T13:53:53+06:00
+- Run timestamp: 2027-01-02T14:46:14+06:00
 - Mode: international
 - New discovery entries probed: 16
 - Verified live media responses: 7
@@ -115,7 +115,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2027-01-02T13:53:55+06:00
+- Run timestamp: 2027-01-02T14:46:16+06:00
 - Validation status: FAIL
 - M3U entries parsed: 4168
 - Malformed EXTINF/URL pairs: 0
@@ -133,5 +133,5 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ### Blockers
 - International still contains 2 channel name(s) from 'Colombia', which has 18 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Claro Musica TV, Supermusica TV.
-- International still contains 6 channel name(s) from 'United Kingdom', which has 32 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Film 4, Film 4, GREAT! Movies, GREAT! Movies, GREAT! Romance, GREAT! Romance, Totalmusic, Totalmusic 80s, Trace UK, Trace UK.
+- International still contains 6 channel name(s) from 'United Kingdom', which has 31 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Film 4, Film 4, GREAT! Movies, GREAT! Movies, GREAT! Romance, GREAT! Romance, Totalmusic, Totalmusic 80s, Trace UK, Trace UK.
 - International still contains 5 channel name(s) from 'Italy', which has 35 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Kiss Kiss Italia TV, RDS Social TV, RDS Social TV, RDS Social TV, Radio Bruno TV, RadioItaliaTV, V2 Beat, V2 Beat.
