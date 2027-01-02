@@ -57,6 +57,7 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             "Iqra Bangla": "Religious",
             "Kerala Vision": "Indian Entertainment",
             "Rupashi Bangla TV": "Bangladesh",
+            "R Plus Gold": "Indian Bangla",
             "Dhoom Music": "Indian Music",
             "Sangeet Bangla": "Indian Music",
             "ZB Music": "Indian Music",
