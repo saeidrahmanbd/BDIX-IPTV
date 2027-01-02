@@ -4,7 +4,7 @@
   "logo_image_files": 5810,
   "all_explicitly_referenced_logo_files": 3094,
   "runtime_referenced_logo_files": 3092,
-  "playlist_referenced_logo_files": 2888,
+  "playlist_referenced_logo_files": 2887,
   "apparently_unreferenced_by_any_text_file": 2716,
   "apparently_unreferenced_by_runtime_sources": 2718,
   "missing_explicit_logo_targets": [
@@ -99,6 +99,7 @@
     "logos/ewehpt.png",
     "logos/ewwdxf.png",
     "logos/example.png",
+    "logos/existing.png",
     "logos/external.png",
     "logos/f/439.png",
     "logos/fake.png",
@@ -547,6 +548,9 @@
     "logos/example.png": [
       "tests/test_cross_playlist_metadata_backfill.py"
     ],
+    "logos/existing.png": [
+      "tests/test_promote_verified_backups.py"
+    ],
     "logos/external.png": [
       "tests/test_automation_v2_logo_audit.py"
     ],
@@ -803,7 +807,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/one.png": [
-      "tests/test_maintenance_extinf_canonicalization.py"
+      "tests/test_maintenance_extinf_canonicalization.py",
+      "tests/test_promote_verified_backups.py"
     ],
     "logos/one/fashion-tv.svg": [
       "tests/test_discovery_run_validation.py"
@@ -932,7 +937,8 @@
       "tests/test_logo_authenticity_manifest.py"
     ],
     "logos/two.png": [
-      "tests/test_maintenance_extinf_canonicalization.py"
+      "tests/test_maintenance_extinf_canonicalization.py",
+      "tests/test_promote_verified_backups.py"
     ],
     "logos/uk/PBSAmerica.uk.png": [
       "reports/logo-authenticity-manifest.json",
@@ -13945,6 +13951,7 @@
     ],
     "logos/kerala-today-tv-ea3bd412028baff3c097.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -15556,7 +15563,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/nba-antenaplay-3833b6e9a963454d77b3.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -21472,7 +21478,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zainabia-channel.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zb-cartoon.png": [
@@ -22743,6 +22748,7 @@
     "logos/atn-bangla.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/atn-music-360p.png": [
@@ -23945,7 +23951,8 @@
     "logos/channel-s.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
-      "reports/logo-source-registry.json"
+      "reports/logo-source-registry.json",
+      "tests/test_promote_verified_backups.py"
     ],
     "logos/channel-win.png": [
       "IPTV-Playlist.m3u",
@@ -26660,7 +26667,6 @@
     "logos/g-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "docs/index.html",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28305,6 +28311,7 @@
     ],
     "logos/kerala-today-tv-ea3bd412028baff3c097.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -29926,7 +29933,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/nba-antenaplay-3833b6e9a963454d77b3.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -31625,7 +31631,8 @@
     "logos/rupashi-bangla-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "tests/test_promote_verified_backups.py"
     ],
     "logos/rupasi-bangla-576p-e677fd1858.png": [
       "International-Playlist.m3u",
@@ -35879,7 +35886,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zainabia-channel.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zb-cartoon.png": [
