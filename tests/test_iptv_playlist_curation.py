@@ -167,11 +167,12 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
         self.assertEqual(self.rows("DD India"), [])
         self.assertEqual(self.rows("DD Bharati"), [])
 
-    def test_expired_feeds_are_quarantined(self):
-        for name in ("Dhinchaak", "Madani TV Bangla"):
-            rows = self.rows(name)
-            self.assertTrue(rows, name)
-            self.assertTrue(all(row["attrs"].get("group-title") == "Review" for row in rows), name)
+    def test_orphan_backup_promotions_follow_owner_channel_classifications(self):
+        expected = {"Dhinchaak": "Indian Movies", "Madani TV Bangla": "Religious"}
+        for name, group in expected.items():
+            rows = self.primary_rows(name)
+            self.assertEqual(len(rows), 1, name)
+            self.assertEqual(rows[0]["attrs"].get("group-title"), group, name)
 
 
     def test_newly_reintroduced_permanently_removed_identities_are_absent(self):
