@@ -7,11 +7,12 @@ Automatic corrections require four repeated title/duration matches, >=75% agreem
 
 ### Large source-offset proposals — manual review only
 
-- **PTC Chakde** (PTCChakde.in@SD): source ID 1172 has a proposed -24-hour displacement from 5/5 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+- **Colors** (Colors.in@HD): source ID 144 has a proposed -24-hour displacement from 5/6 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+- **Epic Bharat** (EpicBharat.in@SD): source ID SWIFTTV_LIVECHANNEL_86 from https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml shifted by -5.5 hours after repeated cross-source agreement.
 
 ### Large source-offset proposals — manual review only
 
-- **Public Music** (PublicMusic.in@SD): source ID 773 has a proposed -24-hour displacement from 8/8 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
-- No source offsets met the strict automatic-correction threshold.
+- **PTC Punjabi Gold** (PTCPunjabiGold.in@SD): source ID PTCPunjabiGold.in has a proposed -24-hour displacement from 5/5 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+- **Punjabi Shorts** (PunjabiShorts.in): source ID SWIFTTV_LIVECHANNEL_308 from https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml shifted by -5.5 hours after repeated cross-source agreement.
 
-Detected source-ID corrections: **0**
+Detected source-ID corrections: **2**
