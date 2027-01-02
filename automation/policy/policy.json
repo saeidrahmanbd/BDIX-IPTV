@@ -8,7 +8,7 @@
       "existing_rows": {
         "stream_urls": "immutable",
         "group_title": "immutable",
-        "channel_number": "existing assigned values immutable; blank primary values may be filled sequentially after the current maximum in existing row order; Backup, Review and discovery queues remain unnumbered unless already owner-curated",
+        "channel_number": "immutable",
         "relative_order": "immutable",
         "deletion": "forbidden",
         "url_replacement": "forbidden"
@@ -55,7 +55,22 @@
         "queue_visibility_in_xtream": false
       },
       "stream_failure_action": "diagnostic_only",
-      "existing_row_promotion_or_demotion": "forbidden"
+      "existing_row_promotion_or_demotion": "forbidden",
+      "blank_primary_channel_number_fill": {
+        "enabled": true,
+        "scope": "existing_primary_rows_only",
+        "assignment": "sequential_after_current_max",
+        "order": "existing_playlist_row_order",
+        "existing_assigned_values_immutable": true,
+        "group_title_immutable": true,
+        "stream_urls_immutable": true,
+        "queue_groups_unnumbered": [
+          "Backup",
+          "Review",
+          "New Channels",
+          "New Backups"
+        ]
+      }
     },
     "International-Playlist.m3u": {
       "owner": "automation_controlled",
