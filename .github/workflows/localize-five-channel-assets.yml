@@ -1,3 +1,4 @@
+# Trigger the one-time localization job.
 name: One-time localize and import five IPTV channels
 on:
   push:
