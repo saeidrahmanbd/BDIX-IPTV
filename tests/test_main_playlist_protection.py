@@ -594,11 +594,11 @@ class MainPlaylistProtectionTests(unittest.TestCase):
 
 
 
-    def test_existing_blank_primary_number_is_immutable(self):
-        self.assert_guard_blocks(
+    def test_existing_blank_primary_number_is_filled_only_after_existing_maximum(self):
+        self.run_guard(
             [("Bangladesh", "Missing number", "https://missing", "", "missing.bd"),
              ("Bangladesh", "Already numbered", "https://numbered", "17", "numbered.bd")],
-            [("Bangladesh", "Missing number", "https://missing", "1", "missing.bd"),
+            [("Bangladesh", "Missing number", "https://missing", "18", "missing.bd"),
              ("Bangladesh", "Already numbered", "https://numbered", "17", "numbered.bd")],
         )
 
