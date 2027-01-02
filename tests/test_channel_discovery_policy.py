@@ -566,6 +566,8 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             ("BHI Channel", {"tvg-id": "BHI.Channel.in"}, "news"),
             ("Shekinah TV", {"tvg-id": "ShekinahTV.in@SD"}, "religious"),
             ("CVR Health", {"tvg-id": "CVRHealth.in@SD"}, "knowledge"),
+            ("APN", {"tvg-id": "APN.in@SD"}, "news"),
+            ("Nijam TV KB", {"tvg-id": "NijamTV.in"}, "religious"),
         ]
         self.assertIsNone(known_indian_forbidden_category(
             {"tvg-id": "RPlusGold.in@SD", "tvg-country": "IN"}, "R Plus Gold"
@@ -585,6 +587,62 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     self.assertIn(category, reason)
                 self.assertEqual(known_indian_forbidden_category(attrs, name), category)
         self.assertIsNone(known_indian_forbidden_category({"tvg-id": "SonyYay.in@SD"}, "Sony Yay!"))
+    def test_apn_news_and_nijam_religious_candidates_are_purged_from_new_channels_only(self):
+        queue = (
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="APN.in@SD" tvg-country="IN" group-title="New Channels",APN\n'
+            "https://example.org/apn.m3u8\n"
+            '#EXTINF:-1 tvg-id="NijamTV.in" tvg-country="IN" group-title="New Channels",Nijam TV KB\n'
+            "https://example.org/nijam.m3u8\n"
+            '#EXTINF:-1 tvg-id="PermittedMusic.in" tvg-country="IN" tvg-content="Music" group-title="New Channels",Permitted Music\n'
+            "https://example.org/music.m3u8\n"
+            '#EXTINF:-1 tvg-id="APN.in@SD" tvg-country="IN" group-title="Backup",APN\n'
+            "https://example.org/apn-backup.m3u8\n"
+        )
+        filtered, removed = purge_forbidden_existing_queue_rows(queue)
+        self.assertEqual(removed, ["APN", "Nijam TV KB"])
+        self.assertNotIn('group-title="New Channels",APN', filtered)
+        self.assertNotIn('group-title="New Channels",Nijam TV KB', filtered)
+        self.assertIn("Permitted Music", filtered)
+        # The legacy cleanup must never rewrite owner-managed Backup rows.
+        self.assertIn('group-title="Backup",APN', filtered)
+
+    def test_known_exact_id_logo_fallback_and_resolution_cleanup(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / "logos"
+            root.mkdir()
+            logo = root / "abzy-dhakad-7dca30448c8821ab3ced.png"
+            logo.write_bytes(b"verified repository asset")
+            attrs = {
+                "tvg-id": "AbzyDhakad.in@SD",
+                "tvg-name": "Abzy Dhakad (480p)",
+                "tvg-country": "IN",
+            }
+            normalized = queue_extinf(attrs, "Abzy Dhakad (480p)", "New Channels", "India", root)
+            # This row has no trusted source logo; the fallback must be exact-ID based.
+            unknown = queue_extinf(
+                {"tvg-id": "DifferentBrand.in", "tvg-name": "Abzy Dhakad"},
+                "Abzy Dhakad", "New Channels", "India", root,
+            )
+        self.assertIn('tvg-name="Abzy Dhakad"', normalized)
+        self.assertIn('tvg-logo="logos/abzy-dhakad-7dca30448c8821ab3ced.png"', normalized)
+        self.assertTrue(normalized.endswith(",Abzy Dhakad"))
+        self.assertNotIn("tvg-logo=", unknown)
+
+    def test_existing_discovery_queue_normalizes_only_queue_resolution_suffixes(self):
+        text = (
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="Example.in" tvg-name="Example (720p)" group-title="New Channels",Example (720p)\n'
+            "https://example.org/example.m3u8\n"
+            '#EXTINF:-1 tvg-id="Primary.in" tvg-name="Primary (720p)" group-title="Indian Movies",Primary (720p)\n'
+            "https://example.org/primary.m3u8\n"
+        )
+        normalized, _, _, _ = normalize_existing_queue_roles(text)
+        self.assertIn('tvg-name="Example"', normalized)
+        self.assertIn(",Example\n", normalized)
+        self.assertIn('tvg-name="Primary (720p)"', normalized)
+        self.assertIn(",Primary (720p)\n", normalized)
+
     def test_cvr_health_and_vokta_tv_are_permanently_rejected_and_purged(self):
         examples = [("CVR Health (576p)", "CVRHealth.in@SD"), ("Vokta TV (720p)", "voktatv.bd@SD")]
         for name, channel_id in examples:
