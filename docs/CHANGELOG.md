@@ -5,37 +5,44 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-29 — `IPTV-Playlist.m3u`
+### 2027-01-02 — `IPTV-Playlist.m3u`
 
 - New channel identities: **1**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **1 / 0**
+- Channel identities removed: **3**
+- Stream URLs added / removed: **6 / 4**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Rupashi Bangla TV (720p)
+- Express Entertainment
+
+Removed channel identities (up to 10):
+- NBA AntenaPlay
+- Steelbird Music ᴴᴰ
+- Zainabia Channel
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-29 — `International-Playlist.m3u`
+### 2027-01-02 — `International-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **6**
-- Stream URLs added / removed: **0 / 9**
+- New channel identities: **1**
+- Channel identities removed: **5**
+- Stream URLs added / removed: **2 / 6**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
+Added channel identities (up to 10):
+- TIGO SPORTS
+
 Removed channel identities (up to 10):
-- Celestial Classic Movies
-- EBC Movie
-- Matribhumi TV
-- now Baogu Movies
-- Videoland Movie
-- Win+ Sport
+- Asharq Discovery
+- Asharq Documentary
+- FX TV
+- LAFF TV
+- Tv Carigso
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
