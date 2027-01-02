@@ -751,5 +751,15 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         ]
         self.assert_guard_blocks(before, after)
 
+    def test_duronto_tv_exact_review_to_kids_promotion(self):
+        url = "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8"
+        before = [("Review", "Duronto TV", url, "", "DurontoTV.bd")]
+        after = [("Kids", "Duronto TV", url, "1087", "DurontoTV.bd")]
+        self.run_guard(before, after)
+        info = '#EXTINF:-1 tvg-id="DurontoTV.bd" channel-id="DurontoTV.bd" tvg-name="Duronto TV" group-title="Kids",Duronto TV'
+        self.assertEqual(guard.authorized_review_to_primary_target(info, url, "Review"), "Kids")
+        self.assertIsNone(guard.authorized_review_to_primary_target(info, url + "?changed=1", "Review"))
+
+
 if __name__ == "__main__":
     unittest.main()
