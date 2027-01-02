@@ -243,7 +243,7 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         )
 
     def test_current_backup_rows_match_a_primary_identity_or_are_quarantined(self):
-        from restore_protected_review import authorized_backup_migration_target
+        from restore_protected_review import authorized_backup_migration_target, is_authorized_primary_to_review_migration
 
         playlist = Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u"
         rows = guard.records(playlist)
@@ -260,6 +260,12 @@ class MainPlaylistProtectionTests(unittest.TestCase):
                 name_key = normalize(row["name"])
                 if name_key:
                     primary_keys.add("name:" + name_key)
+            elif row["group"] == "Review" and is_authorized_primary_to_review_migration(row["info"], row["url"], "Backup"):
+                # Exact owner-approved orphan Backup streams are quarantined in Review.
+                pending_migration_keys.update(canonical_id(value) for value in row["ids"])
+                name_key = normalize(row["name"])
+                if name_key:
+                    pending_migration_keys.add("name:" + name_key)
             elif row["group"] == "Backup" and authorized_backup_migration_target(row["info"], row["url"]):
                 # An exact owner-approved candidate may wait in Backup until
                 # its local-logo and live-stream checks pass in maintenance.
