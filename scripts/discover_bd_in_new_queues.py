@@ -177,6 +177,9 @@ IPTV_KNOWN_INDIAN_CATEGORY_IDS = {
     "vtu.in": "education", "dishatv.in": "religious", "shekinahtv.in": "religious", "darshanatv.in": "religious",
     "ddkisan.in": "knowledge", "krishidarshan.in": "knowledge", "cvrhealth.in": "knowledge",
     "ayushnextcommunicationnetwork.in": "knowledge",
+    # Exact IDs verified as Indian news and non-Islamic religious channels.
+    "apn.in": "news",
+    "nijamtv.in": "religious",
 }
 
 
@@ -858,36 +861,81 @@ def acceptable(country: str, a: dict[str, str], name: str, url: str, reference=N
     return evaluate(country, a, name, url, reference)[0] is not None
 
 
-def normalize_queue_logo(extinf_line: str, logo_root: Path = Path("logos")) -> str:
-    """Keep only verified repository-local logo paths on discovery queue rows."""
-    match = re.search(r'\btvg-logo="([^"]*)"', extinf_line)
-    if not match:
+DISCOVERY_QUEUE_GROUPS = {"new channels", "new backup", "new backups"}
+# Exact provider IDs mapped only to already-tracked, name-matching artwork.
+# No fuzzy logo lookup is performed for unverified discovery candidates.
+DISCOVERY_QUEUE_LOGOS = {
+    "abzydhakad.in": "abzy-dhakad-7dca30448c8821ab3ced.png",
+    "cinejomjomat.in": "cine-jomjomat.png",
+    "filamchibhojpuri.in": "filamchi-bhojpuri.png",
+    "zeebiskope.in": "zee-biskope.png",
+    "zeetamil.in": "zee-tamil.png",
+    "srktv.in": "srk-tv-f30ff7145477e90b31d8.png",
+    "steelbirdmusic.in": "steelbird-music.png",
+    "tlc.in": "tlc-india.png",
+}
+QUEUE_RESOLUTION_SUFFIX_RE = re.compile(r"\s*\(\s*\d{3,4}[pi]\s*\)\s*$", re.I)
+
+
+def normalize_queue_display_name(extinf_line: str) -> str:
+    """Strip technical resolution suffixes from discovery queue display/EPG names only."""
+    head, display = split_extinf(extinf_line)
+    group = (attrs(head).get("group-title") or "").strip().casefold()
+    if group not in DISCOVERY_QUEUE_GROUPS:
         return extinf_line
-    logo = match.group(1).strip()
-    if not logo:
-        return re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
-    if logo.startswith("logos/"):
-        relative = logo[len("logos/"):]
-    elif logo.startswith(RAW_LOGO_BASE):
-        relative = unquote(logo[len(RAW_LOGO_BASE):].split("?", 1)[0].split("#", 1)[0])
-    else:
-        return re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
-    rel_path = Path(relative)
-    if not relative or rel_path.is_absolute() or ".." in rel_path.parts:
-        return re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
+    display = QUEUE_RESOLUTION_SUFFIX_RE.sub("", display).strip()
+    name_match = re.search(r'\btvg-name="([^"]*)"', head)
+    if name_match:
+        clean_name = QUEUE_RESOLUTION_SUFFIX_RE.sub("", name_match.group(1)).strip()
+        head = re.sub(
+            r'\btvg-name="[^"]*"',
+            lambda _: f'tvg-name="{clean_name}"',
+            head,
+            count=1,
+        )
+    return head + "," + display
+
+
+def normalize_queue_logo(extinf_line: str, logo_root: Path = Path("logos")) -> str:
+    """Keep only verified local artwork; use an exact-ID fallback when available."""
     root = Path(logo_root).resolve()
-    target = (root / rel_path).resolve()
-    if root not in target.parents or not target.is_file():
-        return re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
-    local_logo = "logos/" + rel_path.as_posix()
-    return re.sub(
-        r'\btvg-logo="[^"]*"',
-        lambda _: f'tvg-logo="{local_logo}"',
-        extinf_line,
-        count=1,
-    )
+    match = re.search(r'\btvg-logo="([^"]*)"', extinf_line)
+    local_logo = None
+    if match:
+        logo = match.group(1).strip()
+        if logo.startswith("logos/"):
+            relative = logo[len("logos/"):]
+        elif logo.startswith(RAW_LOGO_BASE):
+            relative = unquote(logo[len(RAW_LOGO_BASE):].split("?", 1)[0].split("#", 1)[0])
+        else:
+            relative = ""
+        rel_path = Path(relative) if relative else None
+        if rel_path and not rel_path.is_absolute() and ".." not in rel_path.parts:
+            target = (root / rel_path).resolve()
+            if root in target.parents and target.is_file():
+                local_logo = "logos/" + rel_path.as_posix()
+        if local_logo:
+            return re.sub(
+                r'\btvg-logo="[^"]*"',
+                lambda _: f'tvg-logo="{local_logo}"',
+                extinf_line,
+                count=1,
+            )
+        # Remove an untrusted, remote, empty or broken logo before exact-ID fallback.
+        extinf_line = re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
 
-
+    a = attrs(extinf_line)
+    identity = base_id(a.get("tvg-id") or a.get("channel-id") or "")
+    fallback_name = DISCOVERY_QUEUE_LOGOS.get(identity)
+    if not fallback_name:
+        return extinf_line
+    fallback = Path(fallback_name)
+    target = (root / fallback).resolve()
+    if fallback.is_absolute() or ".." in fallback.parts or root not in target.parents or not target.is_file():
+        return extinf_line
+    head, display = split_extinf(extinf_line)
+    head = head.rstrip() + f' tvg-logo="logos/{fallback.as_posix()}"'
+    return head + "," + display
 
 
 def set_group_title(extinf_line: str, group: str) -> str:
@@ -922,9 +970,11 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
             details.append((block, {}, "", "", "", set()))
             continue
         a = attrs(info)
+        group = (a.get("group-title") or "").strip()
+        # Keep original names for identity decisions and audit counters. Apply
+        # display cleanup only after queue classification is complete.
         _, display = split_extinf(info)
         name = (a.get("tvg-name") or display).strip()
-        group = (a.get("group-title") or "").strip()
         url = next((line.strip() for line in block if line.strip().lower().startswith(("http://", "https://"))), "")
         keys = channel_identity_keys(a, name)
         details.append((block, a, name, group, url, keys))
@@ -962,6 +1012,10 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
                 block[0] = set_group_title(block[0], "New Channels")
                 moved_to_channels.append(name)
                 kept_new_channel_keys.update(keys)
+        if group_key in queue_groups:
+            info_index = next((i for i, line in enumerate(block) if line.startswith("#EXTINF:")), None)
+            if info_index is not None:
+                block[info_index] = normalize_queue_display_name(block[info_index])
         kept.append(block)
 
     # Reclassified rows must remain in contiguous queue blocks. Preserve the
@@ -1075,7 +1129,8 @@ def extinf(a: dict[str, str], name: str, group: str, country: str) -> str:
 
 def queue_extinf(a: dict[str, str], name: str, group: str, country: str, logo_root: Path = Path("logos")) -> str:
     """Build a candidate row and enforce the local-authentic-logo-only queue rule."""
-    return normalize_queue_logo(extinf(a, name, group, country), logo_root)
+    line = normalize_queue_display_name(extinf(a, name, group, country))
+    return normalize_queue_logo(line, logo_root)
 
 
 def insert_queue_rows(current_lines, group, additions, registry):
