@@ -1341,5 +1341,17 @@ def restore() -> None:
     )
 
 
+# Owner-approved 2027-01-02 additions from the confirmed eligible-channel audit.
+AUTHORIZED_DIRECT_PRIMARY_ADDITIONS["friendstv"] = (
+    "https://server.playontv.in/friendstv/index.m3u8",
+    "FriendsTV.in",
+    "Indian Bangla",
+)
+AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS["durontotv"] = (
+    "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8",
+    "Review",
+    "Kids",
+)
+
 if __name__ == "__main__":
     restore()
