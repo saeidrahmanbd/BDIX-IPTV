@@ -874,7 +874,7 @@ DISCOVERY_QUEUE_LOGOS = {
     "steelbirdmusic.in": "steelbird-music.png",
     "tlc.in": "tlc-india.png",
 }
-QUEUE_RESOLUTION_SUFFIX_RE = re.compile(r"\\s*\\(\\s*\\d{3,4}[pi]\\s*\\)\\s*$", re.I)
+QUEUE_RESOLUTION_SUFFIX_RE = re.compile(r"\s*\(\s*\d{3,4}[pi]\s*\)\s*$", re.I)
 
 
 def normalize_queue_display_name(extinf_line: str) -> str:
@@ -884,7 +884,7 @@ def normalize_queue_display_name(extinf_line: str) -> str:
     if group not in DISCOVERY_QUEUE_GROUPS:
         return extinf_line
     display = QUEUE_RESOLUTION_SUFFIX_RE.sub("", display).strip()
-    name_match = re.search(r'\\btvg-name="([^"]*)"', head)
+    name_match = re.search(r'\btvg-name="([^"]*)"', head)
     if name_match:
         clean_name = QUEUE_RESOLUTION_SUFFIX_RE.sub("", name_match.group(1)).strip()
         head = re.sub(
@@ -899,7 +899,7 @@ def normalize_queue_display_name(extinf_line: str) -> str:
 def normalize_queue_logo(extinf_line: str, logo_root: Path = Path("logos")) -> str:
     """Keep only verified local artwork; use an exact-ID fallback when available."""
     root = Path(logo_root).resolve()
-    match = re.search(r'\\btvg-logo="([^"]*)"', extinf_line)
+    match = re.search(r'\btvg-logo="([^"]*)"', extinf_line)
     local_logo = None
     if match:
         logo = match.group(1).strip()
@@ -922,7 +922,7 @@ def normalize_queue_logo(extinf_line: str, logo_root: Path = Path("logos")) -> s
                 count=1,
             )
         # Remove an untrusted, remote, empty or broken logo before exact-ID fallback.
-        extinf_line = re.sub(r'\\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
+        extinf_line = re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
 
     a = attrs(extinf_line)
     identity = base_id(a.get("tvg-id") or a.get("channel-id") or "")
