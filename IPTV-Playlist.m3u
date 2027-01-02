@@ -666,7 +666,7 @@ https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8
 http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
 #EXTINF:-1 tvg-id="MalabarPlus.in@SD" tvg-name="Malabar Plus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/malabar-plus-d6e579c29354453addc3.png" tvg-chno="343" channel-id="MalabarPlus.in@SD" tvg-country="IN" tvg-language="mal" x-discovery-source-country="IN" group-title="Indian Entertainment",Malabar Plus
 http://cloud.logichost.in:1935/live/mplus/index.m3u8
-#EXTINF:-1 tvg-id="Mango.in@SD" tvg-name="Mango" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mango.png" channel-id="Mango.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",Mango
+#EXTINF:-1 tvg-id="Mango.in@SD" tvg-name="Mango" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mango.png" channel-id="Mango.in@SD" tvg-country="IN" tvg-language="hin" tvg-chno="1120" group-title="Indian Entertainment",Mango
 https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
 #EXTINF:-1 tvg-id="ManoranjanGrand.in" tvg-name="Manoranjan Grand" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/manoranjan-grand.png" tvg-chno="345" channel-id="ManoranjanGrand.in" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",Manoranjan Grand
 https://mumt06.tangotv.in/qYyB8fXVMANORANJANGRAND/index.m3u8
@@ -3290,7 +3290,7 @@ https://tvsen5.aynaott.com/asdfadsf/index.m3u8
 http://45.171.64.30:2000/play/a08j/index.m3u8
 #EXTINF:-1 tvg-id="custom.untoldstoriesoftheer" tvg-name="Untold Stories of the E R" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/untold-stories-of-the-e-r-0545e069092f326c13bf.png" channel-id="custom.untoldstoriesoftheer" tvg-country="INT" tvg-language="und" group-title="Review",Untold Stories of the E R
 https://aegis-cloudfront-1.tubi.video/a0b550d8-29c6-49f5-a4f7-939d9eeec962/master.m3u8
-#EXTINF:-1 tvg-id="Vision.in@SD" tvg-name="Vision" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vision.png" channel-id="Vision.in@SD" tvg-country="IN" tvg-language="mal" tvg-chno="158" group-title="Review",Vision
+#EXTINF:-1 tvg-id="Vision.in@SD" tvg-name="Vision" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vision.png" channel-id="Vision.in@SD" tvg-country="IN" tvg-language="mal" group-title="Review",Vision
 http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8
 #EXTINF:-1 tvg-id="vision.24.bd" tvg-name="Vision 24" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vision.png" channel-id="vision.24.bd" tvg-country="BD" tvg-language="ben" group-title="Review",Vision 24
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/vision24.stream/tracks-v1a1/mono.m3u8
