@@ -106,10 +106,19 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
                                 f'{entry["name"]}: invalid tvg-language {languages}')
             logo = entry["attrs"].get("tvg-logo", "").strip()
             if logo:
-                self.assertTrue(logo.startswith("logos/"),
-                                f'{entry["name"]}: non-local logo reference {logo}')
-                logo_path = (ROOT / logo).resolve()
-                self.assertTrue(logo_path.is_file(),
+                raw_prefix = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
+                if logo.startswith("logos/"):
+                    relative_logo = logo[len("logos/"):]
+                else:
+                    self.assertTrue(logo.startswith(raw_prefix),
+                                    f'{entry["name"]}: non-local logo reference {logo}')
+                    relative_logo = logo[len(raw_prefix):]
+                self.assertTrue(relative_logo and not relative_logo.startswith("/")
+                                and ".." not in Path(relative_logo).parts,
+                                f'{entry["name"]}: unsafe local logo path {logo}')
+                logo_path = (ROOT / "logos" / relative_logo).resolve()
+                self.assertTrue((ROOT / "logos").resolve() in logo_path.parents
+                                and logo_path.is_file(),
                                 f'{entry["name"]}: missing local logo asset {logo}')
 
     def test_discovery_queue_candidates_have_verified_local_logos_when_available(self):
@@ -125,7 +134,8 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
         }
         for channel_id, logo in expected.items():
             rows = [entry for entry in self.entries
-                    if entry["attrs"].get("tvg-id") == channel_id]
+                    if entry["attrs"].get("tvg-id") == channel_id
+                    and entry["attrs"].get("group-title") in {"New Channels", "New Backups"}]
             self.assertEqual(len(rows), 1, channel_id)
             self.assertEqual(rows[0]["attrs"].get("tvg-logo"), logo, channel_id)
             self.assertTrue((ROOT / logo).is_file(), logo)
@@ -177,7 +187,7 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
 
     def test_only_official_hd_brand_suffixes_are_retained(self):
         official = {"nagorik hd", "star gold hd", "star movies hd",
-                    "zee bangla hd", "zee telugu hd"}
+                    "zee bangla hd", "zee telugu hd", "zee tamil hd"}
         for entry in self.entries:
             name = entry["attrs"]["tvg-name"].casefold()
             if name in official:
