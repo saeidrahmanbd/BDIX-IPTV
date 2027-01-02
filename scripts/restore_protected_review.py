@@ -1351,7 +1351,6 @@ AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS["durontotv"] = (
 # Owner-approved orphan Backup promotions requested on 2027-01-02.
 # One primary per channel identity; additional same-ID feeds remain Backup.
 AUTHORIZED_BACKUP_MIGRATIONS.update({
-    "dhinchaak": ("https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8?e=1784102597&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=18f202477e23fba0f1d6d5e94ac5c4f3", "Indian Movies"),
     "anandatv": [("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8", "Bangladesh"), ("http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8", "Bangladesh")],
     "atnbangla": [("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh"), ("https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8", "Bangladesh")],
     "atnbanglauk": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8", "Bangladesh"),
