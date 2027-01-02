@@ -1,0 +1,42 @@
+import sys, unittest, urllib.error
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import stream_status as s
+import bd_alternative_research as r
+
+
+def run(outcome, url="http://h/a.m3u8"):
+    def fetch(u, headers):
+        if isinstance(outcome, int):
+            raise urllib.error.HTTPError(u, outcome, "x", {}, None)
+        if isinstance(outcome, Exception):
+            raise outcome
+        return u, outcome.get(u, b"")
+    return s.check(url, fetch=fetch, sleep=lambda _: None)[0]
+
+
+class Status(unittest.TestCase):
+    def test_classes(self):
+        self.assertEqual(run(404), "DEFINITIVELY_DEAD")
+        self.assertEqual(run(403), "GEO_OR_NETWORK_UNCONFIRMED")
+        self.assertEqual(run(503), "TEMPORARY_FAILURE")
+        self.assertEqual(run(401), "AUTH_REQUIRED")
+        self.assertEqual(run(403, "http://h/a.m3u8?expires=1"), "EXPIRED_URL")
+        self.assertEqual(run(TimeoutError()), "GEO_OR_NETWORK_UNCONFIRMED")
+        self.assertEqual(run({"http://h/a.m3u8": b"<html>"}), "INVALID_MEDIA")
+        self.assertEqual(run({"http://h/a.m3u8": b"#EXTM3U\n#EXTINF:4,\ns.ts\n", "http://h/s.ts": b"G" * 400}),
+                         "VERIFIED_LIVE")
+
+
+class Identity(unittest.TestCase):
+    def test_aliases_are_explicit_and_similar_names_stay_apart(self):
+        self.assertEqual(r.key("Somoy News TV (1080p)"), r.key("Somoy TV"))
+        self.assertNotEqual(r.key("Sananda"), r.key("Sananda TV"))
+
+    def test_tokens_and_credentials_are_unsafe(self):
+        self.assertFalse(r.safe("http://h/live/u/p/1.ts"))
+        self.assertFalse(r.safe("http://h/a.m3u8?token=1"))
+
+
+if __name__ == "__main__":
+    unittest.main()

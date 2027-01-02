@@ -7,6 +7,8 @@ on:
     paths:
       - 'scripts/discover_bd_in_new_queues.py'
       - 'scripts/validate_discovery_run.py'
+      - 'scripts/bd_alternative_research.py'
+      - 'scripts/stream_status.py'
       - '.github/workflows/discovery-dry-run.yml'
   workflow_dispatch:
 
@@ -58,4 +60,25 @@ jobs:
             reports/iptv-channel-discovery.md
             IPTV-Playlist.m3u
             reports/discovery-review-candidates.m3u
+          retention-days: 14
+
+  bangladesh_research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Research Bangladesh alternates
+        env:
+          PYTHONPATH: scripts
+        run: python scripts/bd_alternative_research.py config/bd-research-input.m3u /tmp/research
+      - name: Print the manual test list into the log
+        run: |
+          echo BEGIN-M3U; gzip -9c /tmp/research/bd-manual-test.m3u | base64 -w 200; echo END-M3U
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bangladesh-research
+          path: /tmp/research
           retention-days: 14
