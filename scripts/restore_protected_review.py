@@ -1301,3 +1301,8 @@ AUTHORIZED_BACKUP_MIGRATIONS.update({
     "rupashibanglatv": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8", "Bangladesh"),
 })
 AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({"rupashibanglatv": "Backup"})
+
+# Manoranjan Prime is a Bhojpuri general-entertainment channel, not a movie-only service.
+AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
+    "manoranjanprime": ("https://cdn.pishow.tv/ott/live/1474/master.m3u8", "Indian Movies", "Indian Entertainment"),
+})
