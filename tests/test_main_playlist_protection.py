@@ -240,25 +240,40 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         )
 
     def test_current_backup_rows_match_a_primary_identity_or_are_quarantined(self):
+        from restore_protected_review import authorized_backup_migration_target
+
         playlist = Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u"
         rows = guard.records(playlist)
         primary_keys = set()
+        pending_migration_keys = set()
         normalize = lambda value: re.sub(r"[^a-z0-9]+", "", str(value).casefold())
+        canonical_id = lambda value: re.sub(
+            r"@(?:SD|HD|FHD|UHD|4K|8K|360P|480P|576P|720P|1080P|1440P|2160P)$",
+            "", str(value).strip(), flags=re.I
+        ).casefold()
         for row in rows:
             if row["group"] in guard.PRIMARY_GROUPS:
-                primary_keys.update(row["ids"])
+                primary_keys.update(canonical_id(value) for value in row["ids"])
                 name_key = normalize(row["name"])
                 if name_key:
                     primary_keys.add("name:" + name_key)
+            elif row["group"] == "Backup" and authorized_backup_migration_target(row["info"], row["url"]):
+                # An exact owner-approved candidate may wait in Backup until
+                # its local-logo and live-stream checks pass in maintenance.
+                pending_migration_keys.update(canonical_id(value) for value in row["ids"])
+                name_key = normalize(row["name"])
+                if name_key:
+                    pending_migration_keys.add("name:" + name_key)
+        accepted_keys = primary_keys | pending_migration_keys
         unmatched = []
         for row in rows:
             if row["group"] != "Backup":
                 continue
-            keys = set(row["ids"])
+            keys = {canonical_id(value) for value in row["ids"]}
             name_key = normalize(row["name"])
             if name_key:
                 keys.add("name:" + name_key)
-            if not keys.intersection(primary_keys):
+            if not keys.intersection(accepted_keys):
                 unmatched.append(row["name"])
         self.assertEqual(unmatched, [])
 
