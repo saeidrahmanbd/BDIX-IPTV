@@ -48,7 +48,7 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             "Namma Bangalore": "Indian Entertainment",
             "Network Payyanur": "Indian Entertainment",
             "Mango": "Indian Entertainment",
-            "Mahua Play": "Indian Entertainment",
+            "Mahua Play": "Indian Movies",
             "Mahaa Max": "Indian Entertainment",
             "Swantham": "Indian Entertainment",
             "Express Entertainment": "Pakistani",
