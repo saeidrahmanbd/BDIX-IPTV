@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T05:02:18+00:00",
+  "generated": "2027-01-02T08:44:36+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -611,11 +611,12 @@
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment"
+        "Indian Entertainment",
+        "Review"
       ],
       "streams": 3,
-      "primary": 1,
-      "backup": 2
+      "primary": 2,
+      "backup": 1
     },
     "anandatv": {
       "names": [
@@ -629,9 +630,9 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 6,
-      "primary": 5,
-      "backup": 1
+      "streams": 8,
+      "primary": 6,
+      "backup": 2
     },
     "anandtv": {
       "names": [
@@ -856,7 +857,22 @@
         "ary.digital.pk"
       ],
       "groups": [
+        "Backup",
         "Pakistani"
+      ],
+      "streams": 2,
+      "primary": 1,
+      "backup": 1
+    },
+    "arymusik": {
+      "names": [
+        "ARY Musik"
+      ],
+      "ids": [
+        "arymusik.pk@sd"
+      ],
+      "groups": [
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -959,12 +975,13 @@
         "asiantv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh",
         "Review"
       ],
-      "streams": 4,
+      "streams": 5,
       "primary": 4,
-      "backup": 0
+      "backup": 1
     },
     "aspor": {
       "names": [
@@ -1005,8 +1022,8 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
-      "primary": 3,
+      "streams": 4,
+      "primary": 4,
       "backup": 0
     },
     "atnbanglauk": {
@@ -1017,12 +1034,12 @@
         "atnbanglauk.uk"
       ],
       "groups": [
-        "Backup",
-        "Bangladesh"
+        "Bangladesh",
+        "Review"
       ],
       "streams": 3,
-      "primary": 1,
-      "backup": 2
+      "primary": 3,
+      "backup": 0
     },
     "atnmusic": {
       "names": [
@@ -1046,10 +1063,11 @@
         "atnnews.bd"
       ],
       "groups": [
+        "Bangladesh",
         "Review"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "atomictv": {
@@ -1173,7 +1191,7 @@
         "aynatv.bd@sd"
       ],
       "groups": [
-        "Bangladesh"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -1361,7 +1379,7 @@
         "banglarkontho24.bd@sd"
       ],
       "groups": [
-        "Bangladesh"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -1375,12 +1393,13 @@
         "banglatv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
+      "streams": 5,
       "primary": 3,
-      "backup": 0
+      "backup": 2
     },
     "banglavision": {
       "names": [
@@ -1390,10 +1409,11 @@
         "banglavision.bd"
       ],
       "groups": [
+        "Bangladesh",
         "Review"
       ],
-      "streams": 2,
-      "primary": 2,
+      "streams": 3,
+      "primary": 3,
       "backup": 0
     },
     "bbcearth": {
@@ -1568,6 +1588,21 @@
       "primary": 1,
       "backup": 0
     },
+    "bigtv": {
+      "names": [
+        "BIG TV"
+      ],
+      "ids": [
+        "bigtv.in@sd"
+      ],
+      "groups": [
+        "Backup",
+        "Indian Entertainment"
+      ],
+      "streams": 2,
+      "primary": 1,
+      "backup": 1
+    },
     "bijoytv": {
       "names": [
         "Bijoy TV"
@@ -1576,12 +1611,13 @@
         "bijoytv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 3,
-      "backup": 0
+      "backup": 1
     },
     "biswabangla24": {
       "names": [
@@ -1605,12 +1641,13 @@
         "boishakhitv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 3,
-      "backup": 0
+      "backup": 1
     },
     "bolentertainment": {
       "names": [
@@ -1705,7 +1742,7 @@
         "booglebollywood.in@sd"
       ],
       "groups": [
-        "Indian Music"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -1733,11 +1770,13 @@
         "btvchattogram.bd"
       ],
       "groups": [
+        "Backup",
+        "Bangladesh",
         "Review"
       ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
+      "streams": 3,
+      "primary": 2,
+      "backup": 1
     },
     "btvnational": {
       "names": [
@@ -1776,6 +1815,20 @@
       ],
       "groups": [
         "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "cb24": {
+      "names": [
+        "CB24 TV"
+      ],
+      "ids": [
+        "cb24.bd"
+      ],
+      "groups": [
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -1845,12 +1898,12 @@
         "channel1.bd"
       ],
       "groups": [
-        "Backup",
-        "Bangladesh"
+        "Bangladesh",
+        "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "channel16": {
       "names": [
@@ -1874,10 +1927,11 @@
         "channel24.bd"
       ],
       "groups": [
+        "Bangladesh",
         "Review"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "channel52": {
@@ -1890,8 +1944,8 @@
       "groups": [
         "Review"
       ],
-      "streams": 3,
-      "primary": 3,
+      "streams": 4,
+      "primary": 4,
       "backup": 0
     },
     "channel9": {
@@ -1903,11 +1957,12 @@
       ],
       "groups": [
         "Backup",
-        "Bangladesh"
+        "Bangladesh",
+        "Review"
       ],
       "streams": 5,
-      "primary": 1,
-      "backup": 4
+      "primary": 2,
+      "backup": 3
     },
     "channeleurope": {
       "names": [
@@ -1935,8 +1990,8 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 5,
-      "primary": 3,
+      "streams": 6,
+      "primary": 4,
       "backup": 2
     },
     "channels": {
@@ -1949,6 +2004,7 @@
         "channels.uk@679aa9"
       ],
       "groups": [
+        "Bangladesh",
         "Review"
       ],
       "streams": 7,
@@ -2173,11 +2229,12 @@
         "colorsbangla.in@hd"
       ],
       "groups": [
-        "Review"
+        "Backup",
+        "Indian Bangla"
       ],
       "streams": 2,
-      "primary": 2,
-      "backup": 0
+      "primary": 1,
+      "backup": 1
     },
     "colorscineplex": {
       "names": [
@@ -3747,11 +3804,12 @@
         "custom.sananda-tv"
       ],
       "groups": [
+        "Backup",
         "Indian Bangla"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "custom.semillitastv": {
       "names": [
@@ -3888,7 +3946,7 @@
         "custom.shikortvcanada"
       ],
       "groups": [
-        "Bangladesh"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -4366,10 +4424,11 @@
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment"
+        "Indian Entertainment",
+        "Review"
       ],
-      "streams": 5,
-      "primary": 1,
+      "streams": 6,
+      "primary": 2,
       "backup": 4
     },
     "dangaltv": {
@@ -4383,9 +4442,23 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 6,
+      "streams": 8,
       "primary": 1,
-      "backup": 5
+      "backup": 7
+    },
+    "darshanatv": {
+      "names": [
+        "Darshana TV"
+      ],
+      "ids": [
+        "darshanatv.in@sd"
+      ],
+      "groups": [
+        "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "dbcnews": {
       "names": [
@@ -4398,8 +4471,8 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
-      "primary": 3,
+      "streams": 4,
+      "primary": 4,
       "backup": 0
     },
     "ddarunprabha": {
@@ -4410,11 +4483,12 @@
         "ddarunprabha.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Entertainment"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "ddassam": {
       "names": [
@@ -4427,9 +4501,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "ddbangla": {
       "names": [
@@ -4457,9 +4531,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "ddchandana": {
       "names": [
@@ -4472,9 +4546,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "ddchhattisgarh": {
       "names": [
@@ -4562,9 +4636,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "ddkashir": {
       "names": [
@@ -4574,12 +4648,13 @@
         "ddkashir.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Entertainment",
         "Review"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 2,
-      "backup": 0
+      "backup": 1
     },
     "ddmadhyapradesh": {
       "names": [
@@ -4592,9 +4667,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 1,
-      "backup": 2
+      "backup": 3
     },
     "ddmalayalam": {
       "names": [
@@ -4607,9 +4682,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "ddmanipur": {
       "names": [
@@ -4619,11 +4694,12 @@
         "ddmanipur.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Entertainment"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "ddmeghalaya": {
       "names": [
@@ -4633,11 +4709,12 @@
         "ddmeghalaya.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Entertainment"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "ddmizoram": {
       "names": [
@@ -4650,9 +4727,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "ddnagaland": {
       "names": [
@@ -4662,11 +4739,12 @@
         "ddnagaland.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Entertainment"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "ddnational": {
       "names": [
@@ -4679,9 +4757,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 4,
+      "streams": 5,
       "primary": 1,
-      "backup": 3
+      "backup": 4
     },
     "ddodia": {
       "names": [
@@ -4694,9 +4772,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 1,
-      "backup": 2
+      "backup": 3
     },
     "ddpunjabi": {
       "names": [
@@ -4706,11 +4784,12 @@
         "ddpunjabi.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Entertainment"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "ddrajasthan": {
       "names": [
@@ -4723,9 +4802,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "ddsahyadri": {
       "names": [
@@ -4738,9 +4817,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "ddsaptagiri": {
       "names": [
@@ -4766,12 +4845,11 @@
       ],
       "groups": [
         "Backup",
-        "Review",
         "Sports"
       ],
       "streams": 4,
-      "primary": 2,
-      "backup": 2
+      "primary": 1,
+      "backup": 3
     },
     "ddtamil": {
       "names": [
@@ -4784,9 +4862,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 1,
-      "backup": 2
+      "backup": 3
     },
     "ddtripura": {
       "names": [
@@ -4814,9 +4892,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "dduttarakhand": {
       "names": [
@@ -4841,12 +4919,13 @@
         "dduttarpradesh.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Entertainment",
         "Review"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 2,
-      "backup": 0
+      "backup": 1
     },
     "ddyadagiri": {
       "names": [
@@ -4859,9 +4938,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 1,
-      "backup": 2
+      "backup": 3
     },
     "deentv": {
       "names": [
@@ -4890,9 +4969,9 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 2,
-      "backup": 1
+      "backup": 2
     },
     "deewanahd": {
       "names": [
@@ -4931,7 +5010,6 @@
         "deshebideshe.ca"
       ],
       "groups": [
-        "Bangladesh",
         "Review"
       ],
       "streams": 2,
@@ -4963,8 +5041,8 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 2,
-      "primary": 2,
+      "streams": 3,
+      "primary": 3,
       "backup": 0
     },
     "desichannel": {
@@ -4981,6 +5059,20 @@
       "streams": 3,
       "primary": 1,
       "backup": 2
+    },
+    "dhinchaak": {
+      "names": [
+        "Dhinchaak"
+      ],
+      "ids": [
+        "dhinchaak.in@sd"
+      ],
+      "groups": [
+        "Review"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "dhooltv": {
       "names": [
@@ -5005,7 +5097,7 @@
       ],
       "groups": [
         "Backup",
-        "Indian Bangla"
+        "Indian Music"
       ],
       "streams": 6,
       "primary": 1,
@@ -5274,6 +5366,7 @@
         "durontotv.bd@sd"
       ],
       "groups": [
+        "Kids",
         "Review"
       ],
       "streams": 4,
@@ -5373,12 +5466,13 @@
         "ekattortv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 3,
-      "backup": 0
+      "backup": 1
     },
     "ekhontv": {
       "names": [
@@ -5391,8 +5485,8 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
-      "primary": 3,
+      "streams": 4,
+      "primary": 4,
       "backup": 0
     },
     "ekusheytv": {
@@ -5700,14 +5794,15 @@
         "ETV Plus"
       ],
       "ids": [
-        "etvplus.in@hd"
+        "etvplus.in@hd",
+        "etvplus.in@sd"
       ],
       "groups": [
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
-      "primary": 1,
+      "streams": 3,
+      "primary": 2,
       "backup": 1
     },
     "etvtelugu": {
@@ -6308,9 +6403,9 @@
         "Backup",
         "Indian Movies"
       ],
-      "streams": 6,
+      "streams": 7,
       "primary": 1,
-      "backup": 5
+      "backup": 6
     },
     "goldminesmovies": {
       "names": [
@@ -6321,12 +6416,11 @@
       ],
       "groups": [
         "Backup",
-        "Indian Movies",
-        "Review"
+        "Indian Movies"
       ],
       "streams": 6,
-      "primary": 2,
-      "backup": 4
+      "primary": 1,
+      "backup": 5
     },
     "golfchannel": {
       "names": [
@@ -6758,9 +6852,9 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 2,
-      "backup": 1
+      "backup": 2
     },
     "indiatalkies": {
       "names": [
@@ -6799,6 +6893,20 @@
       ],
       "groups": [
         "Documentaries"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "inpluspakistan": {
+      "names": [
+        "InPlus Pakistan"
+      ],
+      "ids": [
+        "inpluspakistan.pk@sd"
+      ],
+      "groups": [
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -6967,12 +7075,12 @@
         "iqrabangla.uk"
       ],
       "groups": [
-        "Backup",
-        "Religious"
+        "Religious",
+        "Review"
       ],
       "streams": 3,
-      "primary": 1,
-      "backup": 2
+      "primary": 3,
+      "backup": 0
     },
     "isaiaruvi": {
       "names": [
@@ -7083,12 +7191,13 @@
         "jamunatv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 3,
-      "backup": 0
+      "backup": 1
     },
     "jatv": {
       "names": [
@@ -7399,7 +7508,7 @@
         "kcnkasargod.in@sd"
       ],
       "groups": [
-        "Review"
+        "Indian Entertainment"
       ],
       "streams": 1,
       "primary": 1,
@@ -7428,11 +7537,12 @@
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment"
+        "Indian Entertainment",
+        "Review"
       ],
       "streams": 3,
-      "primary": 1,
-      "backup": 2
+      "primary": 2,
+      "backup": 1
     },
     "khushboobangla": {
       "names": [
@@ -7443,10 +7553,11 @@
       ],
       "groups": [
         "Backup",
-        "Indian Bangla"
+        "Indian Bangla",
+        "Review"
       ],
-      "streams": 3,
-      "primary": 1,
+      "streams": 4,
+      "primary": 2,
       "backup": 2
     },
     "kika": {
@@ -7658,9 +7769,9 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 5,
+      "streams": 6,
       "primary": 3,
-      "backup": 2
+      "backup": 3
     },
     "madanichannelbangla": {
       "names": [
@@ -7686,6 +7797,20 @@
       ],
       "groups": [
         "Religious"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "madanitvbangla": {
+      "names": [
+        "Madani TV Bangla"
+      ],
+      "ids": [
+        "madanitvbangla.bd"
+      ],
+      "groups": [
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -7884,7 +8009,7 @@
         "malappuramcablevision.in@sd"
       ],
       "groups": [
-        "Review"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -7899,6 +8024,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "mangomobiletv": {
+      "names": [
+        "Mango Mobile TV"
+      ],
+      "ids": [
+        "mangomobiletv.in@hd"
+      ],
+      "groups": [
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -7986,7 +8125,7 @@
         "marutammusic.in"
       ],
       "groups": [
-        "Review"
+        "Indian Music"
       ],
       "streams": 1,
       "primary": 1,
@@ -8078,6 +8217,20 @@
       "primary": 1,
       "backup": 0
     },
+    "mbcbollywood": {
+      "names": [
+        "MBC Bollywood"
+      ],
+      "ids": [
+        "mbcbollywood"
+      ],
+      "groups": [
+        "Indian Movies"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "mbctv": {
       "names": [
         "MBC TV"
@@ -8101,11 +8254,10 @@
       ],
       "groups": [
         "Backup",
-        "Religious",
-        "Review"
+        "Religious"
       ],
-      "streams": 3,
-      "primary": 2,
+      "streams": 2,
+      "primary": 1,
       "backup": 1
     },
     "medmuzik": {
@@ -8172,7 +8324,7 @@
         "mh1music.in@sd"
       ],
       "groups": [
-        "Indian Music"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -8373,12 +8525,13 @@
         "mohonatv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh",
         "Review"
       ],
-      "streams": 4,
+      "streams": 5,
       "primary": 4,
-      "backup": 0
+      "backup": 1
     },
     "montvbangla": {
       "names": [
@@ -8607,11 +8760,12 @@
       ],
       "groups": [
         "Backup",
-        "Bangladesh"
+        "Bangladesh",
+        "Review"
       ],
       "streams": 3,
-      "primary": 1,
-      "backup": 2
+      "primary": 2,
+      "backup": 1
     },
     "musicindia": {
       "names": [
@@ -8779,8 +8933,8 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
-      "primary": 3,
+      "streams": 4,
+      "primary": 4,
       "backup": 0
     },
     "nagoriktv": {
@@ -9022,9 +9176,9 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 4,
+      "streams": 6,
       "primary": 3,
-      "backup": 1
+      "backup": 3
     },
     "nhbollyflix": {
       "names": [
@@ -9178,11 +9332,12 @@
         "ntv.in"
       ],
       "groups": [
+        "Bangladesh",
         "Indian Entertainment",
         "Review"
       ],
-      "streams": 4,
-      "primary": 4,
+      "streams": 5,
+      "primary": 5,
       "backup": 0
     },
     "ntveurope": {
@@ -9264,12 +9419,11 @@
         "olitv.in@sd"
       ],
       "groups": [
-        "Backup",
-        "Indian Music"
+        "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "omansportstv": {
       "names": [
@@ -9322,7 +9476,7 @@
         "onsports.vn@hd"
       ],
       "groups": [
-        "Sports"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -9336,7 +9490,7 @@
         "onsportsplus.vn@sd"
       ],
       "groups": [
-        "Sports"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -9538,9 +9692,9 @@
         "Religious",
         "Review"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 2,
-      "backup": 1
+      "backup": 2
     },
     "peacetvenglish": {
       "names": [
@@ -9596,6 +9750,20 @@
       ],
       "groups": [
         "Indian Music"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "periyarvision": {
+      "names": [
+        "Periyar Vision"
+      ],
+      "ids": [
+        "periyarvision.in"
+      ],
+      "groups": [
+        "Indian Entertainment"
       ],
       "streams": 1,
       "primary": 1,
@@ -10258,12 +10426,12 @@
         "rajdhanitv.bd"
       ],
       "groups": [
-        "Bangladesh",
-        "Review"
+        "Backup",
+        "Bangladesh"
       ],
       "streams": 3,
-      "primary": 3,
-      "backup": 0
+      "primary": 1,
+      "backup": 2
     },
     "rajdigitalplus": {
       "names": [
@@ -10637,9 +10805,9 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 5,
+      "streams": 6,
       "primary": 4,
-      "backup": 1
+      "backup": 2
     },
     "ruby.intl": {
       "names": [
@@ -10691,11 +10859,11 @@
         "rupashibanglatv.bd@sd"
       ],
       "groups": [
-        "Backup"
+        "Review"
       ],
       "streams": 1,
-      "primary": 0,
-      "backup": 1
+      "primary": 1,
+      "backup": 0
     },
     "rupasibangla": {
       "names": [
@@ -10769,6 +10937,21 @@
       "primary": 1,
       "backup": 0
     },
+    "saitv": {
+      "names": [
+        "Sai TV"
+      ],
+      "ids": [
+        "saitv.in@sd"
+      ],
+      "groups": [
+        "Backup",
+        "Indian Entertainment"
+      ],
+      "streams": 2,
+      "primary": 1,
+      "backup": 1
+    },
     "salambangla": {
       "names": [
         "Salam Bangla"
@@ -10838,11 +11021,11 @@
       ],
       "groups": [
         "Backup",
-        "Indian Bangla",
+        "Indian Music",
         "Review"
       ],
-      "streams": 5,
-      "primary": 2,
+      "streams": 6,
+      "primary": 3,
       "backup": 3
     },
     "sangeetbhojpuri": {
@@ -10883,11 +11066,12 @@
         "sangsadtv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "satv": {
       "names": [
@@ -10901,9 +11085,9 @@
         "Bangladesh",
         "Review"
       ],
-      "streams": 4,
+      "streams": 5,
       "primary": 3,
-      "backup": 1
+      "backup": 2
     },
     "saudi_quran": {
       "names": [
@@ -11158,7 +11342,7 @@
         "snbcinema.in"
       ],
       "groups": [
-        "Indian Bangla"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -11172,12 +11356,13 @@
         "somoynewstv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh",
         "Review"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 3,
-      "backup": 0
+      "backup": 1
     },
     "sonarbangla": {
       "names": [
@@ -11294,6 +11479,20 @@
       "primary": 1,
       "backup": 1
     },
+    "sonyentertainmenttv": {
+      "names": [
+        "Sony Entertainment TV"
+      ],
+      "ids": [
+        "sonyentertainmenttv.in@hd"
+      ],
+      "groups": [
+        "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "sonykalhindi": {
       "names": [
         "Sony KAL"
@@ -11332,7 +11531,7 @@
         "sonymovies.in"
       ],
       "groups": [
-        "International"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -11565,20 +11764,6 @@
       "primary": 1,
       "backup": 0
     },
-    "sportivnyy": {
-      "names": [
-        "Sportivnyy"
-      ],
-      "ids": [
-        "sportivnyy.ru@sd"
-      ],
-      "groups": [
-        "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "sportoutdoortv": {
       "names": [
         "SportOutdoor tv"
@@ -11623,7 +11808,7 @@
     },
     "srk": {
       "names": [
-        "SRK"
+        "SRK TV"
       ],
       "ids": [
         "srk.bd"
@@ -11732,7 +11917,7 @@
       ],
       "groups": [
         "Backup",
-        "International",
+        "Indian Movies",
         "Review"
       ],
       "streams": 3,
@@ -11903,6 +12088,20 @@
       ],
       "groups": [
         "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "steelbirdmusic": {
+      "names": [
+        "Steelbird Music"
+      ],
+      "ids": [
+        "steelbirdmusic.in"
+      ],
+      "groups": [
+        "Indian Music"
       ],
       "streams": 1,
       "primary": 1,
@@ -12357,9 +12556,9 @@
         "Backup",
         "Sports"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 1,
-      "backup": 2
+      "backup": 3
     },
     "thalaatv": {
       "names": [
@@ -12375,6 +12574,20 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
+    },
+    "thanima": {
+      "names": [
+        "Thanima"
+      ],
+      "ids": [
+        "thanima.in"
+      ],
+      "groups": [
+        "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "thanthione": {
       "names": [
@@ -12457,12 +12670,12 @@
         "theqindia.us@sd"
       ],
       "groups": [
-        "Indian Entertainment",
-        "Review"
+        "Backup",
+        "Indian Entertainment"
       ],
-      "streams": 2,
-      "primary": 2,
-      "backup": 0
+      "streams": 3,
+      "primary": 1,
+      "backup": 2
     },
     "thikanatv": {
       "names": [
@@ -12595,6 +12808,20 @@
       "primary": 1,
       "backup": 1
     },
+    "totalmusic2000s": {
+      "names": [
+        "Totalmusic 2000s"
+      ],
+      "ids": [
+        "totalmusic2000s.uk"
+      ],
+      "groups": [
+        "Indian Music"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "totalmusic80s": {
       "names": [
         "Totalmusic 80s"
@@ -12608,6 +12835,21 @@
       "streams": 1,
       "primary": 1,
       "backup": 0
+    },
+    "totaltvharyana": {
+      "names": [
+        "Total TV Haryana"
+      ],
+      "ids": [
+        "totaltvharyana.in@sd"
+      ],
+      "groups": [
+        "Backup",
+        "Indian Entertainment"
+      ],
+      "streams": 2,
+      "primary": 1,
+      "backup": 1
     },
     "tracelatina": {
       "names": [
@@ -12643,6 +12885,20 @@
       ],
       "ids": [
         "travel.us"
+      ],
+      "groups": [
+        "Documentaries"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "travelxp": {
+      "names": [
+        "Travelxp"
+      ],
+      "ids": [
+        "travelxp.uk"
       ],
       "groups": [
         "Documentaries"
@@ -13184,7 +13440,7 @@
         "vision.24.bd"
       ],
       "groups": [
-        "Bangladesh"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -13579,7 +13835,7 @@
         "zbcinema.in"
       ],
       "groups": [
-        "Indian Bangla"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -13593,7 +13849,7 @@
         "zbmusic.in@hd"
       ],
       "groups": [
-        "Indian Bangla"
+        "Indian Music"
       ],
       "streams": 1,
       "primary": 1,
@@ -13643,9 +13899,9 @@
         "Indian Bangla",
         "Review"
       ],
-      "streams": 6,
+      "streams": 7,
       "primary": 4,
-      "backup": 2
+      "backup": 3
     },
     "zeebanglacinema": {
       "names": [
@@ -13655,7 +13911,7 @@
         "zeebanglacinema.in@sd"
       ],
       "groups": [
-        "Indian Bangla"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -13670,6 +13926,34 @@
       ],
       "groups": [
         "Indian Movies"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zeedilse": {
+      "names": [
+        "Zee Dil Se"
+      ],
+      "ids": [
+        "zeedilse.in@hd"
+      ],
+      "groups": [
+        "Review"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zeehorrornights": {
+      "names": [
+        "Zee Horror Nights"
+      ],
+      "ids": [
+        "zeehorrornights.in@hd"
+      ],
+      "groups": [
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -13771,9 +14055,9 @@
         "Backup",
         "Indian Music"
       ],
-      "streams": 5,
+      "streams": 6,
       "primary": 1,
-      "backup": 4
+      "backup": 5
     },
     "zoomoo": {
       "names": [
