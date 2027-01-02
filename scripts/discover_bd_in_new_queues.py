@@ -971,10 +971,8 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
             continue
         a = attrs(info)
         group = (a.get("group-title") or "").strip()
-        if group.casefold() in DISCOVERY_QUEUE_GROUPS:
-            block[0] = normalize_queue_display_name(info)
-            info = block[0]
-            a = attrs(info)
+        # Keep original names for identity decisions and audit counters. Apply
+        # display cleanup only after queue classification is complete.
         _, display = split_extinf(info)
         name = (a.get("tvg-name") or display).strip()
         url = next((line.strip() for line in block if line.strip().lower().startswith(("http://", "https://"))), "")
@@ -1014,6 +1012,10 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
                 block[0] = set_group_title(block[0], "New Channels")
                 moved_to_channels.append(name)
                 kept_new_channel_keys.update(keys)
+        if group_key in queue_groups:
+            info_index = next((i for i, line in enumerate(block) if line.startswith("#EXTINF:")), None)
+            if info_index is not None:
+                block[info_index] = normalize_queue_display_name(block[info_index])
         kept.append(block)
 
     # Reclassified rows must remain in contiguous queue blocks. Preserve the
