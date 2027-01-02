@@ -1341,5 +1341,11 @@ def restore() -> None:
     )
 
 
+AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS["durontotv"] = (
+    "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8",
+    "Review",
+    "Kids",
+)
+
 if __name__ == "__main__":
     restore()
