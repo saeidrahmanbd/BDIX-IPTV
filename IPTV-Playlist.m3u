@@ -2862,18 +2862,16 @@ https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" channel-id="Zoom.in" tvg-country="IN" tvg-language="hin" group-title="Backup",Zoom
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
-#EXTINF:-1 tvg-id="AbzyDhakad.in@SD" tvg-country="IN" tvg-name="Abzy Dhakad" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/abzy-dhakad-7dca30448c8821ab3ced.png" group-title="New Channels",Abzy Dhakad
+#EXTINF:-1 tvg-id="AbzyDhakad.in@SD" tvg-country="IN" tvg-name="Abzy Dhakad" x-discovery-source-country="IN" group-title="New Channels",Abzy Dhakad
 https://d2lk5u59tns74c.cloudfront.net/out/v1/4fe6ab07a13543d6bdb2ec63b3e2df44/index.m3u8
-#EXTINF:-1 tvg-id="CineJomjomat.in@SD" tvg-country="IN" tvg-name="Cine Jomjomat" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cine-jomjomat.png" group-title="New Channels",Cine Jomjomat
+#EXTINF:-1 tvg-id="CineJomjomat.in@SD" tvg-country="IN" tvg-name="Cine Jomjomat" x-discovery-source-country="IN" group-title="New Channels",Cine Jomjomat
 https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
-#EXTINF:-1 tvg-id="FilamchiBhojpuri.in@SD" tvg-country="IN" tvg-name="Filamchi Bhojpuri" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filamchi-bhojpuri.png" group-title="New Channels",Filamchi Bhojpuri
+#EXTINF:-1 tvg-id="FilamchiBhojpuri.in@SD" tvg-country="IN" tvg-name="Filamchi Bhojpuri" x-discovery-source-country="IN" group-title="New Channels",Filamchi Bhojpuri
 https://epiconvh.akamaized.net/live/filamchi/master.m3u8
-#EXTINF:-1 tvg-id="PowranMedia.in@SD" tvg-country="IN" tvg-name="Powran Media [Not 24/7]" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powran-media-d326e8b214151a457ce1.png" group-title="New Channels",Powran Media [Not 24/7]
-https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
-#EXTINF:-1 tvg-id="ZeeBiskope.in@SD" tvg-country="IN" tvg-name="Zee Biskope" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-biskope.png" group-title="New Channels",Zee Biskope
+#EXTINF:-1 tvg-id="ZeeBiskope.in@SD" tvg-country="IN" tvg-name="Zee Biskope" x-discovery-source-country="IN" group-title="New Channels",Zee Biskope
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 http://103.175.73.12:8080/live/347/master.m3u8
-#EXTINF:-1 tvg-id="ZeeTamil.in@HD" tvg-country="IN" tvg-name="Zee Tamil HD" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-tamil.png" group-title="New Channels",Zee Tamil HD
+#EXTINF:-1 tvg-id="ZeeTamil.in@HD" tvg-country="IN" tvg-name="Zee Tamil HD" x-discovery-source-country="IN" group-title="New Channels",Zee Tamil HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SRKTV.in" tvg-country="IN" tvg-name="SRK TV" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/srk-tv-f30ff7145477e90b31d8.png" group-title="New Backups",SRK TV
 https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8
