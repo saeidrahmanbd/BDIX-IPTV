@@ -13,7 +13,7 @@ from discover_bd_in_new_queues import (
     PERMANENTLY_BANNED_CHANNEL_NAMES, PERMANENTLY_BANNED_CHANNEL_IDS, DISCOVERY_COUNTRY_REVIEW_HOLD_NAMES, canonical_channel_name, SOURCES,
     evaluate, extinf, explicit_foreign_country, prohibited_channel, purge_forbidden_existing_queue_rows,
     is_indian_discovery_candidate, known_indian_forbidden_category, iptv_discovery_genre,
-    normalize_queue_logo, normalize_queue_display_name, normalize_existing_queue_roles, channel_identity_keys, identity_id_conflicts, parse, queue_extinf, insert_queue_rows,
+    normalize_queue_logo, normalize_existing_queue_roles, channel_identity_keys, identity_id_conflicts, parse, queue_extinf, insert_queue_rows,
     url_identity_index, with_url_corroboration,
 )
 
@@ -589,15 +589,15 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIsNone(known_indian_forbidden_category({"tvg-id": "SonyYay.in@SD"}, "Sony Yay!"))
     def test_apn_news_and_nijam_religious_candidates_are_purged_from_new_channels_only(self):
         queue = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-id="APN.in@SD" tvg-country="IN" group-title="New Channels",APN\\n'
-            "https://example.org/apn.m3u8\\n"
-            '#EXTINF:-1 tvg-id="NijamTV.in" tvg-country="IN" group-title="New Channels",Nijam TV KB\\n'
-            "https://example.org/nijam.m3u8\\n"
-            '#EXTINF:-1 tvg-id="PermittedMusic.in" tvg-country="IN" tvg-content="Music" group-title="New Channels",Permitted Music\\n'
-            "https://example.org/music.m3u8\\n"
-            '#EXTINF:-1 tvg-id="APN.in@SD" tvg-country="IN" group-title="Backup",APN\\n'
-            "https://example.org/apn-backup.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="APN.in@SD" tvg-country="IN" group-title="New Channels",APN\n'
+            "https://example.org/apn.m3u8\n"
+            '#EXTINF:-1 tvg-id="NijamTV.in" tvg-country="IN" group-title="New Channels",Nijam TV KB\n'
+            "https://example.org/nijam.m3u8\n"
+            '#EXTINF:-1 tvg-id="PermittedMusic.in" tvg-country="IN" tvg-content="Music" group-title="New Channels",Permitted Music\n'
+            "https://example.org/music.m3u8\n"
+            '#EXTINF:-1 tvg-id="APN.in@SD" tvg-country="IN" group-title="Backup",APN\n'
+            "https://example.org/apn-backup.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(queue)
         self.assertEqual(removed, ["APN", "Nijam TV KB"])
@@ -631,17 +631,17 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_existing_discovery_queue_normalizes_only_queue_resolution_suffixes(self):
         text = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-id="Example.in" tvg-name="Example (720p)" group-title="New Channels",Example (720p)\\n'
-            "https://example.org/example.m3u8\\n"
-            '#EXTINF:-1 tvg-id="Primary.in" tvg-name="Primary (720p)" group-title="Indian Movies",Primary (720p)\\n'
-            "https://example.org/primary.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="Example.in" tvg-name="Example (720p)" group-title="New Channels",Example (720p)\n'
+            "https://example.org/example.m3u8\n"
+            '#EXTINF:-1 tvg-id="Primary.in" tvg-name="Primary (720p)" group-title="Indian Movies",Primary (720p)\n'
+            "https://example.org/primary.m3u8\n"
         )
         normalized, _, _, _ = normalize_existing_queue_roles(text)
         self.assertIn('tvg-name="Example"', normalized)
-        self.assertIn(",Example\\n", normalized)
+        self.assertIn(",Example\n", normalized)
         self.assertIn('tvg-name="Primary (720p)"', normalized)
-        self.assertIn(",Primary (720p)\\n", normalized)
+        self.assertIn(",Primary (720p)\n", normalized)
 
     def test_cvr_health_and_vokta_tv_are_permanently_rejected_and_purged(self):
         examples = [("CVR Health (576p)", "CVRHealth.in@SD"), ("Vokta TV (720p)", "voktatv.bd@SD")]
