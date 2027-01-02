@@ -145,6 +145,45 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             self.assertIsNone(re.search(r"\s+(?:\d{3,4}[pi]|fhd|uhd|hd|sd)$", name, re.I),
                               entry["name"])
 
+
+    def test_duronto_tv_is_promoted_and_permanently_removed_dd_bharati_is_absent(self):
+        duronto = [e for e in self.primary_rows("Duronto TV")
+                   if e["attrs"].get("tvg-id") == "DurontoTV.bd"]
+        self.assertEqual(len(duronto), 1)
+        self.assertEqual(duronto[0]["attrs"].get("group-title"), "Kids")
+        self.assertEqual(duronto[0]["attrs"].get("tvg-country"), "BD")
+        self.assertEqual(self.rows("DD Bharati"), [])
+
+    def test_repaired_music_logos_are_local_repository_assets(self):
+        for name in ("Totalmusic 2000s", "Steelbird Music"):
+            rows = self.rows(name)
+            self.assertTrue(rows, name)
+            logo = rows[0]["attrs"].get("tvg-logo", "")
+            self.assertIn("saeidrahmanbd/BDIX-IPTV/main/logos/", logo, name)
+
+
+
+    def test_banned_dd_india_and_dd_bharati_are_absent_from_master_playlist(self):
+        self.assertEqual(self.rows("DD India"), [])
+        self.assertEqual(self.rows("DD Bharati"), [])
+
+    def test_expired_feeds_are_quarantined(self):
+        for name in ("Dhinchaak", "Madani TV Bangla"):
+            rows = self.rows(name)
+            self.assertTrue(rows, name)
+            self.assertTrue(all(row["attrs"].get("group-title") == "Review" for row in rows), name)
+
+
+    def test_newly_reintroduced_permanently_removed_identities_are_absent(self):
+        for name in (
+            "Jeevan TV", "Kaumudy TV", "KCL TV", "Madhimugam TV",
+            "Nandighosha TV", "NKR TV Kannada", "Odisha TV", "Pulari TV",
+            "Raftaar Media", "Subin TV", "Tamilan TV", "Tehzeeb TV",
+            "DD India", "DD Bharati", "Jan TV",
+        ):
+            self.assertEqual(self.rows(name), [], name)
+
+
     def test_enter10_backup_uses_the_primary_epg_identity(self):
         rows = [e for e in self.rows("Enterr10 Bangla")
                 if e["attrs"].get("group-title") == "Backup"]
