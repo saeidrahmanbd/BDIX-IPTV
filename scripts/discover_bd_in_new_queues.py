@@ -861,34 +861,59 @@ def acceptable(country: str, a: dict[str, str], name: str, url: str, reference=N
     return evaluate(country, a, name, url, reference)[0] is not None
 
 
+DISCOVERY_QUEUE_LOGOS = {
+    # Exact provider IDs mapped to already-tracked artwork with matching names.
+    "abzydhakad.in": "abzy-dhakad-7dca30448c8821ab3ced.png",
+    "cinejomjomat.in": "cine-jomjomat.png",
+    "filamchibhojpuri.in": "filamchi-bhojpuri.png",
+    "zeebiskope.in": "zee-biskope.png",
+    "zeetamil.in": "zee-tamil.png",
+    "srktv.in": "srk-tv-f30ff7145477e90b31d8.png",
+    "steelbirdmusic.in": "steelbird-music.png",
+    "tlc.in": "tlc-india.png",
+}
+
+
 def normalize_queue_logo(extinf_line: str, logo_root: Path = Path("logos")) -> str:
-    """Keep only verified repository-local logo paths on discovery queue rows."""
-    match = re.search(r'\btvg-logo="([^"]*)"', extinf_line)
-    if not match:
-        return extinf_line
-    logo = match.group(1).strip()
-    if not logo:
-        return re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
-    if logo.startswith("logos/"):
-        relative = logo[len("logos/"):]
-    elif logo.startswith(RAW_LOGO_BASE):
-        relative = unquote(logo[len(RAW_LOGO_BASE):].split("?", 1)[0].split("#", 1)[0])
-    else:
-        return re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
-    rel_path = Path(relative)
-    if not relative or rel_path.is_absolute() or ".." in rel_path.parts:
-        return re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
+    """Keep verified local artwork; use exact provider-ID fallbacks only."""
     root = Path(logo_root).resolve()
-    target = (root / rel_path).resolve()
-    if root not in target.parents or not target.is_file():
-        return re.sub(r'\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
-    local_logo = "logos/" + rel_path.as_posix()
-    return re.sub(
-        r'\btvg-logo="[^"]*"',
-        lambda _: f'tvg-logo="{local_logo}"',
-        extinf_line,
-        count=1,
-    )
+    match = re.search(r'\\btvg-logo="([^"]*)"', extinf_line)
+    local_logo = None
+    if match:
+        logo = match.group(1).strip()
+        if logo.startswith("logos/"):
+            relative = logo[len("logos/"):]
+        elif logo.startswith(RAW_LOGO_BASE):
+            relative = unquote(logo[len(RAW_LOGO_BASE):].split("?", 1)[0].split("#", 1)[0])
+        else:
+            relative = ""
+        rel_path = Path(relative) if relative else None
+        if rel_path and not rel_path.is_absolute() and ".." not in rel_path.parts:
+            target = (root / rel_path).resolve()
+            if root in target.parents and target.is_file():
+                local_logo = "logos/" + rel_path.as_posix()
+        if local_logo:
+            return re.sub(
+                r'\\btvg-logo="[^"]*"',
+                lambda _: f'tvg-logo="{local_logo}"',
+                extinf_line,
+                count=1,
+            )
+        # Drop remote, empty, broken, or unsafe artwork before exact-ID fallback.
+        extinf_line = re.sub(r'\\s+tvg-logo="[^"]*"', "", extinf_line, count=1)
+
+    metadata = attrs(extinf_line)
+    identity = base_id(metadata.get("tvg-id") or metadata.get("channel-id") or "")
+    fallback_name = DISCOVERY_QUEUE_LOGOS.get(identity)
+    if not fallback_name:
+        return extinf_line
+    fallback = Path(fallback_name)
+    target = (root / fallback).resolve()
+    if fallback.is_absolute() or ".." in fallback.parts or root not in target.parents or not target.is_file():
+        return extinf_line
+    head, display = split_extinf(extinf_line)
+    head = head.rstrip() + f' tvg-logo="logos/{fallback.as_posix()}"'
+    return head + "," + display
 
 
 QUEUE_RESOLUTION_RE = re.compile(r"\s*\(\s*\d{3,4}[pi]\s*\)", re.I)
