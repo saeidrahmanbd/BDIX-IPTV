@@ -173,7 +173,8 @@ class WorkflowDependencyTests(unittest.TestCase):
 
     def test_epg_guide_stays_outside_the_lock_and_dashboard_is_locked(self):
         refresh = self.jobs["epg-refresh.yml"]["refresh"]
-        self.assertIsNone(refresh["concurrency"])
+        self.assertEqual(refresh["concurrency"], "epg-refresh-publisher-v3")
+        self.assertIn("queue: max", refresh["body"])
         self.assertIsNone(re.search(r"git add[^\n]*assets/dashboard\.svg", refresh["body"]))
         dashboard = self.jobs["epg-refresh.yml"]["publish_dashboard"]
         self.assertEqual(dashboard["concurrency"], SHARED_WRITER)
