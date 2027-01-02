@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2027-01-02T06:36:47+00:00**
+Generated: **2027-01-02T06:45:57+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8d953f876b40187f27b2e9f946ad566a948f7677972c67a9ce9b98f2006cdd55**
+- IPTV-Playlist.m3u SHA-256: **f422d16ecf7708c7d49f7d8ce510f410111dc36abb72e515564536ba04c775af**
 - International-Playlist.m3u SHA-256: **49cd975ae1f5d660e3200079bf6de5d58c567372087c623089cfee39ae4748df**
 
 ## Summary
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **792**
-- Playlist references whose asset stem differs from the normalized channel name: **2090**
-- Unreferenced image assets immediately inside logos/: **1220** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2108**
+- Unreferenced image assets immediately inside logos/: **1219** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **1**
 
 ## Safe repairs applied
@@ -1115,6 +1115,22 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Ultimate TV | ultimate-tv.png | Indian Music |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Indian Music |
 | IPTV-Playlist.m3u | &TV | tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | BIG TV | big-tv-e8a3c6987279c2d2a0e4.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Darshana TV | darshana-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Jan TV | jan-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Jeevan TV | jeevan-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Kaumudy TV | kaumudy-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | KCL TV | kcl-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Madhimugam TV | madhimugam-tv-576p-80c57e3e48.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Nandighosha TV | nandighosha-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | NKR TV Kannada | nkr-tv-kannada.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Odisha TV | odisha-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Pulari TV | pulari-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Sai TV | sai-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Subin TV | subin-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Tamilan TV | tamilan-tv.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Tehzeeb TV | verified-tehzeeb-tv-54651d8dc5.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Total TV Haryana | total-tv-haryana.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Alankar TV | alankar-tv.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Alright! TV | alright-tv.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Amrita TV | amrita-tv.png | Indian Entertainment |
@@ -1407,7 +1423,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | The Islamic Network (TIN TV) | the-islamic-network-tin-tv-38993d50c3f58ec7219a.png | Religious |
 | IPTV-Playlist.m3u | TV One UK | tv-one-uk.png | Religious |
 | IPTV-Playlist.m3u | Velayat TV | velayat-tv-034bd57f211fa6933b92.png | Religious |
+| IPTV-Playlist.m3u | ETV Plus | etv-plus-hd-1080p.png | Backup |
 | IPTV-Playlist.m3u | Manoranjan TV | manoranjan-tv.png | Backup |
+| IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Suriyan TV | suriyan-tv.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |

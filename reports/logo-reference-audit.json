@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5811,
-  "all_explicitly_referenced_logo_files": 3093,
-  "runtime_referenced_logo_files": 3091,
-  "playlist_referenced_logo_files": 2887,
-  "apparently_unreferenced_by_any_text_file": 2718,
-  "apparently_unreferenced_by_runtime_sources": 2720,
+  "all_explicitly_referenced_logo_files": 3094,
+  "runtime_referenced_logo_files": 3092,
+  "playlist_referenced_logo_files": 2888,
+  "apparently_unreferenced_by_any_text_file": 2717,
+  "apparently_unreferenced_by_runtime_sources": 2719,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -8933,6 +8933,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/big-tv-e8a3c6987279c2d2a0e4.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -10457,6 +10458,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/darshana-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -10538,6 +10540,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-india.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -10778,7 +10781,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dhinchaak.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/dhool-tv.png": [
       "IPTV-Playlist.m3u",
@@ -13722,6 +13726,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jan-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -13732,6 +13737,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/jeevan-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -13906,6 +13912,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kaumudy-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -13930,6 +13937,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/kcl-tv.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/kcm-14b4e9cf80ebb33b7fbe.png": [
       "International-Playlist.m3u",
@@ -14439,6 +14449,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/madhimugam-tv-576p-80c57e3e48.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -15445,6 +15456,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nandighosha-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -15805,6 +15817,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nkr-tv-kannada.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -15962,6 +15975,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/odisha-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -16642,6 +16656,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pulari-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -16801,6 +16816,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/raftaar-media.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -17324,6 +17340,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sai-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -18520,6 +18537,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/subin-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -18688,6 +18706,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tamilan-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -19139,6 +19158,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/total-tv-haryana.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -20836,6 +20856,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-tehzeeb-tv-54651d8dc5.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -23262,6 +23283,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/big-tv-e8a3c6987279c2d2a0e4.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -24795,6 +24817,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/darshana-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -24878,6 +24901,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-india.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -25119,7 +25143,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dhinchaak.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/dhool-tv.png": [
       "IPTV-Playlist.m3u",
@@ -28088,6 +28113,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jan-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28098,6 +28124,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/jeevan-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28272,6 +28299,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kaumudy-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28296,6 +28324,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/kcl-tv.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/kcm-14b4e9cf80ebb33b7fbe.png": [
       "International-Playlist.m3u",
@@ -28809,6 +28840,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/madhimugam-tv-576p-80c57e3e48.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -29819,6 +29851,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nandighosha-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -30181,6 +30214,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nkr-tv-kannada.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -30338,6 +30372,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/odisha-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -31025,6 +31060,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pulari-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -31186,6 +31222,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/raftaar-media.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -31714,6 +31751,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sai-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -32922,6 +32960,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/subin-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -33094,6 +33133,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tamilan-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -33546,6 +33586,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/total-tv-haryana.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -35247,6 +35288,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-tehzeeb-tv-54651d8dc5.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -37298,7 +37340,6 @@
     "logos/jungle-book.png",
     "logos/kandelatv-480p.png",
     "logos/kc-music-converted-9c23b07077.png",
-    "logos/kcl-tv.png",
     "logos/kiddo-matix.png",
     "logos/kids-zone-720p.png",
     "logos/king-tv.png",
