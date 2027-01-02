@@ -101,8 +101,15 @@ def fill_missing_primary_numbers_preserving_order(text: str) -> tuple[str, int]:
         after = attrs(record[0]).get("tvg-chno", "").strip()
         if before and before != after:
             raise ValueError("Existing owner-assigned channel number changed.")
-        if attrs(record[0]).get("group-title", "").strip() in REVIEW_GROUPS and after:
-            raise ValueError("A protected queue row received a channel number.")
+        # Legacy owner-assigned numbers in protected queues are immutable.
+        # Reject only a number newly introduced by this function; do not fail
+        # maintenance merely because an existing Backup/Review row is numbered.
+        if (
+            attrs(record[0]).get("group-title", "").strip() in REVIEW_GROUPS
+            and after
+            and not before
+        ):
+            raise ValueError("A protected queue row received a new channel number.")
 
     if sorted(url_inventory(records)) != sorted(original_urls):
         raise ValueError("Stream URL inventory changed while filling blank channel numbers.")
