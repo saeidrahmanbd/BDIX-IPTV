@@ -204,19 +204,17 @@ def is_authorized_primary_to_review_migration(
     if group_of(info) != "Review":
         return False
     if source_group in (PRIMARY_GROUPS | {"Backup"}) and classify_sensitive_stream_url(url):
-        # Credential/token routes are quarantined by classification, not by
-        # storing their raw URLs in a permanent allowlist.
         return True
     key = normalize_name(display_name(info))
     rule = AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.get(key)
     if not rule:
         return False
-    expected_url, expected_source_group = rule
-    return (
+    rules = rule if isinstance(rule, list) else [rule]
+    return any(
         source_group == expected_source_group
         and stream_url_key(url) == stream_url_key(expected_url)
+        for expected_url, expected_source_group in rules
     )
-
 
 
 def is_authorized_primary_to_backup_migration(
@@ -1277,3 +1275,38 @@ def restore() -> None:
 
 if __name__ == "__main__":
     restore()
+
+# Exact owner-directed genre corrections and quarantines for the January 2027 audit.
+AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
+    "dhoommusic": ("https://fta.ektv.in/live/378/master.m3u8", "Indian Bangla", "Indian Music"),
+    "sangeetbangla": ("https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8", "Indian Bangla", "Indian Music"),
+    "snbcinema": ("http://103.182.83.246/hls/snbcinema.m3u8", "Indian Bangla", "Indian Movies"),
+    "zbcinema": ("https://server.zillarbarta.com/ZBCINEMA/index.m3u8", "Indian Bangla", "Indian Movies"),
+    "zbmusic": ("https://server.zillarbarta.com/zbmusic/index.m3u8", "Indian Bangla", "Indian Music"),
+    "zeebanglacinema": ("https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8", "Indian Bangla", "Indian Movies"),
+    "andyharyana": ("https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8", "Indian Music", "Indian Entertainment"),
+    "newstar": ("https://live.skystream.in/live/newsstar2924/index.m3u8", "Indian Music", "Indian Entertainment"),
+    "olitv": ("https://live.olidigital.in/olitv/olitv/index.m3u8", "Indian Music", "Indian Entertainment"),
+    "zoom": ("https://d2esfk1pb9cdob.cloudfront.net/master.m3u8", "Indian Music", "Indian Entertainment"),
+})
+AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.update({
+    "chithiram": ("https://cdn.pishow.tv/ott/live/1243/master.m3u8", "Indian Movies"),
+    "rplusgold": [
+        ("https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8", "Indian Bangla"),
+        ("http://103.175.73.12:8080/live/198/198_0.m3u8", "Backup"),
+        ("https://cdn.pishow.tv/ott/live/1231/master.m3u8", "Backup"),
+        ("https://stream.ottlive.co.in/rplusgold/index.m3u8", "Backup"),
+        ("https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5552ef1c-ee8a-4743-8321-08b260d3b1f3/0.m3u8", "Backup"),
+    ],
+    "discoverykids": ("https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8", "Kids"),
+    "disneychannel": ("http://212.5.144.156:8080/disney/index.m3u8", "Kids"),
+    "epickids": ("https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8", "Kids"),
+    "greengoldtv": ("https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8", "Kids"),
+    "pogo": ("https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8", "Kids"),
+    "sonyyay": ("https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8", "Kids"),
+    "thejunglebook": ("https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8", "Kids"),
+})
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "rupashibanglatv": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8", "Bangladesh"),
+})
+AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({"rupashibanglatv": "Backup"})
