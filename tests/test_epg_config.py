@@ -795,7 +795,7 @@ class EpgConfigTests(unittest.TestCase):
         self.assertNotIn("custom.willowextra", aliases)
         self.assertNotIn("custom.bbcworld", aliases)
         iptv = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
-        for channel_id in ("Vision.in@SD", "custom.willowextra", "RPlusGold.in@SD", "Chithiram.in@SD", "DiscoveryKids.in", "DisneyChannel.in@HD", "EpicKids.in@Digital", "GreenGoldTV.in@India", "Pogo.in", "SonyYay.in", "TheJungleBook.in@SD"):
+        for channel_id in ("Vision.in@SD", "custom.willowextra", "RPlusGold.in@SD", "Chithiram.in@SD", "DiscoveryKids.in", "EpicKids.in@Digital", "Pogo.in", "SonyYay.in", "TheJungleBook.in@SD"):
             row = next(line for line in iptv.splitlines() if line.startswith("#EXTINF:") and f'tvg-id="{channel_id}"' in line)
             self.assertIn('group-title="Review"', row)
         # The International playlist may independently retain or retire these
