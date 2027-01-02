@@ -103,8 +103,6 @@ EPG_LOCKS = {
     # explicit IDs only. The M3U4U ID is an exact match for this UK service.
     # This does not relax matching for ATNBangla.bd or other domestic channels.
     "ATNBanglaUK.uk": ["6753", "ATNBanglaUK.uk", "ATNBanglaUK.uk@SD"],
-    # NTV Europe is a UK diaspora service; Sky’s exact GB#4540 identity is locked
-    # to this playlist ID despite the historical .bd origin suffix.
     "NTVEurope.bd": ["4540", "NTVEurope.bd", "NTVEurope.bd@SD"],
     # Official broadcaster schedules use exact domestic playlist identities.
     "RTV.bd": ["RTV.bd"],

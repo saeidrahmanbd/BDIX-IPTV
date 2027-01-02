@@ -3,10 +3,8 @@ Bangladesh,ATN Bangla,ATNBangla.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambigu
 Bangladesh,ATN Bangla UK,ATNBanglaUK.uk,ATNBanglaUK.uk@SD,iptv-org/epg (targeted build-time guide),MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Ananda TV,AnandaTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Asian TV,AsianTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Bangladesh,Ayna TV,AynaTV.bd@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,BTV National,BTVNational.bd,BTVNational.bd,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Bangla TV,BanglaTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Bangladesh,Banglar Kontho 24,BanglarKontho24.bd@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Bijoy TV,BijoyTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Boishakhi TV,BoishakhiTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Channel 1,Channel1.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -19,7 +17,6 @@ Bangladesh,DTV USA,DTVUSA.us@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous
 Bangladesh,Deepto TV,DeeptoTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Desh Bangla TV,DeshBanglaTV.bd@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Desh TV,DeshTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Bangladesh,Deshe Bideshe,DesheBideshe.ca,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Deshi TV,DeshiTV.ca@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Doyel TV,DoyelTV.ca@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Ekattor TV,EkattorTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -47,12 +44,10 @@ Bangladesh,Rajdhani TV,RajdhaniTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambi
 Bangladesh,SA TV,SATV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,SRK,SRK.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Sangsad TV,SangsadTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Bangladesh,Shikor TV Canada,custom.shikortvcanada,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Somoy TV,SomoyNewsTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,TBN 24 USA,bd.tbn.24.usa.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Thikana TV,ThikanaTV.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Time Television,timetelevision.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Bangladesh,Vision 24,vision.24.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Documentaries,4K Travel,Travel.us,travel.us,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 Documentaries,Adventure Earth,AdventureEarth.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Documentaries,Alone,Alone.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -407,12 +402,10 @@ Indian Music,KC MUSIC,190,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name 
 Indian Music,Kadak,Kadak,Kadak.in | jtv3502,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz | https://epg.lat/files/in.xml.gz | https://m3u-edit.com/epg-source.php?file=IN1.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Indian Music,MH One,MHOne.in@SD,Mh.One.in2 | MH.ONE.in | 143539,https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml | https://m3u-edit.com/epg-source.php?file=IN4.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Indian Music,MH One Dil Se,MHOneDilSe.in@SD,143536,https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-Indian Music,MH One Music,Mh1Music.in@SD,mh1.(Music).in,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 Indian Music,Mastiii,Mastiii.in@SD,Mastiii.in | 143308,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 Indian Music,Music India,MusicIndia.in@SD,Music.India.in | INBD4700015M0 | 143563 | jtv250 | 250,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz | https://epg.lat/files/in.xml.gz | https://i.mjh.nz/SamsungTVPlus/in.xml | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml | https://m3u-edit.com/epg-source.php?file=IN1.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | https://avkb.short.gy/epg.xml.gz | https://avkb.short.gy/jioepg.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Indian Music,NH BollyRaga,NHBollyRaga.in,NH.BollyRaga.in | IN460001373 | RUNNTV_LIVECHANNEL_41 | jtv3343 | 3343,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz | https://epg.lat/files/in.xml.gz | https://i.mjh.nz/SamsungTVPlus/in.xml | https://m3u-edit.com/epg-source.php?file=IN1.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | https://avkb.short.gy/jioepg.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Indian Music,NewStar,NewStar.in@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Indian Music,Oli TV,OliTV.in@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Indian Music,Only Music,Only.Music.in,Only.Music.in | jtv903 | 903,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz | https://epg.lat/files/in.xml.gz | https://m3u-edit.com/epg-source.php?file=IN1.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | https://avkb.short.gy/epg.xml.gz | https://avkb.short.gy/jioepg.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Indian Music,Oye Music,OyeMusic.in,Oye.Music.in | jtv2936 | 2936,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz | https://epg.lat/files/in.xml.gz | https://m3u-edit.com/epg-source.php?file=IN1.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | https://avkb.short.gy/jioepg.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Indian Music,PTC Chakde,PTCChakde.in@SD,PTC.Chak.De.in | PTC.CHAK.DE.in | 143681 | LIVETV_LIVETVCHANNEL_PTC_CHAKDE | jtv1172 | 1172,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz | https://epg.lat/files/in.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml | https://m3u-edit.com/epg-source.php?file=IN1.xml.gz | https://m3u-edit.com/epg-source.php?file=IN4.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | https://avkb.short.gy/epg.xml.gz | https://avkb.short.gy/jioepg.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
@@ -797,8 +790,6 @@ Sports,NBA TV,NBATV.us@SD,NBA.TV.HD.us2 | NBAtv.us,https://m3u-edit.com/epg-sour
 Sports,NBC Sports,custom.nbcsports,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Sports,NBC Sports Now,NBCSportsNOW.us@SD,USBD420002446 | plex.tv.NBC.Sports.NOW.plex | NBC.Sports.Now.us2,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | https://m3u-edit.com/epg-source.php?file=US2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Sports,NHL Network,NHLNetwork.us,NHL.Network.HD.us2 | NHLNetwork.us,https://m3u-edit.com/epg-source.php?file=US2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz | https://iptv-epg.org/files/epg-us.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-Sports,ON Sports,ONSports.vn@HD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Sports,ON Sports+,ONSportsPlus.vn@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Sports,Oman Sports TV,OmanSportsTV.om,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Sports,PFL,fight.pfl.com,US350000231,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 Sports,PGA Tour,PGATour.us@SD,US400001M2 | plex.tv.PGA.TOUR.plex,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
@@ -838,7 +829,6 @@ Sports,Sport TV,custom.sporttv,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/
 Sports,Sport5,custom.sport5,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Sports,SportOutdoor tv,SportOutdoorTV.it,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Sports,Sportdigital,custom.sportdigital,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Sports,Sportivnyy,Sportivnyy.ru@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Sports,Sports First TV,SportsFirstTV.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Sports,Sports Grid,custom.sportsgrid,USBA300031OT | plex.tv.SportsGrid.plex | SportsGrid.us2,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | https://m3u-edit.com/epg-source.php?file=US2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Sports,Star Sports 1 Hindi,StarSports1Hindi.in@HD,STAR.SPORTS.1.HINDI.in | StarSports1Hindi.in | 143838 | 143839 | jtv1108 | jtv362,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz | https://iptv-epg.org/files/epg-in.xml.gz | https://www.open-epg.com/files/india.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml | https://m3u-edit.com/epg-source.php?file=IN4.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
