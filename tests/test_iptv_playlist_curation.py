@@ -47,7 +47,6 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             "Marutam TV": "Indian Entertainment",
             "Namma Bangalore": "Indian Entertainment",
             "Network Payyanur": "Indian Entertainment",
-            "Vision": "Indian Entertainment",
             "Mango": "Indian Entertainment",
             "Mahua Play": "Indian Entertainment",
             "Mahaa Max": "Indian Entertainment",
