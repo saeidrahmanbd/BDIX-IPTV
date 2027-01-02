@@ -100,7 +100,6 @@ AUTHORIZED_BACKUP_MIGRATIONS = {
     "tsports": ("http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts", "Sports"),
     "timetelevision": ("https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8", "International"),
     "zeebangla": ("http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98881.ts", "Indian Bangla"),
-    "channel24": ("https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8", "Bangladesh"),
     "banglacinema": ("http://103.151.60.162:2122/play/a02m/index.m3u8", "Indian Movies"),
     "fashionone": ("https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8", "International"),
     "ptvsports": ("http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8", "Pakistani"),
@@ -296,6 +295,7 @@ def authorized_review_to_primary_target(
 AUTHORIZED_DIRECT_PRIMARY_ADDITIONS = {
     "btvchattogram": ("https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8", "BTVChattogram.bd", "Bangladesh"),
     "starnews": ("https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8", "StarNews.bd@SD", "Bangladesh"),
+    "channel24": ("https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8", "Channel24.bd", "Bangladesh"),
 }
 
 

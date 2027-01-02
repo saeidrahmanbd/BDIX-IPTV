@@ -17,10 +17,13 @@ class MainPlaylistProtectionTests(unittest.TestCase):
     def write(self, path, rows, categories=None):
         categories = categories or guard.CATEGORY_ORDER
         text = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(categories) + "\n"
-        for group, name, url, number, channel_id in rows:
+        for row in rows:
+            group, name, url, number, channel_id = row[:5]
+            extra_attrs = row[5] if len(row) > 5 else {}
             number_attr = f' tvg-chno="{number}"' if number else ""
             id_attr = f' tvg-id="{channel_id}" channel-id="{channel_id}"' if channel_id else ""
-            text += f'#EXTINF:-1{number_attr}{id_attr} tvg-name="{name}" group-title="{group}",{name}\n{url}\n'
+            extra_attr_text = "".join(f' {key}="{value}"' for key, value in extra_attrs.items())
+            text += f'#EXTINF:-1{number_attr}{id_attr}{extra_attr_text} tvg-name="{name}" group-title="{group}",{name}\n{url}\n'
         path.write_text(text, encoding="utf-8")
 
     def run_guard(self, before, after):
@@ -680,10 +683,12 @@ class MainPlaylistProtectionTests(unittest.TestCase):
 
 
 
+
     def test_exact_owner_authorized_direct_primary_additions_are_allowed(self):
         before = [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")]
         after = before + [
             ("Bangladesh", "BTV Chattogram", "https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8", "1082", "BTVChattogram.bd"),
+            ("Bangladesh", "Channel 24", "https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8", "1083", "Channel24.bd"),
             ("Bangladesh", "Star News", "https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8", "1084", "StarNews.bd@SD"),
         ]
         self.run_guard(before, after)
@@ -693,13 +698,6 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")],
             [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
              ("Bangladesh", "BTV Chattogram", "https://wrong.example/btv.m3u8", "1082", "BTVChattogram.bd")],
-        )
-
-    def test_channel24_backup_row_can_be_promoted_with_exact_owner_approval(self):
-        url = "https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8"
-        self.run_guard(
-            [("Backup", "Channel 24", url, "", "Channel24.bd")],
-            [("Bangladesh", "Channel 24", url, "1083", "Channel24.bd")],
         )
 
     def test_me_tv_review_row_can_be_promoted_with_exact_owner_approval(self):
@@ -744,7 +742,10 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ("NTV", "https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/index.m3u8", "NTV.bd"),
         ]
         before = [("Backup", name, url, "", channel_id) for name, url, channel_id in rows]
-        after = [("Review", name, url, "", channel_id) for name, url, channel_id in rows]
+        after = [
+            ("Review", name, url, "", channel_id, {"x-discovery-hold-reason": "unverified-backup-stream"})
+            for name, url, channel_id in rows
+        ]
         self.run_guard(before, after)
 
 if __name__ == "__main__":
