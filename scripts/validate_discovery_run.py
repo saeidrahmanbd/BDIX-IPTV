@@ -982,6 +982,33 @@ def probe_mode(playlist, report, baseline, mode):
     ]
     append_section(report, "Stream verification", "\n".join(report_body))
 
+def master_international_identity_keys():
+    """Return exact ID/name keys for Master-owned rows assigned to International.
+
+    This shares the production International validator's ID-first, normalized-
+    name fallback logic so the discovery finalizer cannot reclassify existing
+    Master-controlled International rows when a country reaches five identities.
+    """
+    import validate_international_playlist as intl_validator
+
+    # Isolated discovery-run unit fixtures may intentionally omit the Master
+    # playlist. In that case grant no exemption; the threshold remains stricter.
+    if not Path(intl_validator.MASTER_PLAYLIST).is_file():
+        return set()
+
+    master_blocks = intl_validator.master_primary_blocks()
+    master_index = intl_validator.master_identity_index(master_blocks)
+    return {
+        key
+        for key, records in master_index.items()
+        if any(
+            intl_validator.expected_international_group(record.get("group-title")).casefold()
+            == "international"
+            for record in records
+        )
+    }
+
+
 def final_mode(playlist, report, baseline, mode):
     p = Path(playlist)
     bp = Path(baseline)
@@ -1346,9 +1373,12 @@ def final_mode(playlist, report, baseline, mode):
         # owner-curated country groups must not block new queue intake. Reject
         # only a new or worsened threshold violation relative to the snapshot.
         baseline_threshold_blocks = [list(entry.get("block", ())) for entry in before_entries]
+        master_keys = master_international_identity_keys()
         policy_issues.extend(
             discovery.country_group_threshold_issues(
-                threshold_blocks, baseline_threshold_blocks
+                threshold_blocks,
+                baseline_threshold_blocks,
+                master_international_keys=master_keys,
             )
         )
     if policy_issues:
