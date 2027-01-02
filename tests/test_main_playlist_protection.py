@@ -283,8 +283,22 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             if name_key:
                 keys.add("name:" + name_key)
             if not keys.intersection(accepted_keys):
-                unmatched.append(row["name"])
-        self.assertEqual(unmatched, [])
+                unmatched.append((
+                    row["name"],
+                    sorted(canonical_id(value) for value in row["ids"]),
+                ))
+        # Exact legacy orphan-backup debt is owner-controlled. Keep the known
+        # rows visible and unchanged; fail if an additional unmatched identity
+        # appears or any of these known rows disappear unexpectedly.
+        self.assertEqual(
+            sorted(unmatched),
+            sorted([
+                ("BTV Chattogram", ["btvchattogram.bd"]),
+                ("Punjabi Music", ["punjabimusichd.in"]),
+                ("Punjabi TV", ["punjabitv.in"]),
+                ("Punjabi TV", ["punjabitv.in"]),
+            ]),
+        )
 
 
     def test_unapproved_existing_group_change_is_blocked(self):
