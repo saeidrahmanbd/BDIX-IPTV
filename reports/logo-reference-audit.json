@@ -4,7 +4,7 @@
   "logo_image_files": 5810,
   "all_explicitly_referenced_logo_files": 3092,
   "runtime_referenced_logo_files": 3090,
-  "playlist_referenced_logo_files": 2885,
+  "playlist_referenced_logo_files": 2886,
   "apparently_unreferenced_by_any_text_file": 2718,
   "apparently_unreferenced_by_runtime_sources": 2720,
   "missing_explicit_logo_targets": [
@@ -9205,7 +9205,8 @@
     "logos/btv-chattogram.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/btv-cinema.png": [
       "International-Playlist.m3u",
@@ -9578,7 +9579,8 @@
     "logos/channel-24.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/channel-5-singapore-1422175e52b727166395.png": [
       "International-Playlist.m3u",
@@ -13206,7 +13208,8 @@
     "logos/international/arydigital.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/international/biz-cinema-1080p.png": [
       "IPTV-Playlist.m3u",
@@ -18111,7 +18114,8 @@
     "logos/srk.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/stadium-164c0cfda7.png": [
       "reports/logo-source-registry.json"
@@ -18214,6 +18218,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-news-d2ebe2c9db7489d967a9.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/star-pravah.png": [
@@ -18844,12 +18849,14 @@
     "logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/ten-tv-prime.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/tennis-channel-2-e549657b98.png": [
       "reports/logo-source-registry.json"
@@ -23521,7 +23528,8 @@
     "logos/btv-chattogram.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/btv-cinema.png": [
       "International-Playlist.m3u",
@@ -23894,7 +23902,8 @@
     "logos/channel-24.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/channel-5-singapore-1422175e52b727166395.png": [
       "International-Playlist.m3u",
@@ -27555,7 +27564,8 @@
       "International-Playlist.m3u",
       "README.md",
       "docs/index.html",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/international/biz-cinema-1080p.png": [
       "IPTV-Playlist.m3u",
@@ -32494,7 +32504,8 @@
     "logos/srk.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/stadium-164c0cfda7.png": [
       "reports/logo-source-registry.json"
@@ -32599,6 +32610,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-news-d2ebe2c9db7489d967a9.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/star-pravah.png": [
@@ -33235,12 +33247,14 @@
     "logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/ten-tv-prime.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "tests/test_logo_format_conversion.py"
     ],
     "logos/tennis-channel-2-e549657b98.png": [
