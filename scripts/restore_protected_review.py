@@ -159,6 +159,12 @@ AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS = {
     "kiddomatix": ("https://cc-le0kohm4qt3mk.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-le0kohm4qt3mk/OTM/OTM_KiddoMatix-SCTE_SAMSUNG/playlist.m3u8", "Kids"),
     "channel24": ("https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8", "Bangladesh"),
     "zbcartoon": ("https://server.zillarbarta.com/zbcatun/video.m3u8", "Kids"),
+    # Owner-approved quarantine of orphan Backup identities with no primary channel.
+    "atnnews": ("https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8", "Backup"),
+    "banglavision": ("https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8", "Backup"),
+    "channel52": ("https://tvsen6.aynaott.com/channel52zdfg/index.m3u8", "Backup"),
+    "ntv": ("https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/index.m3u8", "Backup"),
+
 }
 
 AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
