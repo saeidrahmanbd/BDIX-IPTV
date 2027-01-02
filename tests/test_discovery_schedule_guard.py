@@ -2220,9 +2220,12 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
         source = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
         concurrency = re.search(r"(?ms)^concurrency:\n(.*?)(?=^on:)", source)
-        self.assertIsNotNone(concurrency)
-        self.assertIn("cancel-in-progress: false", concurrency.group(1))
-        self.assertNotIn("queue: max", concurrency.group(1))
+        self.assertIsNone(concurrency, "Whole-workflow concurrency must not let no-op callbacks cancel the daily schedule.")
+        refresh_job = re.search(r"(?ms)^  refresh:\n(.*?)(?=^  # assets/dashboard.svg and reports)", source)
+        self.assertIsNotNone(refresh_job)
+        self.assertIn("group: epg-refresh-publisher-v3", refresh_job.group(1))
+        self.assertIn("cancel-in-progress: false", refresh_job.group(1))
+        self.assertIn("queue: max", refresh_job.group(1))
         self.assertNotIn("Cancel superseded queued EPG callbacks", source)
         self.assertNotIn("gh api --paginate", source)
 
