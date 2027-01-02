@@ -173,6 +173,17 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             self.assertTrue(rows, name)
             self.assertTrue(all(row["attrs"].get("group-title") == "Review" for row in rows), name)
 
+
+    def test_newly_reintroduced_permanently_removed_identities_are_absent(self):
+        for name in (
+            "Jeevan TV", "Kaumudy TV", "KCL TV", "Madhimugam TV",
+            "Nandighosha TV", "NKR TV Kannada", "Odisha TV", "Pulari TV",
+            "Raftaar Media", "Subin TV", "Tamilan TV", "Tehzeeb TV",
+            "DD India", "DD Bharati", "Jan TV",
+        ):
+            self.assertEqual(self.rows(name), [], name)
+
+
     def test_enter10_backup_uses_the_primary_epg_identity(self):
         rows = [e for e in self.rows("Enterr10 Bangla")
                 if e["attrs"].get("group-title") == "Backup"]
