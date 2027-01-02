@@ -637,6 +637,54 @@ AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "themovieclub2": "Backup",
 })
 
+
+# Owner-approved 2027-01-02 IPTV playlist curation. Exact source URLs are required.
+AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
+    "dhoommusic": ("https://fta.ektv.in/live/378/master.m3u8", "Indian Bangla", "Indian Music"),
+    "sangeetbangla": ("https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8", "Indian Bangla", "Indian Music"),
+    "snbcinema": ("http://103.182.83.246/hls/snbcinema.m3u8", "Indian Bangla", "Indian Movies"),
+    "zbcinema": ("https://server.zillarbarta.com/ZBCINEMA/index.m3u8", "Indian Bangla", "Indian Movies"),
+    "zbmusic": ("https://server.zillarbarta.com/zbmusic/index.m3u8", "Indian Bangla", "Indian Music"),
+    "zeebanglacinema": ("https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8", "Indian Bangla", "Indian Movies"),
+    "andpicture": ("https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8", "Indian Entertainment", "Indian Movies"),
+    "zing": ("https://livetv.shamon-cable.net:8443/Zing/index.m3u8", "Indian Entertainment", "Indian Music"),
+    "zbcartoon": ("https://server.zillarbarta.com/zbcatun/video.m3u8", "Indian Bangla", "Kids"),
+})
+AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.update({
+    "sanandanewshd": ("https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8", "Indian Bangla"),
+})
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "atnbanglauk": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8", "Bangladesh"),
+    "channel52": [
+        ("http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+        ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+    ],
+    "channels": [
+        ("https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8", "Bangladesh"),
+        ("https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8", "Bangladesh"),
+    ],
+    "colorsbangla": ("https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8", "Indian Bangla"),
+    "gtv": [
+        ("https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8", "Review"),
+        ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8", "Bangladesh"),
+    ],
+    "keralavision": ("https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8", "Indian Entertainment"),
+    "nrbtv": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/playlist.m3u8", "Bangladesh"),
+    "rupashibanglatv": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8", "Bangladesh"),
+    "iqrabangla": ("https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8", "Religious"),
+})
+AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
+    "atnbanglauk": "Backup",
+    "channel52": "Backup",
+    "channels": "Backup",
+    "colorsbangla": "Backup",
+    "gtv": "Backup",
+    "keralavision": "Backup",
+    "nrbtv": "Backup",
+    "rupashibanglatv": "Backup",
+    "iqrabangla": "Backup",
+})
+
 def authorized_backup_migration_target(info: str | dict[str, str], url: str) -> str | None:
     """Return the target group only for an explicitly allowlisted name + exact URL."""
     key = normalize_name(display_name(info))
