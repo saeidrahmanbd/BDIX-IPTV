@@ -95,7 +95,6 @@ SOURCES = (
     ("South Asia", "https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u"),
     ("South Asia", "https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u"),
     # Added 2027-01-02. Same gates as every other feed.
-    ("Bangladesh", "https://raw.githubusercontent.com/bdlivetv24/Bangladesh-BDIX-IPTV-M3U/main/live_tv.m3u"),
     ("Bangladesh", "https://raw.githubusercontent.com/ishtee/bangla-iptv/main/bangla-iptv-list.m3u"),
 )
 BAD_WORDS = {
@@ -423,7 +422,7 @@ FORBIDDEN_BRANDS = re.compile(
 BAD_HOSTS = ("proxy", "proxied", "cors", "localhost", "workers.dev", "worker.dev", "pages.dev")
 # Expiry timestamps are not authentication failures by themselves. Keep rejecting
 # credentials/signatures; preserve ordinary expires/e query parameters unchanged.
-BAD_QUERY_KEYS = {"token", "auth", "authorization", "hdnts", "sig", "signature", "session", "jwt", "ticket", "key"}
+BAD_QUERY_KEYS = {"token", "auth", "authorization", "hdnts", "sig", "signature", "session", "jwt", "ticket", "key", "edge-cache-token", "hdnea", "hmac", "wmsauthsign"}
 QUALITY = {"uhd", "fhd", "hd", "sd", "4k", "1080p", "720p", "576p", "480p", "360p", "240p"}
 COUNTRY_CODE = {"Bangladesh": "bd", "India": "in", "Pakistan": "pk"}
 # Country-group threshold used by discovery-policy validation. A new country group

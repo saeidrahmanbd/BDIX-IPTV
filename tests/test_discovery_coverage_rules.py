@@ -46,6 +46,10 @@ class Rejections(unittest.TestCase):
         for url in ("https://h/live/onetv/playlist.m3u8", "http://h:8080/live/1324.m3u8", "https://h/live/583/master.m3u8"):
             self.assertFalse(d.has_account_credentials(url), url)
 
+    def test_signed_cdn_token_rejected(self):
+        url = "https://h.example/a.m3u8?edge-cache-token=Expires=1~Signature=x"
+        self.assertEqual(d.evaluate("Bangladesh", {"tvg-id": "X.bd"}, "X", url)[1], "tokenized URL")
+
     def test_news_address_rejected_for_india_only(self):
         url = "https://h.example/fta/apnnews/playlist.m3u8"
         a = {"tvg-id": "APN.in", "group-title": "Entertainment"}
