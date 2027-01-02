@@ -103,6 +103,7 @@ EPG_LOCKS = {
     # explicit IDs only. The M3U4U ID is an exact match for this UK service.
     # This does not relax matching for ATNBangla.bd or other domestic channels.
     "ATNBanglaUK.uk": ["6753", "ATNBanglaUK.uk", "ATNBanglaUK.uk@SD"],
+    "NTVEurope.bd": ["4540", "NTVEurope.bd", "NTVEurope.bd@SD"],
     # Official broadcaster schedules use exact domestic playlist identities.
     "RTV.bd": ["RTV.bd"],
     "BTVNational.bd": ["BTVNational.bd"],
