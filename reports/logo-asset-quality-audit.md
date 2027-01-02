@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2027-01-02T06:12:41+00:00**
+Generated: **2027-01-02T06:36:47+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **6511a72f7932b1cedc0f93e011eb98e379150113bb0b81050bdb07b264b01d33**
+- IPTV-Playlist.m3u SHA-256: **8d953f876b40187f27b2e9f946ad566a948f7677972c67a9ce9b98f2006cdd55**
 - International-Playlist.m3u SHA-256: **49cd975ae1f5d660e3200079bf6de5d58c567372087c623089cfee39ae4748df**
 
 ## Summary
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **792**
-- Playlist references whose asset stem differs from the normalized channel name: **2087**
+- Playlist references whose asset stem differs from the normalized channel name: **2090**
 - Unreferenced image assets immediately inside logos/: **1220** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **1**
 
@@ -1076,6 +1076,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Somoy TV | somoy-tv.png | Bangladesh |
 | IPTV-Playlist.m3u | TBN 24 USA | tbn-24.png | Bangladesh |
 | IPTV-Playlist.m3u | Vision 24 | vision.png | Bangladesh |
+| IPTV-Playlist.m3u | Madani TV Bangla | madani-channel-bangla.png | Bangladesh |
 | IPTV-Playlist.m3u | BHI Channel | bhi-channel.png | Indian Bangla |
 | IPTV-Playlist.m3u | Enterr10 Bangla | enter10-bangla.png | Indian Bangla |
 | IPTV-Playlist.m3u | JTV Bangla | jtv-bangla-converted-badc0be693.png | Indian Bangla |
@@ -1176,6 +1177,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Vendhar TV | vendhar-tv.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Vissa TV | vissa-tv.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Zee TV | repaired-zee-tv-b659c984ad.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Sony Entertainment Television HD | sony-entertainment-tv.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Ary Digital | arydigital.png | Pakistani |
 | IPTV-Playlist.m3u | Falak TV | falak-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Hum TV | hum-tv.png | Pakistani |
@@ -1559,6 +1561,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Ary Digital | arydigital.png | Backup |
 | IPTV-Playlist.m3u | Peace TV Bangla | peace-tv-bangla.png | Backup |
 | IPTV-Playlist.m3u | Ten Sports | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Backup |
+| IPTV-Playlist.m3u | Sananda TV | sananda-tv-af0df4f34c.png | Backup |
 | IPTV-Playlist.m3u | Bangla Vision | banglavision.png | Review |
 | IPTV-Playlist.m3u | Channel 52 | channel-52.png | Review |
 | IPTV-Playlist.m3u | Channel 52 | channel-52.png | Review |

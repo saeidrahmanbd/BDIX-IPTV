@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5810,
-  "all_explicitly_referenced_logo_files": 3092,
-  "runtime_referenced_logo_files": 3090,
-  "playlist_referenced_logo_files": 2886,
+  "logo_image_files": 5811,
+  "all_explicitly_referenced_logo_files": 3093,
+  "runtime_referenced_logo_files": 3091,
+  "playlist_referenced_logo_files": 2887,
   "apparently_unreferenced_by_any_text_file": 2718,
   "apparently_unreferenced_by_runtime_sources": 2720,
   "missing_explicit_logo_targets": [
@@ -10498,6 +10498,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bharati.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -10775,6 +10776,9 @@
     ],
     "logos/dhinchaak-580df26d1a347f20843d.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/dhinchaak.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/dhool-tv.png": [
       "IPTV-Playlist.m3u",
@@ -14722,6 +14726,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/mbc-bollywood.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -18219,6 +18224,7 @@
     ],
     "logos/star-news-d2ebe2c9db7489d967a9.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/star-pravah.png": [
@@ -18326,6 +18332,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/steelbird-music.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -19141,6 +19148,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/totalmusic-2000s-88a31d48db.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -24830,6 +24838,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bharati.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -25108,6 +25117,9 @@
     ],
     "logos/dhinchaak-580df26d1a347f20843d.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/dhinchaak.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/dhool-tv.png": [
       "IPTV-Playlist.m3u",
@@ -29086,6 +29098,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/mbc-bollywood.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -32611,6 +32624,7 @@
     ],
     "logos/star-news-d2ebe2c9db7489d967a9.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/star-pravah.png": [
@@ -32720,6 +32734,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/steelbird-music.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -33540,6 +33555,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/totalmusic-2000s-88a31d48db.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
