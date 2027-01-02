@@ -1102,7 +1102,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         # GitHub Pages and raw.githubusercontent.com may host unrelated
         # repositories under one hostname; assert independent collections,
         # not a brittle count of DNS hostnames.
-        self.assertEqual(len(SOURCES), 44)
+        self.assertEqual(len(SOURCES), 46)
         self.assertGreaterEqual(len({url.split("/")[3] for url in urls if "github.io/" in url}), 1)
         self.assertGreaterEqual(sum("raw.githubusercontent.com/" in url for url in urls), 3)
         self.assertTrue(any("nexonic-technologies.github.io" in url for url in urls))

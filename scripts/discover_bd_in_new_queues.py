@@ -13,7 +13,7 @@ candidates remain eligible across genres. Existing primary rows are preserved.
 # [manual-new-channel-discovery] Fresh daily discovery trigger for 2026-11-20.
 
 from __future__ import annotations
-import json, os, re, unicodedata, urllib.request
+import json, os, re, time, unicodedata, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from collections import Counter
 from datetime import datetime
@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 
 from country_verification import norm_name, id_country, ISO_CODES
 from stream_url_identity import stream_url_key, stream_endpoint_family_key
+from stream_credential_policy import classify_sensitive_stream_url
 
 PLAYLIST = Path("IPTV-Playlist.m3u")
 REPORT = Path("reports/iptv-channel-discovery.md")
@@ -93,6 +94,9 @@ SOURCES = (
     ("India", "https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/India.m3u8"),
     ("South Asia", "https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u"),
     ("South Asia", "https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u"),
+    # Added 2027-01-02. Same gates as every other feed.
+    ("Bangladesh", "https://raw.githubusercontent.com/bdlivetv24/Bangladesh-BDIX-IPTV-M3U/main/live_tv.m3u"),
+    ("Bangladesh", "https://raw.githubusercontent.com/ishtee/bangla-iptv/main/bangla-iptv-list.m3u"),
 )
 BAD_WORDS = {
     "vod", "catchup", "catch-up", "test", "demo", "proxy", "proxied",
@@ -427,6 +431,60 @@ OTHER_PLAYLISTS = (Path("International-Playlist.m3u"),)
 BAD_RE = re.compile(r"(?<![^\W_])(?:" + "|".join(re.escape(w) for w in sorted(BAD_WORDS)) + r")(?![^\W_])")
 ID_CC_RE = re.compile(r"\.([a-z]{2})(?:@|$)")
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
+
+
+# Account credentials embedded in the path (Xtream-style), with or without a
+# ".ts"/".m3u8" suffix. The shared policy only covers the "/live/…​.ts" form.
+ACCOUNT_PATH_RE = re.compile(r"(?:/live/[^/]+/[^/]+/\d+(?:\.(?:ts|m3u8))?|^/[^/]+/[^/]+/\d+)$", re.I)
+FETCH_ATTEMPTS = 3
+MAX_NEW_CHANNELS = 200
+MAX_NEW_BACKUPS = 800
+MAX_ALTERNATES_PER_NEW_CHANNEL = 5
+GENRE_PRIMARY_GROUPS = {"indian movies": "Movies", "indian music": "Music", "indian entertainment": "Entertainment"}
+
+
+def has_account_credentials(url: str) -> bool:
+    return bool(classify_sensitive_stream_url(url) == "xtream-credential-path"
+                or ACCOUNT_PATH_RE.search(urlparse(url).path))
+
+
+def primary_identity_index(entries) -> dict[str, tuple[str, str]]:
+    """Name key -> (country, group) for owner-curated primaries with an unambiguous country."""
+    found: dict[str, set[tuple[str, str]]] = {}
+    for a, name, _ in entries:
+        group = (a.get("group-title") or "").strip().casefold()
+        if group in {"review", "backup", "backups", "new channels", "new backup", "new backups", "not playing", "adult", "test"}:
+            continue
+        country = channel_country(a)
+        for key in channel_identity_keys(a, name):
+            if key.startswith("name:"):
+                found.setdefault(key, set()).add((country or "?", group))
+    return {
+        key: sorted(values)[0] for key, values in found.items()
+        if len({c for c, _ in values}) == 1 and next(iter(values))[0] in {"BD", "IN", "PK"}
+    }
+
+
+def with_primary_corroboration(feed_country: str, a: dict[str, str], name: str, primaries) -> dict[str, str]:
+    """Let an exact-name alternate of a curated primary inherit its country.
+
+    Needs two signals: the exact normalized name of a primary, plus the feed or
+    the record claiming that same country. Any conflicting claim blocks it.
+    Such a record can only become a New Backups row, never a New Channels row.
+    """
+    keys = [k for k in channel_identity_keys(a, name) if k.startswith("name:")]
+    match = next((primaries[k] for k in keys if k in primaries), None)
+    if not match or a.get(URL_CORROBORATED_COUNTRY_KEY):
+        return a
+    country, group = match
+    claims = _own_country_claims(a)
+    if claims - {country} or not (claims or COUNTRY_CODE.get(feed_country, "").upper() == country):
+        return a
+    record = dict(a)
+    record[URL_CORROBORATED_COUNTRY_KEY] = country
+    if country == "IN" and group in GENRE_PRIMARY_GROUPS:
+        record.setdefault("tvg-genre", GENRE_PRIMARY_GROUPS[group])
+    return record
 
 
 def attrs(line: str) -> dict[str, str]:
@@ -838,6 +896,11 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
         if not genre:
             return None, genre_reason
 
+    if has_account_credentials(url):
+        return None, "account credentials in stream path"
+    if resolved_country in {"IN", "PK"} and "news" in url.casefold():
+        return None, f"{'Indian' if resolved_country == 'IN' else 'Pakistani'} news channel is prohibited (stream address)"
+
     p = urlparse(url)
     if p.scheme not in {"http", "https"} or not p.netloc or p.fragment:
         return None, "invalid stream URL"
@@ -1212,13 +1275,20 @@ def main() -> int:
 
     def fetch_source(item):
         source_country, source = item
-        try:
-            req = urllib.request.Request(source, headers={"User-Agent": "BDIX-IPTV-discovery/4.0"})
-            with urllib.request.urlopen(req, timeout=35) as response:
-                source_text = response.read().decode("utf-8", "replace")
-            return source_country, source, parse(source_text), None
-        except Exception as exc:
-            return source_country, source, [], str(exc)
+        error = ""
+        for attempt in range(FETCH_ATTEMPTS):
+            try:
+                req = urllib.request.Request(source, headers={"User-Agent": "BDIX-IPTV-discovery/4.0"})
+                with urllib.request.urlopen(req, timeout=35) as response:
+                    source_text = response.read().decode("utf-8", "replace")
+                return source_country, source, parse(source_text), None
+            except Exception as exc:
+                error = str(exc)
+                # A missing file will not reappear within seconds.
+                if getattr(exc, "code", None) in {404, 410} or attempt == FETCH_ATTEMPTS - 1:
+                    break
+                time.sleep(2 * (attempt + 1))
+        return source_country, source, [], error
 
     # Fetch independent indexes concurrently so adding sources does not turn
     # the daily discovery run into a long serial chain of network timeouts.
@@ -1239,6 +1309,7 @@ def main() -> int:
         for _, source, source_entries, fetch_error in fetched_sources if not fetch_error
         for a, name, url in source_entries
     )
+    primaries = primary_identity_index(entries)
     for source_country, source, source_entries, fetch_error in fetched_sources:
         source_label = f"{source_country} [{source}]"
         if fetch_error:
@@ -1250,6 +1321,7 @@ def main() -> int:
             key = stream_url_key(url)
             endpoint_family = stream_endpoint_family_key(url)
             record = with_url_corroboration(a, name, url, url_index)
+            record = with_primary_corroboration(source_country, record, name, primaries)
             normalized, reason = evaluate(source_country, record, name, url, strict_country_provenance=True)
             if normalized is not None and key not in seen_source_urls and endpoint_family not in seen_endpoint_families:
                 resolved_country = channel_country(normalized, source_country if source_country in COUNTRY_CODE else None)
@@ -1271,6 +1343,8 @@ def main() -> int:
     candidates.sort(key=lambda x: (x[0] != "Bangladesh", norm(x[2]), x[3]))
     new_channels, new_backups = [], []
     planned_identity_keys = set(blocked_identity_keys)
+    alternates_of_new: Counter = Counter()
+    staged_new_keys: set[str] = set()
 
     for country, a, name, url in candidates:
         keys = channel_identity_keys(a, name)
@@ -1282,18 +1356,29 @@ def main() -> int:
         if keys & represented_identity_keys:
             new_backups.append((country, a, name, url))
         elif keys & planned_identity_keys:
-            rejected += 1
-            reasons["duplicate channel identity already staged in a discovery queue"] += 1
+            # Keep spare URLs for a channel first seen in this run: if its first
+            # URL fails the probe, the validator promotes a verified alternate.
+            slot = next(iter(sorted(keys & staged_new_keys)), None)
+            if slot and alternates_of_new[slot] < MAX_ALTERNATES_PER_NEW_CHANNEL:
+                alternates_of_new[slot] += 1
+                new_backups.append((country, a, name, url))
+            else:
+                rejected += 1
+                reasons["duplicate channel identity already staged in a discovery queue"] += 1
         else:
             new_channels.append((country, a, name, url))
             planned_identity_keys.update(keys)
-            represented_identity_keys.update(keys)
+            staged_new_keys.update(keys)
 
     # Keep the queue useful at scale: the previous 100/200 ceiling discarded
     # qualified identities even when independent feeds supplied more candidates.
     # Probe and validation remain mandatory before publication.
-    new_channels = new_channels[:200]
-    new_backups = new_backups[:400]
+    # Bangladesh sorts first, so any overflow drops other countries before it.
+    truncated = max(0, len(new_channels) - MAX_NEW_CHANNELS) + max(0, len(new_backups) - MAX_NEW_BACKUPS)
+    if truncated:
+        reasons["over the per-run probe limit; retried next run"] += truncated
+    new_channels = new_channels[:MAX_NEW_CHANNELS]
+    new_backups = new_backups[:MAX_NEW_BACKUPS]
 
     # The stream validator's immutable baseline must include the intentional
     # policy cleanup/role normalization above, but must be captured before any

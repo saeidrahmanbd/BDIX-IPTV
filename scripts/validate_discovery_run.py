@@ -642,6 +642,40 @@ def insert_review_hold_blocks(lines, review_hold_blocks):
     return lines[:insert_at] + additions + lines[insert_at:]
 
 
+def check_hls_media(url, fetch=None, depth=0):
+    """Confirm an HLS playlist leads to retrievable media, following variants."""
+    def _fetch(target):
+        req = urllib.request.Request(target, headers={"User-Agent": "Mozilla/5.0 (compatible; BDIX-IPTV-Discovery-Validator/1.0)"})
+        with urllib.request.urlopen(req, timeout=9) as response:
+            return response.geturl(), response.read(262144 if b".m3u8" in target.encode() else 4096)
+    fetch = fetch or _fetch
+    try:
+        final_url, body = fetch(url)
+        text = body.decode("utf-8", "replace")
+        uris = [l.strip() for l in text.splitlines() if l.strip() and not l.startswith("#")]
+        if "#EXTM3U" not in text[:2048] or not uris:
+            return "unknown", "playlist lists no media"
+        if "#EXT-X-ENDLIST" in text:
+            return "unknown", "finite (on-demand) playlist, not a live stream"
+        if "#EXT-X-STREAM-INF" in text:
+            if depth >= 2:
+                return "unknown", "variant playlists nest too deeply"
+            return check_hls_media(urllib.parse.urljoin(final_url, uris[0]), fetch, depth + 1)
+        _, segment = fetch(urllib.parse.urljoin(final_url, uris[-1]))
+        if not segment or segment.lstrip().lower().startswith((b"<!doctype", b"<html")):
+            return "unknown", "media segment was empty or an error page"
+        return "verified", "live HLS playlist and media segment retrieved"
+    except Exception as exc:
+        return "unknown", f"media segment check failed: {type(exc).__name__}"
+
+
+def probe_new_iptv_url(url):
+    status, reason = probe_url(url)
+    if status == "verified" and reason == "HLS playlist response":
+        return check_hls_media(url)
+    return status, reason
+
+
 def promote_verified_candidates(entries, verified_starts, inconclusive_starts, update_lines, removed_starts=None):
     """Deprecated compatibility shim; production discovery never promotes queue rows."""
     return []
@@ -738,7 +772,9 @@ def probe_mode(playlist, report, baseline, mode):
     verified_starts = set()
     inconclusive_starts = set()
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
-        futures = {pool.submit(probe_url, e["url"]): e for e in probe_targets}
+        check_media = mode == "iptv" and os.environ.get("IPTV_DISCOVERY_CHECK_MEDIA") == "1"
+        probe = probe_new_iptv_url if check_media else probe_url
+        futures = {pool.submit(probe, e["url"]): e for e in probe_targets}
         for future in concurrent.futures.as_completed(futures):
             e = futures[future]
             results[e["start"]] = future.result()
