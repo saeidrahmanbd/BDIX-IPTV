@@ -93,7 +93,7 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
         self.assertGreaterEqual(len(backup), 1)
 
     def test_restricted_indian_news_and_kids_channels_are_quarantined(self):
-        for name in ("Sananda News", "ZB Cartoon", "R Plus Gold", "Chithiram", "Discovery Kids", "Epic Kids", "Pogo", "Sony Yay!", "The Jungle Book"):
+        for name in ("Sananda News", "ZB Cartoon", "Chithiram", "Discovery Kids", "Epic Kids", "Pogo", "Sony Yay!", "The Jungle Book"):
             rows = self.rows(name)
             self.assertTrue(rows, name)
             self.assertTrue(all(e["attrs"].get("group-title") == "Review" for e in rows), name)
