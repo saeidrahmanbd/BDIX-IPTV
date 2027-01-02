@@ -145,6 +145,31 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             self.assertIsNone(re.search(r"\s+(?:\d{3,4}[pi]|fhd|uhd|hd|sd)$", name, re.I),
                               entry["name"])
 
+
+    def test_owner_approved_friends_tv_and_duronto_tv_are_in_primary_groups(self):
+        friends = self.primary_rows("Friends TV")
+        duronto = [e for e in self.primary_rows("Duronto TV")
+                   if e["attrs"].get("tvg-id") == "DurontoTV.bd"]
+        self.assertEqual(len(friends), 1)
+        self.assertEqual(friends[0]["attrs"].get("group-title"), "Indian Bangla")
+        self.assertEqual(friends[0]["attrs"].get("tvg-country"), "IN")
+        self.assertEqual(friends[0]["attrs"].get("tvg-language"), "ben")
+        self.assertEqual(len(duronto), 1)
+        self.assertEqual(duronto[0]["attrs"].get("group-title"), "Kids")
+        self.assertEqual(duronto[0]["attrs"].get("tvg-country"), "BD")
+
+    def test_permanently_removed_dd_bharati_is_not_published(self):
+        self.assertEqual(self.rows("DD Bharati"), [])
+
+    def test_repaired_music_logo_references_are_repository_local(self):
+        for name in ("Totalmusic 2000s", "Steelbird Music"):
+            rows = self.rows(name)
+            self.assertTrue(rows, name)
+            logo = rows[0]["attrs"].get("tvg-logo", "")
+            self.assertIn("/logos/", logo, name)
+            self.assertIn("saeidrahmanbd/BDIX-IPTV/main/logos/", logo, name)
+
+
     def test_enter10_backup_uses_the_primary_epg_identity(self):
         rows = [e for e in self.rows("Enterr10 Bangla")
                 if e["attrs"].get("group-title") == "Backup"]
