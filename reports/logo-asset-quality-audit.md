@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2027-01-02T05:24:33+00:00**
+Generated: **2027-01-02T05:27:32+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **0fad2f7d4889cf24e87e04c0026cfb16a46278476238e250a82273e096efa900**
+- IPTV-Playlist.m3u SHA-256: **33a0f5ab718e1d04ef8ff91f0ff22b8c0730695560060c4e5c5f32e5150aba60**
 - International-Playlist.m3u SHA-256: **49cd975ae1f5d660e3200079bf6de5d58c567372087c623089cfee39ae4748df**
 
 ## Summary
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **792**
-- Playlist references whose asset stem differs from the normalized channel name: **2062**
+- Playlist references whose asset stem differs from the normalized channel name: **2084**
 - Unreferenced image assets immediately inside logos/: **1221** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **1**
 
@@ -1336,6 +1336,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Unsolved Mysteries | unsolved-mysteries-us.png | Documentaries |
 | IPTV-Playlist.m3u | Wild TV | wild-tv.png | Documentaries |
 | IPTV-Playlist.m3u | World War TV | world-war-tv.png | Documentaries |
+| IPTV-Playlist.m3u | Travelxp | travel-xp.png | Documentaries |
 | IPTV-Playlist.m3u | ADN TV+ | adn-tv.png | Kids |
 | IPTV-Playlist.m3u | Afarin TV | afarin-tv.png | Kids |
 | IPTV-Playlist.m3u | Baby Shark TV | baby-shark-tv.png | Kids |
@@ -1535,6 +1536,27 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| IPTV-Playlist.m3u | Ananda TV | ananda-tv.png | Backup |
+| IPTV-Playlist.m3u | Asian TV | asian-tv.png | Backup |
+| IPTV-Playlist.m3u | Bangla TV | bangla-tv-9e5f3366c8.png | Backup |
+| IPTV-Playlist.m3u | Bangla Vision | banglavision.png | Backup |
+| IPTV-Playlist.m3u | Bijoy TV | bijoy-tv.png | Backup |
+| IPTV-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | Backup |
+| IPTV-Playlist.m3u | Channel 24 | channel-24.png | Backup |
+| IPTV-Playlist.m3u | Channel 52 | channel-52.png | Backup |
+| IPTV-Playlist.m3u | Channel I | channel-i.png | Backup |
+| IPTV-Playlist.m3u | Deepto TV | deepto-tv.png | Backup |
+| IPTV-Playlist.m3u | Desh TV | desh-tv.png | Backup |
+| IPTV-Playlist.m3u | Ekattor TV | ekattor-tv.png | Backup |
+| IPTV-Playlist.m3u | Ekhon TV | ekhon-tv.png | Backup |
+| IPTV-Playlist.m3u | Independent TV | independent-tv.png | Backup |
+| IPTV-Playlist.m3u | Jamuna TV | jamuna-tv.png | Backup |
+| IPTV-Playlist.m3u | Maasranga TV | maasranga-tv.png | Backup |
+| IPTV-Playlist.m3u | Mohona TV | mohona-tv-a1da8879e5.png | Backup |
+| IPTV-Playlist.m3u | My TV | my-tv.png | Backup |
+| IPTV-Playlist.m3u | Nexus TV | nexus-tv.png | Backup |
+| IPTV-Playlist.m3u | SA TV | sa-tv.png | Backup |
+| IPTV-Playlist.m3u | Somoy TV | somoy-tv.png | Backup |
 | IPTV-Playlist.m3u | Channel 52 | channel-52.png | Review |
 | IPTV-Playlist.m3u | Channel S | channel-s-bangladesh.png | Review |
 | IPTV-Playlist.m3u | Channel S | channel-s-bangladesh.png | Review |
