@@ -1,20 +1,20 @@
 # International Channel Discovery
 
-- Last scan: 2027-01-02T06:19:14+06:00 (Asia/Dhaka)
+- Last scan: 2027-01-02T06:52:15+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 11874
+- Source records parsed: 11753
 - Existing playlist records: 4216
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2217
+- Exact source URLs already in playlist: 2202
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 106
+- New eligible source records after URL/policy filtering: 102
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter permanent groups; verified alternate streams for represented identities enter Backup. Fashion channels are always permitted in International. News, Sports, Kids, Religious, Documentary/Wildlife, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are assigned to permanent groups; verified alternates for represented identities are assigned to Backup.
 - No discovery queue is used; candidates are classified directly into permanent groups or Backup.
 - Ambiguous, unknown-country, dead, inconclusive and prohibited candidates remain out of automatic queues and are reported as rejected/held.
 Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.
-- New primary identities assigned to permanent groups: 14
-- Verified alternate streams assigned to Backup: 5
+- New primary identities assigned to permanent groups: 12
+- Verified alternate streams assigned to Backup: 4
 
 ## New primary identities
 
@@ -22,10 +22,8 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - **Celestial Classic Movies** — International — HK — http://70.39.201.210/gatt?id=gat%3A%3Acccm
 - **EBC Movie** — International — TW — http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
 - **Film4 (United Kingdom) (576p) [Geo-blocked]** — United Kingdom — GB — https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
-- **Film Now HD (1080i)** — Romania — RO — https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125
-- **HBO 2 (Romania) HD (1080i)** — Romania — RO — https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135
-- **HBO 3 (Romania) HD (1080i)** — Romania — RO — https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137
-- **HBO (Romania) HD (1080i)** — Romania — RO — https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
+- **Film4 (United Kingdom) HD (720p)** — United Kingdom — GB — http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
+- **Nile Cinema (576p)** — International — EG — http://185.9.2.18/chid_706/index.m3u8
 - **now Baogu Movies** — International — HK — http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 - **TVS Film Noir Network (720p)** — United States — US — https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 - **Videoland Movie** — International — TW — http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
@@ -37,40 +35,39 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 - **CineLatino** — MX — http://200.115.120.1:8000/play/ca129/index.m3u8
 - **DHE** — US — http://45.130.161.15:8000/play/a02r/index.m3u8
-- **SkyShowtime 1** — RO — https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131
-- **SkyShowtime 2** — RO — https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132
+- **MTV Live** — US — http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8
 - **One TV** — LB — https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8
 
 ## Rejections
 
 - Indian news channel is prohibited: 291
 - Indian religious channel is prohibited: 122
-- News is outside the Movies/Music-only discovery policy: 762
+- News is outside the Movies/Music-only discovery policy: 758
 - Pakistani news channel is prohibited: 23
-- Pakistani religious channel is prohibited: 15
+- Pakistani religious channel is prohibited: 14
 - TV series is not a dedicated Movie/Music channel: 24
 - ambiguous cross-group identity match: 1
-- channel is not clearly Movies or Music: 59
+- channel is not clearly Movies or Music: 57
 - channel is not clearly dedicated to Movies or Music: 45
 - country is unknown or ambiguous: 11
-- general entertainment is not a dedicated Movie/Music channel: 56
+- general entertainment is not a dedicated Movie/Music channel: 55
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Backup, Indian Entertainment: 1
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Backup, Review: 1
-- identity exists only in non-primary/holding or non-Movies/Music group(s): Review: 23
+- identity exists only in non-primary/holding or non-Movies/Music group(s): Review: 24
 - known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1414
+- non-Movie/Music genre is outside the discovery policy: 1397
 - non-real/test channel: 1
 - permanently banned channel: 17
-- source category is not Movies or Music: 6339
+- source category is not Movies or Music: 6258
 - test/VOD/non-TV name: 307
-- unsafe or tokenized URL: 107
+- unsafe or tokenized URL: 109
 
 ## Stream verification
 
-- Run timestamp: 2027-01-02T06:20:23+06:00
+- Run timestamp: 2027-01-02T06:53:18+06:00
 - Mode: international
-- New discovery entries probed: 19
-- Verified live media responses: 4
+- New discovery entries probed: 16
+- Verified live media responses: 7
 - Verified first-time identities retained in New Channels: 0
 - Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates excluded from discovery queues: 0
@@ -85,12 +82,13 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Existing country groups changed by discovery: 0
 - Probed entries localized to authentic repository logo assets (including entries later removed): 0
 - Probed entries excluded without authentic local logos: 0
-- Probed entries retained without authentic local logos (no placeholder used): 2
+- Probed entries retained without authentic local logos (no placeholder used): 4
 
 ### Probe results by host
-- ranapkz.site: unknown=6; examples: Film Now, HBO 2 (Romania), HBO 3 (Romania)
 - 70.39.201.210: dead=4; examples: Celestial Classic Movies, EBC Movie, now Baogu Movies
+- 85.237.89.70: verified=2; examples: Film4 (United Kingdom), MTV Live
 - 15.204.196.147: dead=1; examples: Az Cinema
+- 185.9.2.18: verified=1; examples: Nile Cinema
 - 200.115.120.1: unknown=1; examples: CineLatino
 - 38.188.186.47: dead=1; examples: Mi Musica Hits
 - 45.130.161.15: verified=1; examples: DHE
@@ -104,38 +102,34 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered ATN Music from Bangladesh — HTTP 404 confirmed by 3 independent attempts.
 - Excluded newly discovered Celestial Classic Movies from International — HTTP 404 confirmed by 3 independent attempts.
 - Excluded newly discovered EBC Movie from International — HTTP 404 confirmed by 3 independent attempts.
+- Kept Nile Cinema in International without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered now Baogu Movies from International — HTTP 404 confirmed by 3 independent attempts.
 - Excluded newly discovered Videoland Movie from International — HTTP 404 confirmed by 3 independent attempts.
 - Kept Match Music in Italy without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Az Cinema from Mexico — HTTP 404 confirmed by 3 independent attempts.
-- quarantined in Review: inconclusive International candidate Film Now — not confirmed dead or live: connection could not be confirmed: TimeoutError.
-- quarantined in Review: inconclusive International candidate HBO 2 (Romania) — not confirmed dead or live: connection could not be confirmed: TimeoutError.
-- quarantined in Review: inconclusive International candidate HBO 3 (Romania) — not confirmed dead or live: connection could not be confirmed: TimeoutError.
-- quarantined in Review: inconclusive International candidate HBO (Romania) — not confirmed dead or live: connection could not be confirmed: TimeoutError.
-- Kept Film4 (United Kingdom) [ ] in United Kingdom without tvg-logo — no authentic local repository asset was available.
+- Kept Film4 (United Kingdom) in United Kingdom without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Mi Musica Hits from United States — HTTP 404 confirmed by 3 independent attempts.
 - Excluded newly discovered TVS Film Noir Network from United States — HTTP 404 confirmed by 3 independent attempts.
 - quarantined in Review: inconclusive International candidate CineLatino — not confirmed dead or live: connection could not be confirmed: URLError.
-- quarantined in Review: inconclusive International candidate SkyShowtime 1 — not confirmed dead or live: connection could not be confirmed: TimeoutError.
-- quarantined in Review: inconclusive International candidate SkyShowtime 2 — not confirmed dead or live: connection could not be confirmed: TimeoutError.
+- Kept Film4 (United Kingdom) [ ] in Backup without tvg-logo — no authentic local repository asset was available.
 
 ## Final validation
 
-- Run timestamp: 2027-01-02T06:20:24+06:00
+- Run timestamp: 2027-01-02T06:53:19+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4227
+- M3U entries parsed: 4224
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 2
+- Discovery entries missing a logo (left blank rather than using a placeholder): 4
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 3
 - Existing non-discovery entries were not removed by the stream-validation step.
 - Verified first-time identities are assigned to permanent country/genre groups; verified alternates are assigned to Backup.
 - Inconclusive new streams are retained in Review; definitive dead streams are excluded.
-- New permanent-group entries in this run: 3
-- New Backup entries in this run: 1
-- New Review entries in this run: 7
+- New permanent-group entries in this run: 4
+- New Backup entries in this run: 3
+- New Review entries in this run: 1
 
 ### Blockers
 - International still contains 2 channel name(s) from 'Colombia', which has 18 unique primary channel names; promote them into the country group or move alternate streams to Backup. Remaining names: Claro Musica TV, Supermusica TV.
