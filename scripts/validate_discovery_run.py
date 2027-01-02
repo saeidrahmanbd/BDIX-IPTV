@@ -991,6 +991,11 @@ def master_international_identity_keys():
     """
     import validate_international_playlist as intl_validator
 
+    # Isolated discovery-run unit fixtures may intentionally omit the Master
+    # playlist. In that case grant no exemption; the threshold remains stricter.
+    if not Path(intl_validator.MASTER_PLAYLIST).is_file():
+        return set()
+
     master_blocks = intl_validator.master_primary_blocks()
     master_index = intl_validator.master_identity_index(master_blocks)
     return {
