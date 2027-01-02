@@ -162,6 +162,7 @@ AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS = {
 }
 
 AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
+    "rplusgold": ("https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8", "Review", "Indian Bangla"),
     # Owner-approved identity restorations from the December 2026 discovery audit.
     "b4ubhojpuri": ("https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8", "Review", "Indian Movies"),
     "keralatodaytv": ("https://live.skystream.in/live/krlatoday/index.m3u8", "Review", "Indian Entertainment"),
@@ -656,14 +657,8 @@ AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
     "pictures": ("https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8", "Indian Entertainment", "Indian Movies"),
 })
 AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.update({
+    "vision": ("http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8", "Indian Movies"),
     "sanandanews": ("https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8", "Indian Bangla"),
-    "rplusgold": [
-        ("https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8", "Indian Bangla"),
-        ("http://103.175.73.12:8080/live/198/198_0.m3u8", "Backup"),
-        ("https://cdn.pishow.tv/ott/live/1231/master.m3u8", "Backup"),
-        ("https://stream.ottlive.co.in/rplusgold/index.m3u8", "Backup"),
-        ("https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5552ef1c-ee8a-4743-8321-08b260d3b1f3/0.m3u8", "Backup"),
-    ],
 })
 AUTHORIZED_BACKUP_MIGRATIONS.update({
     "gtv": [
