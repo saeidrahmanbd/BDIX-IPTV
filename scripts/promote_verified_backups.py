@@ -59,9 +59,23 @@ def stream_url(record):
                  if line.strip().lower().startswith(("http://", "https://"))), "")
 
 
+QUALITY_ID_SUFFIX = re.compile(
+    r"@(?:SD|HD|FHD|UHD|4K|8K|360P|480P|576P|720P|1080P|1440P|2160P)$",
+    re.IGNORECASE,
+)
+
+
+def canonical_identity(value: str) -> str:
+    return QUALITY_ID_SUFFIX.sub("", value.strip()).casefold()
+
+
 def identity(record):
     a = metadata(record)
-    return {v.strip().casefold() for v in (a.get("tvg-id", ""), a.get("channel-id", "")) if v.strip()}
+    return {
+        canonical_identity(v)
+        for v in (a.get("tvg-id", ""), a.get("channel-id", ""))
+        if v.strip()
+    }
 
 
 def replace_group(info: str, group: str, number: str | None = None) -> str:
@@ -110,6 +124,16 @@ def serialize(preamble, records):
 def promote(text: str, probe_fn=probe):
     preamble, records = parse_records(text)
     candidates = []
+    used_numbers = {
+        int(value)
+        for row in records
+        if metadata(row).get("group-title", "").strip() in PRIMARY
+        for value in [metadata(row).get("tvg-chno", "").strip()]
+        if value.isdigit()
+    }
+    next_number = max(used_numbers, default=0) + 1
+    claimed_candidate_ids = set()
+
     for i, row in enumerate(records):
         a = metadata(row)
         if a.get("group-title", "").strip() != "Backup":
@@ -119,11 +143,16 @@ def promote(text: str, probe_fn=probe):
         if target not in PRIMARY or not url:
             continue
         ids = identity(row)
-        if not ids or not local_logo_verified(row[0]) or not probe_fn(url):
+        if not ids or ids & claimed_candidate_ids:
             continue
-        matches = [j for j, other in enumerate(records)
-                   if j != i and metadata(other).get("group-title", "").strip() in PRIMARY
-                   and bool(ids & identity(other))]
+        if not local_logo_verified(row[0]) or not probe_fn(url):
+            continue
+        matches = [
+            j for j, other in enumerate(records)
+            if j != i
+            and metadata(other).get("group-title", "").strip() in PRIMARY
+            and bool(ids & identity(other))
+        ]
         if len(matches) > 1:
             continue
         if matches:
@@ -131,19 +160,21 @@ def promote(text: str, probe_fn=probe):
             if metadata(old).get("group-title", "").strip() != target:
                 continue
             old_number = metadata(old).get("tvg-chno", "").strip()
-            if not old_number:
+            if not old_number.isdigit():
                 continue
             number = old_number
         else:
-            used = [int(v) for row2 in records
-                    if metadata(row2).get("group-title", "").strip() in PRIMARY
-                    for v in [metadata(row2).get("tvg-chno", "").strip()] if v.isdigit()]
-            number = str(max(used, default=0) + 1)
+            while next_number in used_numbers:
+                next_number += 1
+            number = str(next_number)
+            used_numbers.add(next_number)
+            next_number += 1
         candidates.append((i, matches[0] if matches else None, target, number))
+        claimed_candidate_ids.update(ids)
 
     if not candidates:
         return text, []
-    # Rebuild in canonical group blocks; retain all non-migrated row order.
+    # Rebuild in canonical group blocks; retain all non-migrated row data.
     promoted = []
     remove = set()
     for i, old_i, target, number in candidates:
@@ -157,7 +188,6 @@ def promote(text: str, probe_fn=probe):
             records[old_i] = old
     kept = [row for i, row in enumerate(records) if i not in remove]
     buckets = {g: [] for g in ORDER}
-    other = []
     for row in kept:
         group = metadata(row).get("group-title", "").strip()
         buckets.setdefault(group, []).append(row)
@@ -165,7 +195,10 @@ def promote(text: str, probe_fn=probe):
         buckets.setdefault(group, []).append(row)
     rebuilt = []
     for group in ORDER:
-        rebuilt.extend(buckets.pop(group, []))
+        bucket = buckets.pop(group, [])
+        if group in PRIMARY:
+            bucket.sort(key=lambda row: metadata(row).get("tvg-name", "").casefold())
+        rebuilt.extend(bucket)
     for group in sorted(buckets):
         rebuilt.extend(buckets[group])
     return serialize(preamble, rebuilt), [
