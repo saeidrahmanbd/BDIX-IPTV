@@ -173,6 +173,9 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             rows = self.primary_rows(name)
             self.assertEqual(len(rows), 1, name)
             self.assertEqual(rows[0]["attrs"].get("group-title"), group, name)
+        dhinchaak = self.primary_rows("Dhinchaak")
+        self.assertEqual(len(dhinchaak), 1)
+        self.assertEqual(dhinchaak[0]["attrs"].get("tvg-id"), "AllTimeMovies.in@SD")
 
 
     def test_newly_reintroduced_permanently_removed_identities_are_absent(self):
