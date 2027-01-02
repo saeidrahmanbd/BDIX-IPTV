@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2027-01-02T10:13:13+00:00**
+Generated: **2027-01-02T10:44:40+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **0f81e87754ff90870ac0dc526e55c95d87a8415f82540cc90c23e84b73f4830f**
+- IPTV-Playlist.m3u SHA-256: **4e4e66a6c9746e82c078338cde3090127a76a1c93be8755929651f43db98423b**
 - International-Playlist.m3u SHA-256: **3a574a050bfe0b27a5f6fd8a95e97b9e3ae6c5c2145d8f7d9892a53c98122efc**
 
 ## Summary
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **792**
-- Playlist references whose asset stem differs from the normalized channel name: **2073**
+- Playlist references whose asset stem differs from the normalized channel name: **2072**
 - Unreferenced image assets immediately inside logos/: **1264** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **1**
 
@@ -1571,7 +1571,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
-| IPTV-Playlist.m3u | Powran Media [Not 24/7] | powran-media-d326e8b214151a457ce1.png | New Channels |
 | IPTV-Playlist.m3u | SRK TV | srk-tv-f30ff7145477e90b31d8.png | New Backups |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | Ananda TV | ananda-tv.png | Review |

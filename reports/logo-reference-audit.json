@@ -7644,6 +7644,7 @@
     ],
     "logos/abzy-dhakad-7dca30448c8821ab3ced.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/abzy-movies-595c80dbb4e8d3c24c1b.png": [
@@ -11794,7 +11795,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/filamchi-bhojpuri.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/film-4-0f821d9e4807ae4e85ef.png": [
       "IPTV-Playlist.m3u",
@@ -16440,7 +16442,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/powran-media-d326e8b214151a457ce1.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -17998,7 +17999,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/srk-tv-f30ff7145477e90b31d8.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/srk.png": [
       "IPTV-Playlist.m3u",
@@ -21396,7 +21398,8 @@
       "scripts/migrate_external_logos_fixed.py"
     ],
     "logos/zee-biskope.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-bollymovies-1080p-geo-blocked-2cc1a2864bff9d372b6f.png": [
       "reports/logo-source-registry.json"
@@ -21800,7 +21803,9 @@
     ],
     "logos/abzy-dhakad-7dca30448c8821ab3ced.png": [
       "IPTV-Playlist.m3u",
-      "reports/logo-source-registry.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
+      "tests/test_channel_discovery_policy.py"
     ],
     "logos/abzy-movies-595c80dbb4e8d3c24c1b.png": [
       "IPTV-Playlist.m3u",
@@ -26000,7 +26005,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/filamchi-bhojpuri.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/film-4-0f821d9e4807ae4e85ef.png": [
       "IPTV-Playlist.m3u",
@@ -30680,7 +30686,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/powran-media-d326e8b214151a457ce1.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -32253,7 +32258,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/srk-tv-f30ff7145477e90b31d8.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/srk.png": [
       "IPTV-Playlist.m3u",
@@ -35668,7 +35674,8 @@
       "scripts/migrate_external_logos_fixed.py"
     ],
     "logos/zee-biskope.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-bollymovies-1080p-geo-blocked-2cc1a2864bff9d372b6f.png": [
       "reports/logo-source-registry.json"
