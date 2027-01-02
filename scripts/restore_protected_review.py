@@ -638,6 +638,15 @@ AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
 
 # Owner-approved 2027-01-02 IPTV playlist curation. Exact source URLs are required.
 AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
+
+    "chithiram": ("https://cdn.pishow.tv/ott/live/1243/master.m3u8", "Indian Movies", "Kids"),
+    "nammabangalore": ("https://stream.ottlive.co.in/nammatv/index.m3u8", "Indian Movies", "Indian Entertainment"),
+    "networkpayyanur": ("https://live.skystream.in/live/networkpayyanur/index.m3u8", "Indian Movies", "Indian Entertainment"),
+    "vision": ("http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8", "Indian Movies", "Indian Entertainment"),
+    "andyharyana": ("https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8", "Indian Music", "Indian Entertainment"),
+    "newstar": ("https://live.skystream.in/live/newsstar2924/index.m3u8", "Indian Music", "Indian Entertainment"),
+    "olitv": ("https://live.olidigital.in/olitv/olitv/index.m3u8", "Indian Music", "Indian Entertainment"),
+    "zoom": ("https://d2esfk1pb9cdob.cloudfront.net/master.m3u8", "Indian Music", "Indian Entertainment"),
     "dhoommusic": ("https://fta.ektv.in/live/378/master.m3u8", "Indian Bangla", "Indian Music"),
     "sangeetbangla": ("https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8", "Indian Bangla", "Indian Music"),
     "snbcinema": ("http://103.182.83.246/hls/snbcinema.m3u8", "Indian Bangla", "Indian Movies"),
