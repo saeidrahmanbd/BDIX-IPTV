@@ -7,42 +7,40 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2027-01-02 — `IPTV-Playlist.m3u`
 
-- New channel identities: **1**
-- Channel identities removed: **3**
-- Stream URLs added / removed: **6 / 4**
+- New channel identities: **2**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **3 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Express Entertainment
-
-Removed channel identities (up to 10):
-- NBA AntenaPlay
-- Steelbird Music ᴴᴰ
-- Zainabia Channel
+- SRK TV
+- TLC
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2027-01-02 — `International-Playlist.m3u`
 
-- New channel identities: **1**
-- Channel identities removed: **5**
-- Stream URLs added / removed: **2 / 6**
+- New channel identities: **0**
+- Channel identities removed: **52**
+- Stream URLs added / removed: **0 / 58**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Added channel identities (up to 10):
-- TIGO SPORTS
-
 Removed channel identities (up to 10):
-- Asharq Discovery
-- Asharq Documentary
-- FX TV
-- LAFF TV
-- Tv Carigso
+- Deadly Women
+- Highway Thru Hell
+- Baraza Music TV
+- Bangla Jago TV
+- Ayush TV
+- CVR Health
+- DD Bharati
+- DD India
+- Friends TV
+- Global Punjab
 
 ## [5.1] — Playlist Studio (2026-11-11)
 

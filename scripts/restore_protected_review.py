@@ -714,6 +714,38 @@ AUTHORIZED_BACKUP_MIGRATIONS.update({
 })
 AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({"rupashibanglatv": "Backup"})
 
+
+# Reviewed orphan Backup promotions from the 2027-01-02 playlist audit.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "anandatv": ("http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8", "Bangladesh"),
+    "atnbangla": ("https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8", "Bangladesh"),
+    "atnbanglauk": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8", "Bangladesh"),
+    "channel1": ("https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8", "Bangladesh"),
+    "channeli": ("https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8", "Bangladesh"),
+    "dbcnews": ("https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8", "Bangladesh"),
+    "deshtv": ("https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8", "Bangladesh"),
+    "ekhontv": ("https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8", "Bangladesh"),
+    "etvplus": ("https://yupplivegcpusa.yuppcdn.net/100823/smil:etvplus.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b", "Indian Entertainment"),
+    "iqrabangla": ("https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8", "Religious"),
+    "keralavision": [
+        ("https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8", "Indian Entertainment"),
+        ("https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8", "Indian Entertainment"),
+    ],
+    "musicbangla": ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8", "Bangladesh"),
+    "mytv": ("https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8", "Bangladesh"),
+})
+
+
+# Preserve the five previously owner-approved legacy endpoints as distinct
+# exact-URL authorizations alongside the current promoted Backup feeds.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "anandatv": [("http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8", "Bangladesh"), ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8", "Bangladesh")],
+    "atnbangla": [("https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8", "Bangladesh"), ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh")],
+    "channeli": [("https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8", "Bangladesh"), ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh")],
+    "ekhontv": [("https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8", "Bangladesh"), ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8", "Bangladesh")],
+    "mytv": [("https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8", "Bangladesh"), ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8", "Bangladesh")],
+})
+
 def authorized_backup_migration_target(info: str | dict[str, str], url: str) -> str | None:
     """Return the target group only for an explicitly allowlisted name + exact URL."""
     key = normalize_name(display_name(info))
