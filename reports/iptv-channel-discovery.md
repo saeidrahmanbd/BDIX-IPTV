@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2027-01-02T15:04:11+06:00** (Asia/Dhaka)
+Generated: **2027-01-02T15:39:03+06:00** (Asia/Dhaka)
 
 - Sources: 44 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.
@@ -15,8 +15,8 @@ Generated: **2027-01-02T15:04:11+06:00** (Asia/Dhaka)
 - Country-group threshold: **5** legitimate primary identities
 - Only newly qualified, country-verified, policy-compliant and playback-verified candidates are appended. Existing New Channels rows are rechecked against permanent bans, country identity, genre policy and channel type before the baseline is protected.
 - New channels: **95**
-- New backups: **357**
-- Rejected/held candidates: **84435**
+- New backups: **356**
+- Rejected/held candidates: **84436**
 - Bangladesh allows all genres; India and Pakistan allow only Movies, Music and Entertainment. Country proof is mandatory for every country.
 
 ## Source coverage
@@ -297,7 +297,7 @@ Generated: **2027-01-02T15:04:11+06:00** (Asia/Dhaka)
 - channel has mixed or ambiguous genre signals: 19
 - country is unknown, conflicting, or outside Bangladesh/India/Pakistan: 24407
 - documentary/knowledge channels are not eligible for India/Pakistan discovery: 234
-- duplicate channel identity already staged in a discovery queue: 23
+- duplicate channel identity already staged in a discovery queue: 24
 - duplicate stream URL: 4229
 - exceptional international news channel is excluded from automatic discovery: 22
 - genre is not positively verified as Movies, Music or Entertainment: 4659
@@ -424,7 +424,6 @@ Generated: **2027-01-02T15:04:11+06:00** (Asia/Dhaka)
 - Bangla Vision (1080p) (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1715/output/index.m3u8
 - Bijoy TV (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/bijoytv/index.m3u8
 - Boishakhi TV (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/boishakhitv/index.m3u8
-- BTV Chattogram (1080p) (source feed: Bangladesh) — https://bozztv.com/rongo/rongo-BTVChattagram/index.m3u8
 - BTV National (1080p) (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/1709.m3u8
 - BTV News (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/BTVNews/index.m3u8
 - Channel 24 (1080p) (source feed: Bangladesh) — https://bozztv.com/rongo/rongo-Channel24HD/index.m3u8
@@ -778,25 +777,25 @@ Generated: **2027-01-02T15:04:11+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2027-01-02T15:14:54+06:00
+- Run timestamp: 2027-01-02T15:49:44+06:00
 - Mode: iptv
-- New discovery entries probed: 452
-- Verified live media responses: 10
-- Verified first-time identities retained in New Channels: 7
+- New discovery entries probed: 451
+- Verified live media responses: 11
+- Verified first-time identities retained in New Channels: 8
 - Verified alternate streams retained in New Backups: 3
-- Inconclusive candidates excluded from discovery queues: 323
+- Inconclusive candidates excluded from discovery queues: 322
 - Inconclusive new International candidates excluded from automatic queues: 0
 - Alternate streams classified as New Backups (primary queued this run): 0
 - Alternates excluded because no surviving primary identity remained: 0
 - Unverified Adult candidates excluded: 0
-- Unverified candidates excluded before manual-queue insertion: 323
-- Definitively dead new candidates removed: 119
+- Unverified candidates excluded before manual-queue insertion: 322
+- Definitively dead new candidates removed: 118
 - Duplicate newly discovered stream entries removed: 0
 - Duplicate primary candidates reclassified as alternate streams: 0
 - Existing country groups changed by discovery: 0
 - Probed entries localized to authentic repository logo assets (including entries later removed): 6
 - Probed entries excluded without authentic local logos: 0
-- Probed entries retained without authentic local logos (no placeholder used): 4
+- Probed entries retained without authentic local logos (no placeholder used): 5
 
 ### Probe results by host
 - 51.75.127.199: unknown=50; examples: Nakshatra Digital TV (576p), RS Bharat (576p), Sidharth Gold (576p)
@@ -806,9 +805,9 @@ Generated: **2027-01-02T15:04:11+06:00** (Asia/Dhaka)
 - 149.71.34.166: unknown=17; examples: MNX HD (1080p), Pravah Picture HD (1080p), &xplor HD (1080p)
 - 103.135.253.32: unknown=14; examples: Star News (1080p), Movies Now + (1080p), Movies Now HD (1080p)
 - 103.213.31.109: unknown=12; examples: B4U Movies (720p), B4U Music (576p), Bhojpuri Cinema (720p)
-- bozztv.com: dead=12; examples: Somoy News TV (1080p), Ananda TV (1080p), ATN News (1080p)
 - owrcovcrpy.gpcdn.net: unknown=12; examples: Bangla Vision (1080p), BTV National (1080p), Channel 9 (1080p)
 - 66.102.126.10: unknown=11; examples: Star Gold Romance (576p), B4U Music (576p), Colors HD (1080p)
+- bozztv.com: dead=11; examples: Somoy News TV (1080p), Ananda TV (1080p), ATN News (1080p)
 - cdn-1.pishow.tv: dead=11; examples: Dhamaal (576p), Dhamaka Movies B4U (576p), DD National SD (576p)
 - cdn-3.pishow.tv: dead=10; examples: MK Tunes (720p) [Not 24/7], MK TV (720p) [Not 24/7], Public TV (720p)
 - cdn-2.pishow.tv: dead=9; examples: B4U Kadak, B4U Movies, B4U Music (576p)
@@ -914,7 +913,7 @@ Generated: **2027-01-02T15:04:11+06:00** (Asia/Dhaka)
 - s3.itcnbd.live: unknown=1; examples: Zee Bollywood (580p)
 - srktv.net: verified=1; examples: SRK TV
 - stream.d6-pro.com: unknown=1; examples: Tunes 6 (720p)
-- stream.onecloudlive.in: unknown=1; examples: Powran Media (720p) [Not 24/7]
+- stream.onecloudlive.in: verified=1; examples: Powran Media (720p) [Not 24/7]
 - stream.sscloud7.com: unknown=1; examples: Suriyan TV (576p)
 - streams.tangotv.in: dead=1; examples: All Time Movies (576p)
 - tplay.live: unknown=1; examples: Ekhon TV (1080p)
@@ -975,7 +974,7 @@ Generated: **2027-01-02T15:04:11+06:00** (Asia/Dhaka)
 - Excluded One TV (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Pashto 1 (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Play Entertainment (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Powran Media (720p) [Not 24/7] from New Channels — playback was not verified (not confirmed dead or live: HTTP 503; access/availability could not be confirmed).
+- Kept Powran Media (720p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded Pravah Picture HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded &prive HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Removed newly discovered Public TV (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
@@ -1029,12 +1028,12 @@ Generated: **2027-01-02T15:04:11+06:00** (Asia/Dhaka)
 
 ## Final validation
 
-- Run timestamp: 2027-01-02T15:14:55+06:00
+- Run timestamp: 2027-01-02T15:49:44+06:00
 - Validation status: PASS
-- New manual-review candidates retained: 10
+- New manual-review candidates retained: 11
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
-- New candidates missing an authentic local logo: 10 (warning only)
+- New candidates missing an authentic local logo: 11 (warning only)
 - New candidates with non-local logo references: 0 (warning only)
 - New candidates with country metadata requiring manual review: 0 (warning only)
 - New candidates outside New Channels/New Backups or approved Review holds: 0
