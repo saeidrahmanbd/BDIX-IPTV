@@ -33,7 +33,7 @@ def key(name):
 
 # Country domains where a short name such as NTV, News 24 or Global TV is a different station.
 FOREIGN_TLDS = {"al", "at", "au", "br", "ca", "de", "it", "mn", "mv", "np", "pe", "pl", "ru", "sk", "tr", "ua", "ug", "ke"}
-FOREIGN_NAMES = re.compile(r"\((canada|maldives|kenya|uganda|albania|usa|uk)\)|^n-tv\b|skynews|news24/livestream", re.I)
+FOREIGN_NAMES = re.compile(r"\((canada|maldives|kenya|uganda|albania|usa|uk)\)|^n-tv\b|skynews|israel|news24/livestream", re.I)
 
 
 def identity(a, name, url, source_country):
