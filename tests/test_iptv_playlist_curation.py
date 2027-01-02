@@ -162,6 +162,22 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             self.assertIn("saeidrahmanbd/BDIX-IPTV/main/logos/", logo, name)
 
 
+
+    def test_banned_dd_india_and_dd_bharati_are_absent_from_master_playlist(self):
+        self.assertEqual(self.rows("DD India"), [])
+        self.assertEqual(self.rows("DD Bharati"), [])
+
+    def test_jan_tv_uses_a_local_logo_and_expired_feeds_are_quarantined(self):
+        jan = self.rows("Jan TV")
+        self.assertTrue(jan)
+        self.assertIn("saeidrahmanbd/BDIX-IPTV/main/logos/jan-tv.png",
+                      jan[0]["attrs"].get("tvg-logo", ""))
+        for name in ("Dhinchaak", "Madani TV Bangla"):
+            rows = self.rows(name)
+            self.assertTrue(rows, name)
+            self.assertTrue(all(row["attrs"].get("group-title") == "Review" for row in rows), name)
+
+
     def test_enter10_backup_uses_the_primary_epg_identity(self):
         rows = [e for e in self.rows("Enterr10 Bangla")
                 if e["attrs"].get("group-title") == "Backup"]
