@@ -1796,6 +1796,8 @@ https://live.skystream.in/live/kasaragodvsn/index.m3u8
 https://oqgdrkxby4rm-hls-live.5centscdn.com/kaumudytv/live.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KCM.sg@India" tvg-language="eng" channel-id="KCM.sg@India" tvg-logo="logos/kcm-india-14b4e9cf80.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="KCM India",KCM India
 https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="KeralaTodayTV.in@SD" tvg-name="Kerala Today TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kerala-today-tv-ea3bd412028baff3c097.png" channel-id="KeralaTodayTV.in@SD" tvg-country="IN" tvg-language="mal" group-title="Indian Entertainment",Kerala Today TV
+https://live.skystream.in/live/krlatoday/index.m3u8
 #EXTINF:-1 tvg-id="KeralaVision.in@SD" tvg-language="mal" channel-id="KeralaVision.in@SD" tvg-logo="logos/kerala-vision.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Kerala Vision",Kerala Vision
 https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8
 #EXTINF:-1 tvg-id="MadhimugamTV.in" channel-id="MadhimugamTV.in" tvg-language="tam" tvg-logo="logos/madhimugam-tv-576p-80c57e3e48.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Madhimugam TV",Madhimugam TV
@@ -4928,6 +4930,8 @@ https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="tennis.com" channel-id="tennis.com" tvg-language="eng" tvg-logo="logos/cctv-golf-and-tennis-68e8bff175.png" tvg-country="US" group-title="Sports" tvg-name="Tennis+",Tennis+
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TIGOSPORTS.sports" tvg-name="TIGO SPORTS" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tigo-sports-paraguay-35a2af98a0.png" channel-id="TIGOSPORTS.sports" tvg-country="PY" tvg-language="spa" group-title="Sports",TIGO SPORTS
+http://45.228.234.30:16000/play/a03p/index.m3u8
 #EXTINF:-1 tvg-id="TJKTV.tr@SD" tvg-language="tur" channel-id="TJKTV.tr@SD" tvg-logo="logos/tjk-tv-1dac3e1586.png" tvg-country="TR" group-title="Sports" tvg-name="TJK TV",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-id="TRSport.it@SD" tvg-language="ita" channel-id="TRSport.it@SD" tvg-logo="logos/tr-sport.png" tvg-country="IT" group-title="Sports" tvg-name="TR Sport",TR Sport
