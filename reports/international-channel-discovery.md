@@ -1,9 +1,9 @@
 # International Channel Discovery
 
-- Last scan: 2027-01-02T10:09:37+06:00 (Asia/Dhaka)
+- Last scan: 2027-01-02T11:54:39+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 11753
-- Existing playlist records: 4216
+- Existing playlist records: 4218
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
 - Exact source URLs already in playlist: 2202
 - Duplicate URLs within source feed: 0
@@ -64,7 +64,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2027-01-02T10:10:29+06:00
+- Run timestamp: 2027-01-02T11:55:29+06:00
 - Mode: international
 - New discovery entries probed: 16
 - Verified live media responses: 7
@@ -115,9 +115,9 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2027-01-02T10:10:30+06:00
+- Run timestamp: 2027-01-02T11:55:30+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4224
+- M3U entries parsed: 4226
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
