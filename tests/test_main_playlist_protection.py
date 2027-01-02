@@ -751,5 +751,24 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         ]
         self.assert_guard_blocks(before, after)
 
+    def test_friends_tv_exact_direct_primary_addition_is_allowed(self):
+        url = "https://server.playontv.in/friendstv/index.m3u8"
+        before = [("Indian Bangla", "Aakaash Aath", "https://a.example/a.m3u8", "1033", "AakaashAath.in@SD")]
+        after = before + [("Indian Bangla", "Friends TV", url, "1086", "FriendsTV.in")]
+        self.run_guard(before, after)
+        info = '#EXTINF:-1 tvg-id="FriendsTV.in" channel-id="FriendsTV.in" tvg-name="Friends TV" group-title="Indian Bangla",Friends TV'
+        self.assertTrue(guard.authorized_direct_primary_addition(info, url, "Indian Bangla"))
+        self.assertFalse(guard.authorized_direct_primary_addition(info, url + "?changed=1", "Indian Bangla"))
+
+    def test_duronto_tv_review_row_can_be_promoted_to_kids(self):
+        url = "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8"
+        before = [("Review", "Duronto TV", url, "", "DurontoTV.bd")]
+        after = [("Kids", "Duronto TV", url, "1087", "DurontoTV.bd")]
+        self.run_guard(before, after)
+        info = '#EXTINF:-1 tvg-id="DurontoTV.bd" channel-id="DurontoTV.bd" tvg-name="Duronto TV" group-title="Kids",Duronto TV'
+        self.assertEqual(guard.authorized_review_to_primary_target(info, url, "Review"), "Kids")
+        self.assertIsNone(guard.authorized_review_to_primary_target(info, url + "?changed=1", "Review"))
+
+
 if __name__ == "__main__":
     unittest.main()
