@@ -100,6 +100,7 @@ AUTHORIZED_BACKUP_MIGRATIONS = {
     "tsports": ("http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts", "Sports"),
     "timetelevision": ("https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8", "International"),
     "zeebangla": ("http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98881.ts", "Indian Bangla"),
+    "channel24": ("https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8", "Bangladesh"),
     "banglacinema": ("http://103.151.60.162:2122/play/a02m/index.m3u8", "Indian Movies"),
     "fashionone": ("https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8", "International"),
     "ptvsports": ("http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8", "Pakistani"),
@@ -294,7 +295,6 @@ def authorized_review_to_primary_target(
 # canonical IDs, exact URL and destination group.
 AUTHORIZED_DIRECT_PRIMARY_ADDITIONS = {
     "btvchattogram": ("https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8", "BTVChattogram.bd", "Bangladesh"),
-    "channel24": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/playlist.m3u8", "Channel24.bd", "Bangladesh"),
     "starnews": ("https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8", "StarNews.bd@SD", "Bangladesh"),
 }
 
@@ -315,9 +315,6 @@ def authorized_direct_primary_addition(info: str, url: str, target_group: str) -
 
 
 AUTHORIZED_DIRECT_BACKUP_ADDITIONS = {
-    "channeli": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8", "ChannelI.bd"),
-    "metv": ("https://iptvbd.live/metv1080/1080.m3u8", "MeTV.bd"),
-    "primetv": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/playlist.m3u8", "custom.tentvprime"),
     "zeebangla": ("https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8", "ZeeBangla.in@HD"),
     "arydigital": ("https://live.incableinternet.com/ary-digital/master.m3u8", "ary.digital.pk"),
     "peacetvbangla": ("https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8", "PeaceTVBangla.ae"),

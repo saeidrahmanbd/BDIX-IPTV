@@ -5837,7 +5837,7 @@
   "IPTV-Playlist.m3u|ChannelI.bd|Channel I|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-i.png": {
     "status": "needs_review",
     "source_url": "",
-    "notes": "Owner-authorized JagoBD alternate added to Backup; playback verification remains pending."
+    "notes": "Existing local logo retained; uploaded JagoBD tokenized alternate was excluded."
   },
   "IPTV-Playlist.m3u|ChannelY|Channel Y|logos/channel-y-6ae6f1983c5d70e277de.png": {
     "status": "third_party_verified",
@@ -6052,7 +6052,7 @@
   "IPTV-Playlist.m3u|custom.tentvprime|Prime TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-tv-prime.png": {
     "status": "needs_review",
     "source_url": "",
-    "notes": "Owner-approved local-logo reuse; source attribution remains under review."
+    "notes": "Existing local logo retained; uploaded JagoBD tokenized alternate was excluded."
   },
   "IPTV-Playlist.m3u|custom.tsportshd|T Sports HD|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png": {
     "status": "third_party_verified",
@@ -6422,7 +6422,7 @@
   "IPTV-Playlist.m3u|MeTV.bd|Me TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/me-tv.png": {
     "status": "needs_review",
     "source_url": "",
-    "notes": "Owner-approved local-logo reuse; source attribution remains under review."
+    "notes": "Existing local logo retained; uploaded iptvbd.live candidate was excluded pending origin verification."
   },
   "IPTV-Playlist.m3u|MeTV.bd|Me TV|logos/me-tv.png": {
     "status": "needs_review",
