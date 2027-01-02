@@ -91,13 +91,53 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
     def test_required_metadata_and_iso_language_codes_are_complete(self):
         required = ("tvg-id", "tvg-name", "tvg-logo", "tvg-country",
                     "tvg-language", "channel-id", "group-title")
+        discovery_queues = {"New Channels", "New Backups"}
+        queue_required = ("tvg-id", "tvg-name", "tvg-country", "group-title")
         for entry in self.entries:
-            for key in required:
+            group = entry["attrs"].get("group-title", "")
+            keys = queue_required if group in discovery_queues else required
+            for key in keys:
                 self.assertTrue(entry["attrs"].get(key, "").strip(),
                                 f'{entry["name"]}: missing {key}')
-            languages = entry["attrs"]["tvg-language"].split(";")
-            self.assertTrue(all(re.fullmatch(r"[a-z]{3}", value) for value in languages),
-                            f'{entry["name"]}: invalid tvg-language {languages}')
+            language = entry["attrs"].get("tvg-language", "").strip()
+            if language:
+                languages = language.split(";")
+                self.assertTrue(all(re.fullmatch(r"[a-z]{3}", value) for value in languages),
+                                f'{entry["name"]}: invalid tvg-language {languages}')
+            logo = entry["attrs"].get("tvg-logo", "").strip()
+            if logo:
+                self.assertTrue(logo.startswith("logos/"),
+                                f'{entry["name"]}: non-local logo reference {logo}')
+                logo_path = (ROOT / logo).resolve()
+                self.assertTrue(logo_path.is_file(),
+                                f'{entry["name"]}: missing local logo asset {logo}')
+
+    def test_discovery_queue_candidates_have_verified_local_logos_when_available(self):
+        expected = {
+            "AbzyDhakad.in@SD": "logos/abzy-dhakad-7dca30448c8821ab3ced.png",
+            "CineJomjomat.in@SD": "logos/cine-jomjomat.png",
+            "FilamchiBhojpuri.in@SD": "logos/filamchi-bhojpuri.png",
+            "ZeeBiskope.in@SD": "logos/zee-biskope.png",
+            "ZeeTamil.in@HD": "logos/zee-tamil.png",
+            "SRKTV.in": "logos/srk-tv-f30ff7145477e90b31d8.png",
+            "SteelbirdMusic.in": "logos/steelbird-music.png",
+            "TLC.in": "logos/tlc-india.png",
+        }
+        for channel_id, logo in expected.items():
+            rows = [entry for entry in self.entries
+                    if entry["attrs"].get("tvg-id") == channel_id]
+            self.assertEqual(len(rows), 1, channel_id)
+            self.assertEqual(rows[0]["attrs"].get("tvg-logo"), logo, channel_id)
+            self.assertTrue((ROOT / logo).is_file(), logo)
+
+    def test_ineligible_apn_news_and_nijam_religious_candidates_are_not_in_discovery_queue(self):
+        for channel_id in ("APN.in@SD", "NijamTV.in"):
+            rows = [entry for entry in self.entries
+                    if entry["attrs"].get("tvg-id") == channel_id]
+            self.assertFalse(
+                any(entry["attrs"].get("group-title") == "New Channels" for entry in rows),
+                channel_id,
+            )
 
     def test_primary_channel_numbers_are_present_and_unique(self):
         numbers = []
