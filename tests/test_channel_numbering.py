@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from renumber_active_channels import attrs, parse_records, REVIEW_GROUPS, normalize_playlist_text, fill_missing_primary_numbers_preserving_order
+from renumber_active_channels import attrs, parse_records, stream_url, REVIEW_GROUPS, normalize_playlist_text, fill_missing_primary_numbers_preserving_order
 
 
 class ActiveChannelNumberingTests(unittest.TestCase):
@@ -138,9 +138,21 @@ class ActiveChannelNumberingTests(unittest.TestCase):
         # Three historical Backup rows still have owner-assigned numbers. Do not
         # silently strip or rewrite them; every other queue row must be unnumbered.
         allowed = {
-            ("BTV National", "btvchattogram.bd", "btvchattogram.bd", "1082"),
-            ("Sananda TV", "sanandatv.bd", "anandatv.bd", "1120"),
-            ("Sananda TV", "custom.sananda-tv", "custom.sananda-tv", "90"),
+            (
+                "BTV National",
+                "https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8",
+                "1082",
+            ),
+            (
+                "Sananda TV",
+                "http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8",
+                "1120",
+            ),
+            (
+                "Sananda TV",
+                "http://115.187.41.216:8080/sanandatv.ts",
+                "90",
+            ),
         }
         observed = set()
         for record in queues:
@@ -150,8 +162,7 @@ class ActiveChannelNumberingTests(unittest.TestCase):
                 self.assertEqual(metadata.get("group-title"), "Backup")
                 observed.add((
                     metadata.get("tvg-name", ""),
-                    metadata.get("tvg-id", "").casefold(),
-                    metadata.get("channel-id", "").casefold(),
+                    stream_url(record),
                     number,
                 ))
         self.assertEqual(observed, allowed)
