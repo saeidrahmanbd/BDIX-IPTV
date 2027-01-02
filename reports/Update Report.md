@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2027-01-02 05:11 UTC**_
+_Last generated: **2027-01-02 05:34 UTC**_
 
-Source playlist SHA-256: **3498a69f96f8d7e8c4c5108207c63b230c85d422d2974d6a46b1fd59f39d06cf**
+Source playlist SHA-256: **33a0f5ab718e1d04ef8ff91f0ff22b8c0730695560060c4e5c5f32e5150aba60**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -10,43 +10,43 @@ Source playlist SHA-256: **3498a69f96f8d7e8c4c5108207c63b230c85d422d2974d6a46b1f
 
 | Metric | Current |
 |---|---:|
-| Streams | **1564** |
-| Active Channel Identities | **892** |
-| Active Primary Streams | **892** |
-| Bangladesh | **56** |
-| India | **339** |
-| Backup Stream Entries | **459** |
-| IPTV Local Logos | **100.0%** |
+| Streams | **1593** |
+| Active Channel Identities | **894** |
+| Active Primary Streams | **894** |
+| Bangladesh | **57** |
+| India | **341** |
+| Backup Stream Entries | **486** |
+| IPTV Local Logos | **STALE** |
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
-| Stream Health Tested | **1564** |
-| Stream Health Failures | **267** |
-| Persistent Failures | **140** |
-| Near-Duplicate URL Families | **5** |
-| Audit findings (review warnings included) | **9** |
-| Pre-Publish Gate | **PASS** |
+| Stream Health Tested | **STALE** |
+| Stream Health Failures | **STALE** |
+| Persistent Failures | **STALE** |
+| Near-Duplicate URL Families | **STALE / UNKNOWN** |
+| Audit findings (review warnings included) | **STALE / UNKNOWN** |
+| Pre-Publish Gate | **STALE / UNKNOWN** |
 | Pre-Publish Gate Generated | **2027-01-02T05:01:33+00:00** |
 
-## Quality Controls 
-- Duplicate stream URLs: **0**
-- Metadata conflicts (canonical primary scope): **0**
-- Same-name / different-ID collisions (canonical primary scope): **0**
+## Quality Controls (STALE / UNKNOWN — saved audit values shown for reference)
+- Duplicate stream URLs: **STALE / UNKNOWN (last saved: 0)**
+- Metadata conflicts (canonical primary scope): **STALE / UNKNOWN (last saved: 0)**
+- Same-name / different-ID collisions (canonical primary scope): **STALE / UNKNOWN (last saved: 0)**
 - Cross-queue metadata identity variants: **5**
 - Cross-queue same-name / different-ID collisions: **5**
-- Duplicate primary identities: **0**
-- Primary channel-number collisions: **0**
-- Primary entries missing channel numbers: **0**
-- Logo exceptions: **0**
-- Malformed EXTINF entries: **0**
-- Category block-order issues: **0**
-- Alphabetical ordering issues: **9**
-- Signed/tokenized URLs: **6**
+- Duplicate primary identities: **STALE / UNKNOWN (last saved: 0)**
+- Primary channel-number collisions: **STALE / UNKNOWN (last saved: 0)**
+- Primary entries missing channel numbers: **STALE / UNKNOWN (last saved: 0)**
+- Logo exceptions: **STALE / UNKNOWN (last saved: 0)**
+- Malformed EXTINF entries: **STALE / UNKNOWN (last saved: 0)**
+- Category block-order issues: **STALE / UNKNOWN (last saved: 0)**
+- Alphabetical ordering issues: **STALE / UNKNOWN (last saved: 9)**
+- Signed/tokenized URLs: **STALE / UNKNOWN (last saved: 6)**
 
 ## Safety & Automation
 - Stream health is non-destructive and keeps per-URL failure history.
 - Backup streams are never automatically deleted because of health failures.
 - `Backup` stores alternate streams; `Review`, `New Channels`, and `New Backups` are review-only queues and are excluded from Xtream.
-- Pre-publish gate status: **PASS**
+- Pre-publish gate status: **STALE / UNKNOWN**
 - Canonical channel identity index: reports/channel-identity-index.json
 
 ## Counting Scope
@@ -66,10 +66,10 @@ Source playlist SHA-256: **3498a69f96f8d7e8c4c5108207c63b230c85d422d2974d6a46b1f
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2027-01-02T05:01:32.121481+00:00** | **CURRENT** |
+| Playlist audit | **2027-01-02T05:01:32.121481+00:00** | **STALE** |
 | EPG coverage / two-playlist inventory | **2027-01-02T01:21:23+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2027-01-02T05:02:18+00:00** | **CURRENT** |
-| Pre-publish gate | **2027-01-02T05:01:33+00:00** | **CURRENT** |
+| Stream health | **2027-01-02T05:02:18+00:00** | **STALE** |
+| Pre-publish gate | **2027-01-02T05:01:33+00:00** | **STALE** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
