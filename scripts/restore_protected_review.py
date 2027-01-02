@@ -654,10 +654,9 @@ AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
     "zbmusic": ("https://server.zillarbarta.com/zbmusic/index.m3u8", "Indian Bangla", "Indian Music"),
     "zeebanglacinema": ("https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8", "Indian Bangla", "Indian Movies"),
     "andpicture": ("https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8", "Indian Entertainment", "Indian Movies"),
-    "zbcartoon": ("https://server.zillarbarta.com/zbcatun/video.m3u8", "Indian Bangla", "Kids"),
 })
 AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.update({
-    "sanandanewshd": ("https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8", "Indian Bangla"),
+    "sanandanews": ("https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8", "Indian Bangla"),
     "rplusgold": [
         ("https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8", "Indian Bangla"),
         ("http://103.175.73.12:8080/live/198/198_0.m3u8", "Backup"),
@@ -1331,3 +1330,21 @@ def restore() -> None:
 
 if __name__ == "__main__":
     restore()
+
+# Owner-approved 2027-01-02 curation follow-up: exact source URLs and source groups only.
+AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.update({
+    "marutamtv": ("https://mntv.livebox.co.in/mntvhls/live.m3u8", "Indian Movies", "Indian Entertainment"),
+    "mango": ("https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8", "Indian Movies", "Indian Entertainment"),
+    "mahuaplay": ("https://cdn.ottlive.co.in/mahuaplay/index.m3u8", "Indian Movies", "Indian Entertainment"),
+    "mahaamax": ("https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8", "Indian Movies", "Indian Entertainment"),
+    "swantham": ("http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8", "Indian Movies", "Indian Entertainment"),
+    "expressentertainment": ("https://live.msnetworks.net/express-ent/master.m3u8", "Indian Entertainment", "Pakistani"),
+    "suriyantv": ("https://stream.ottlive.co.in/suriyantvtamil/index.m3u8", "Indian Entertainment", "Indian Movies"),
+})
+AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.update({
+    "visionindia": ("http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8", "Indian Entertainment"),
+    "chithiram": ("https://cdn.pishow.tv/ott/live/1243/master.m3u8", "Indian Movies"),
+})
+AUTHORIZED_REVIEW_TO_BACKUP_MIGRATIONS.update({
+    "pocketfilms": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8",
+})
