@@ -74,9 +74,21 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
         # them until the owner explicitly authorizes a data migration; all other
         # queue rows must remain unnumbered.
         allowed = {
-            ("BTV National", "BTVChattogram.bd", "BTVChattogram.bd", "1082"),
-            ("Sananda TV", "SanandaTV.bd", "AnandaTV.bd", "1120"),
-            ("Sananda TV", "custom.sananda-tv", "custom.sananda-tv", "90"),
+            (
+                "BTV National",
+                "https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8",
+                "1082",
+            ),
+            (
+                "Sananda TV",
+                "http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8",
+                "1120",
+            ),
+            (
+                "Sananda TV",
+                "http://115.187.41.216:8080/sanandatv.ts",
+                "90",
+            ),
         }
         observed = set()
         for entry in self.entries:
@@ -86,8 +98,7 @@ class IPTVPlaylistCurationTests(unittest.TestCase):
             if number:
                 observed.add((
                     entry["attrs"].get("tvg-name", ""),
-                    entry["attrs"].get("tvg-id", ""),
-                    entry["attrs"].get("channel-id", ""),
+                    entry["url"],
                     number,
                 ))
         self.assertEqual(observed, allowed)
