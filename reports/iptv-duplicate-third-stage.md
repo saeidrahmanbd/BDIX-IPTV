@@ -1,15 +1,15 @@
-# Third-stage verification: 46 stream entries
+# Third-stage verification: 53 stream entries
 
-- Generated UTC: 2027-01-02T06:19:48.365865+00:00
-- Playlist blob SHA: ef35f4081e374f81ea49b5a5b462861b897d5726
-- Entries verified: **46**
-- Pair comparisons: **32**
+- Generated UTC: 2027-01-02T07:08:59.608013+00:00
+- Playlist blob SHA: c54144e54ab855345dfd57ef6aec18031df18f30
+- Entries verified: **53**
+- Pair comparisons: **37**
 
 ## Probe outcomes
 
 | Outcome | Entries |
 |---|---:|
-| hls-with-segments | 46 |
+| hls-with-segments | 53 |
 
 ## Pair-by-pair comparison
 
@@ -18,10 +18,11 @@
 | 9XM | https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8 | https://wiselp.wiseplayout.com/9XM/master.m3u8 | 10 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Aakaash Aath | http://tvsen5.aynascope.net/Wm9Lv2RjZGT6/index.m3u8 | https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/index.m3u8 | 6 | False | True | False | Strong duplicate evidence — identical manifest bytes |
 | Asianet | https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ASIANETHD.m3u8 | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/AsianetHD.m3u8 | 8 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| B4U Music | http://103.175.73.12:8080/live/{redacted}/{redacted} | http://103.175.73.12:8080/live/{redacted}/{redacted} | 3 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Balle Balle | https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8 | https://mcncdndigital.com/worldpunjabitv/index.m3u8 | 20 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
-| beIN SPORTS XTRA | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8 | https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8 | 20 | False | True | False | Strong duplicate evidence — identical manifest bytes |
-| beIN SPORTS XTRA | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8 | https://bein-xtra-bein.amagi.tv/playlist.m3u8 | 20 | False | True | False | Strong duplicate evidence — identical manifest bytes |
-| beIN SPORTS XTRA | https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8 | https://bein-xtra-bein.amagi.tv/playlist.m3u8 | 20 | False | True | False | Strong duplicate evidence — identical manifest bytes |
+| beIN SPORTS XTRA | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8 | https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8 | 19 | False | True | False | Strong duplicate evidence — identical manifest bytes |
+| beIN SPORTS XTRA | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8 | https://bein-xtra-bein.amagi.tv/playlist.m3u8 | 18 | False | True | False | Strong duplicate evidence — identical manifest bytes |
+| beIN SPORTS XTRA | https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8 | https://bein-xtra-bein.amagi.tv/playlist.m3u8 | 19 | False | True | False | Strong duplicate evidence — identical manifest bytes |
 | Cricket Gold | https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8 | https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8 | 24 | False | True | False | Strong duplicate evidence — identical manifest bytes |
 | Epic Music | https://cc-3cyxq80qusspd.akamaized.net/v1/master/{opaque}/cc-3cyxq80qusspd/playlist.m3u8 | https://jmp2.uk/stvp-IN8000196E | 12 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | ETV Cinema | https://d19no2mbkwydgn.cloudfront.net/v1/{opaque}/airtAOW5A.m3u8 | https://d1z9okhs5q5o80.cloudfront.net/{opaque}/etv6N316.m3u8 | 20 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
@@ -30,23 +31,27 @@
 | ETV Music | https://d3q3jhzdhmsx48.cloudfront.net/{opaque}/index.m3u8 | https://d7exlqr5z2drf.cloudfront.net/v1/master/{opaque}/{opaque}/index.m3u8 | 20 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | ETV Music | https://d3q3jhzdhmsx48.cloudfront.net/{opaque}/index.m3u8 | https://diy3vq1irs76a.cloudfront.net/{opaque}/index.m3u8 | 20 | False | True | False | Strong duplicate evidence — identical manifest bytes |
 | ETV Music | https://d7exlqr5z2drf.cloudfront.net/v1/master/{opaque}/{opaque}/index.m3u8 | https://diy3vq1irs76a.cloudfront.net/{opaque}/index.m3u8 | 20 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
-| NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | 10 | False | True | False | Strong duplicate evidence — identical manifest bytes |
+| Goldmines Bollywood | https://tvsen6.aynaott.com/55xNrLdf/index.m3u8 | https://tvsen6.aynaott.com/55xNrLdf/index.m3u8 | 6 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | 10 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | https://jmp2.uk/stvp-IN46000140Q | 8 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | https://jmp2.uk/stvp-IN46000140Q | 8 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | NH BollyRaga | https://cc-up9j649x4thrj.akamaized.net/v1/manifest/{opaque}/cc-up9j649x4thrj/{opaque}/0.m3u8 | https://jmp2.uk/stvp-IN460001373 | 10 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
-| Peace TV English | http://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v3a1/mono.m3u8 | https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Pitaara | https://d3i5c1nmken8bh.cloudfront.net/Live/{redacted}/{redacted} | https://pitaara-lg.vgcdn.net/v1/vglive-sk-326599/playlist.m3u8 | 20 | True | True | False | Strong duplicate evidence — identical manifest bytes |
 | Pitaara | https://d3i5c1nmken8bh.cloudfront.net/Live/{redacted}/{redacted} | https://vg-pitaaratvlive.akamaized.net/v1/master/{opaque}/vglive-sk-583798/playlist.m3u8 | 19 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Pitaara | https://pitaara-lg.vgcdn.net/v1/vglive-sk-326599/playlist.m3u8 | https://vg-pitaaratvlive.akamaized.net/v1/master/{opaque}/vglive-sk-583798/playlist.m3u8 | 19 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Pitaara Comedy | https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/{redacted}/{redacted} | https://pitaara-lg.vgcdn.net/v1/vglive-sk-217489/playlist.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Pitaara Comedy | https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/{redacted}/{redacted} | https://vg-pitaaratvyupp.akamaized.net/ptnr-yupptv/{opaque}/v1/master/{opaque}/vglive-sk-343626/playlist.m3u8 | 3 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Pitaara Comedy | https://pitaara-lg.vgcdn.net/v1/vglive-sk-217489/playlist.m3u8 | https://vg-pitaaratvyupp.akamaized.net/ptnr-yupptv/{opaque}/v1/master/{opaque}/vglive-sk-343626/playlist.m3u8 | 7 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
-| Punjabi Shorts | https://gtc.ottlive.co.in/punjabshort/index.m3u8 | https://punjabishorts.akamaized.net/punjabshort/index.m3u8 | 20 | False | True | False | Strong duplicate evidence — identical manifest bytes |
+| Punjabi Shorts | https://gtc.ottlive.co.in/punjabshort/index.m3u8 | https://punjabishorts.akamaized.net/punjabshort/index.m3u8 | 18 | False | True | False | Strong duplicate evidence — identical manifest bytes |
 | R Plus Gold | https://stream.ottlive.co.in/rplusgold/index.m3u8 | https://vglivessai.akamaized.net/sg/v1/manifest/{opaque}/{opaque}/{opaque}/0.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
-| Spondon | https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8 | https://stream.ottlive.co.in/spondon/index.m3u8 | 5 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
-| Spondon | https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8 | https://vglivessai.akamaized.net/sg/v1/master/{opaque}/{opaque}/index.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
-| Spondon | https://stream.ottlive.co.in/spondon/index.m3u8 | https://vglivessai.akamaized.net/sg/v1/master/{opaque}/{opaque}/index.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| Spondon | https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8 | https://stream.ottlive.co.in/spondon/index.m3u8 | 7 | False | True | False | Strong duplicate evidence — identical manifest bytes |
+| Spondon | https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8 | https://vglivessai.akamaized.net/sg/v1/master/{opaque}/{opaque}/index.m3u8 | 8 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| Spondon | https://stream.ottlive.co.in/spondon/index.m3u8 | https://vglivessai.akamaized.net/sg/v1/master/{opaque}/{opaque}/index.m3u8 | 7 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Star Jalsha | https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8 | https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8 | 12 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
-| Ten Sports | https://live.incableinternet.com/ten-sports/master.m3u8 | https://live.msnetworks.net/ten-sports/master.m3u8 | 24 | False | True | False | Strong duplicate evidence — identical manifest bytes |
-| Zee Action | http://103.175.73.12:8080/live/{redacted}/{redacted} | http://103.175.73.12:8080/live/{redacted}/{redacted} | 2 | False | False | False | Possible overlap; insufficient to conclude |
+| Ten Sports | https://live.incableinternet.com/ten-sports/master.m3u8 | https://live.msnetworks.net/ten-sports/master.m3u8 | 23 | False | True | False | Strong duplicate evidence — identical manifest bytes |
+| Zee Action | http://103.175.73.12:8080/live/{redacted}/{redacted} | http://103.175.73.12:8080/live/{redacted}/{redacted} | 3 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| Zee Bangla | https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8 | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8 | 8 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| Zoom | https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8 | https://d2esfk1pb9cdob.cloudfront.net/master.m3u8 | 3 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 
 ## Per-entry evidence
 
@@ -58,6 +63,8 @@
 | Aakaash Aath | https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/index.m3u8 | 200 | 0 | master | 6 |  |
 | Asianet | https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ASIANETHD.m3u8 | 200 | 0 | master | 8 |  |
 | Asianet | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/AsianetHD.m3u8 | 200 | 0 | master | 8 |  |
+| B4U Music | http://103.175.73.12:8080/live/{redacted}/{redacted} | 200 | 0 | media | 3 |  |
+| B4U Music | http://103.175.73.12:8080/live/{redacted}/{redacted} | 200 | 0 | master | 3 |  |
 | Balle Balle | https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8 | 200 | 0 | master | 20 |  |
 | Balle Balle | https://mcncdndigital.com/worldpunjabitv/index.m3u8 | 200 | 0 | master | 20 |  |
 | beIN SPORTS XTRA | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8 | 200 | 0 | master | 20 |  |
@@ -73,31 +80,36 @@
 | ETV Music | https://d3q3jhzdhmsx48.cloudfront.net/{opaque}/index.m3u8 | 200 | 0 | master | 20 |  |
 | ETV Music | https://d7exlqr5z2drf.cloudfront.net/v1/master/{opaque}/{opaque}/index.m3u8 | 200 | 0 | master | 20 |  |
 | ETV Music | https://diy3vq1irs76a.cloudfront.net/{opaque}/index.m3u8 | 200 | 0 | master | 20 |  |
+| Goldmines Bollywood | https://tvsen6.aynaott.com/55xNrLdf/index.m3u8 | 200 | 0 | master | 6 |  |
+| Goldmines Bollywood | https://tvsen6.aynaott.com/55xNrLdf/index.m3u8 | 200 | 0 | master | 6 |  |
 | NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | 200 | 0 | media | 10 |  |
 | NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | 200 | 0 | media | 10 |  |
+| NH BollyFlix | https://jmp2.uk/stvp-IN46000140Q | 200 | 2 | master | 20 |  |
 | NH BollyRaga | https://cc-up9j649x4thrj.akamaized.net/v1/manifest/{opaque}/cc-up9j649x4thrj/{opaque}/0.m3u8 | 200 | 0 | media | 10 |  |
 | NH BollyRaga | https://jmp2.uk/stvp-IN460001373 | 200 | 2 | master | 20 |  |
-| Peace TV English | http://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v3a1/mono.m3u8 | 200 | 1 | media | 4 |  |
-| Peace TV English | https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8 | 200 | 1 | master | 8 |  |
 | Pitaara | https://d3i5c1nmken8bh.cloudfront.net/Live/{redacted}/{redacted} | 200 | 0 | master | 20 |  |
 | Pitaara | https://pitaara-lg.vgcdn.net/v1/vglive-sk-326599/playlist.m3u8 | 200 | 1 | master | 20 |  |
 | Pitaara | https://vg-pitaaratvlive.akamaized.net/v1/master/{opaque}/vglive-sk-583798/playlist.m3u8 | 200 | 0 | master | 20 |  |
 | Pitaara Comedy | https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/{redacted}/{redacted} | 200 | 0 | media | 4 |  |
 | Pitaara Comedy | https://pitaara-lg.vgcdn.net/v1/vglive-sk-217489/playlist.m3u8 | 200 | 0 | master | 8 |  |
 | Pitaara Comedy | https://vg-pitaaratvyupp.akamaized.net/ptnr-yupptv/{opaque}/v1/master/{opaque}/vglive-sk-343626/playlist.m3u8 | 200 | 0 | master | 8 |  |
-| Punjabi Shorts | https://gtc.ottlive.co.in/punjabshort/index.m3u8 | 200 | 0 | master | 20 |  |
-| Punjabi Shorts | https://punjabishorts.akamaized.net/punjabshort/index.m3u8 | 200 | 0 | master | 20 |  |
+| Punjabi Shorts | https://gtc.ottlive.co.in/punjabshort/index.m3u8 | 200 | 0 | master | 18 |  |
+| Punjabi Shorts | https://punjabishorts.akamaized.net/punjabshort/index.m3u8 | 200 | 0 | master | 18 |  |
 | R Plus Gold | https://stream.ottlive.co.in/rplusgold/index.m3u8 | 200 | 0 | master | 8 |  |
 | R Plus Gold | https://vglivessai.akamaized.net/sg/v1/manifest/{opaque}/{opaque}/{opaque}/0.m3u8 | 200 | 1 | media | 4 |  |
-| Spondon | https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8 | 200 | 0 | master | 7 |  |
-| Spondon | https://stream.ottlive.co.in/spondon/index.m3u8 | 200 | 0 | master | 6 |  |
-| Spondon | https://vglivessai.akamaized.net/sg/v1/master/{opaque}/{opaque}/index.m3u8 | 200 | 0 | master | 4 |  |
+| Spondon | https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8 | 200 | 0 | master | 8 |  |
+| Spondon | https://stream.ottlive.co.in/spondon/index.m3u8 | 200 | 0 | master | 7 |  |
+| Spondon | https://vglivessai.akamaized.net/sg/v1/master/{opaque}/{opaque}/index.m3u8 | 200 | 0 | master | 8 |  |
 | Star Jalsha | https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8 | 200 | 0 | master | 12 |  |
 | Star Jalsha | https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8 | 200 | 0 | media | 12 |  |
 | Ten Sports | https://live.incableinternet.com/ten-sports/master.m3u8 | 200 | 0 | master | 24 |  |
 | Ten Sports | https://live.msnetworks.net/ten-sports/master.m3u8 | 200 | 0 | master | 24 |  |
 | Zee Action | http://103.175.73.12:8080/live/{redacted}/{redacted} | 200 | 0 | master | 3 |  |
 | Zee Action | http://103.175.73.12:8080/live/{redacted}/{redacted} | 200 | 0 | media | 3 |  |
+| Zee Bangla | https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8 | 200 | 0 | media | 8 |  |
+| Zee Bangla | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8 | 200 | 0 | master | 16 |  |
+| Zoom | https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8 | 200 | 0 | media | 3 |  |
+| Zoom | https://d2esfk1pb9cdob.cloudfront.net/master.m3u8 | 200 | 0 | master | 6 |  |
 
 ## Safety and interpretation
 
