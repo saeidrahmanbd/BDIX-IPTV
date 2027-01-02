@@ -7,8 +7,8 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1075
-- Pre-existing Review rows preserved: **884**
+- Backup, Review and protected holding rows examined: 1081
+- Pre-existing Review rows preserved: **888**
 - Protected/legacy rows quarantined in Review: **0**
 - Matching alternate streams retained in Backup: 122
 - True orphan Backup rows evaluated: 9
@@ -35,29 +35,30 @@
 - Argentina: 17
 - Australia: 6
 - Austria: 8
-- Bangladesh: 122
+- Bangladesh: 123
 - Brazil: 7
 - Bulgaria: 18
 - Canada: 30
-- Chile: 13
+- Chile: 11
 - China: 7
 - Colombia: 15
+- Costa Rica: 7
 - Czech Republic: 19
-- Documentary & Wildlife: 164
+- Documentary & Wildlife: 162
 - Dominican Republic: 14
 - Estonia: 8
 - France: 21
 - Germany: 72
 - Greece: 10
 - Hungary: 11
-- Indian Bangla: 114
-- Indian Entertainment: 358
-- Indian Movies: 187
-- Indian Music: 155
-- International: 322
+- Indian Bangla: 113
+- Indian Entertainment: 357
+- Indian Movies: 186
+- Indian Music: 154
+- International: 316
 - Iran: 18
 - Italy: 29
-- Kids: 158
+- Kids: 157
 - Lebanon: 6
 - Mexico: 15
 - Netherlands: 7
@@ -71,15 +72,15 @@
 - Saudi Arabia: 9
 - Singapore: 6
 - Spain: 22
-- Sports: 276
+- Sports: 277
 - Sweden: 52
 - Türkiye: 6
 - Ukraine: 12
 - United Arab Emirates: 9
 - United Kingdom: 28
-- United States: 179
-- Venezuela: 5
+- United States: 178
+- Venezuela: 6
 - Vietnam: 8
-- Review: 958
+- Review: 964
 - Backup: 122
 - Adult: 392
