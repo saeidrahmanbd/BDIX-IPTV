@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2027-01-02 06:16 UTC**_
+_Last generated: **2027-01-02 06:54 UTC**_
 
-Source playlist SHA-256: **15e1cf3abe5582c8ccf55908a8d5ae798849d137ede355ea80c3123e12e03022**
+Source playlist SHA-256: **f422d16ecf7708c7d49f7d8ce510f410111dc36abb72e515564536ba04c775af**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -10,12 +10,12 @@ Source playlist SHA-256: **15e1cf3abe5582c8ccf55908a8d5ae798849d137ede355ea80c31
 
 | Metric | Current |
 |---|---:|
-| Streams | **1624** |
-| Active Channel Identities | **902** |
-| Active Primary Streams | **902** |
-| Bangladesh | **61** |
-| India | **345** |
-| Backup Stream Entries | **506** |
+| Streams | **1654** |
+| Active Channel Identities | **923** |
+| Active Primary Streams | **923** |
+| Bangladesh | **62** |
+| India | **365** |
+| Backup Stream Entries | **515** |
 | IPTV Local Logos | **STALE** |
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
@@ -32,7 +32,7 @@ Source playlist SHA-256: **15e1cf3abe5582c8ccf55908a8d5ae798849d137ede355ea80c31
 - Metadata conflicts (canonical primary scope): **STALE / UNKNOWN (last saved: 0)**
 - Same-name / different-ID collisions (canonical primary scope): **STALE / UNKNOWN (last saved: 0)**
 - Cross-queue metadata identity variants: **5**
-- Cross-queue same-name / different-ID collisions: **5**
+- Cross-queue same-name / different-ID collisions: **6**
 - Duplicate primary identities: **STALE / UNKNOWN (last saved: 0)**
 - Primary channel-number collisions: **STALE / UNKNOWN (last saved: 0)**
 - Primary entries missing channel numbers: **STALE / UNKNOWN (last saved: 0)**
