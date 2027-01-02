@@ -95,5 +95,12 @@ class MediaCheck(unittest.TestCase):
         self.assertEqual(self.run_check({"http://h/a.m3u8": b"#EXTM3U\n#EXTINF:4,\ns.ts\n#EXT-X-ENDLIST\n"}), "unknown")
 
 
+class QueueNameTests(unittest.TestCase):
+    def test_queue_rows_drop_raw_resolution_from_names(self):
+        row = d.extinf({"tvg-name": "Abzy Dhakad (480p)"}, "Abzy Dhakad (480p)", "New Channels", "India")
+        self.assertNotIn("480p", row)
+        self.assertTrue(row.endswith(",Abzy Dhakad"))
+
+
 if __name__ == "__main__":
     unittest.main()

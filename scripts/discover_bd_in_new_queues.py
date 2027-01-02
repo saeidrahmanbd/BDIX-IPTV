@@ -1143,6 +1143,8 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
 def extinf(a: dict[str, str], name: str, group: str, country: str) -> str:
     """Build a discovery queue row and normalize its verified country."""
     metadata = dict(a)
+    # Resolution belongs to the stream, not the channel name.
+    name = re.sub(r"\s*\(\s*\d{3,4}[pi]\s*\)", "", name).strip()
     resolved_country = channel_country(metadata, country)
     if resolved_country in {"BD", "IN", "PK"}:
         metadata["tvg-country"] = resolved_country
