@@ -863,7 +863,7 @@ class EpgConfigTests(unittest.TestCase):
         locks = literal(COV, "EPG_LOCKS")
         self.assertEqual(locks["ATNBanglaUK.uk"], ["6753", "ATNBanglaUK.uk", "ATNBanglaUK.uk@SD"])
         self.assertEqual(locks["IqraBangla.uk"], ["3914", "IqraBangla.uk", "IqraBangla.uk@SD"])
-        self.assertEqual(locks["NTVEurope.bd"], ["4540", "NTVEurope.bd", "NTVEurope.bd@SD"])
+        self.assertNotIn("NTVEurope.bd", locks)  # quarantined in Review; do not publish an active EPG lock
         self.assertNotIn("News24.in@SD", locks.get("News24.bd", []))
 
     def test_name_matches_cannot_cross_explicit_country_boundaries(self):
