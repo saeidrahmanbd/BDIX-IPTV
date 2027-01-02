@@ -589,13 +589,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIsNone(known_indian_forbidden_category({"tvg-id": "SonyYay.in@SD"}, "Sony Yay!"))
     def test_apn_news_and_nijam_religious_candidates_are_purged_from_new_channels(self):
         queue = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-id="APN.in@SD" tvg-name="APN" tvg-country="IN" group-title="New Channels",APN\\n'
-            "https://example.org/apn.m3u8\\n"
-            '#EXTINF:-1 tvg-id="NijamTV.in" tvg-name="Nijam TV KB" tvg-country="IN" group-title="New Channels",Nijam TV KB\\n'
-            "https://example.org/nijam.m3u8\\n"
-            '#EXTINF:-1 tvg-id="PermittedMusic.in" tvg-name="Permitted Music" tvg-country="IN" group-title="New Channels",Permitted Music\\n'
-            "https://example.org/music.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="APN.in@SD" tvg-name="APN" tvg-country="IN" group-title="New Channels",APN\n'
+            "https://example.org/apn.m3u8\n"
+            '#EXTINF:-1 tvg-id="NijamTV.in" tvg-name="Nijam TV KB" tvg-country="IN" group-title="New Channels",Nijam TV KB\n'
+            "https://example.org/nijam.m3u8\n"
+            '#EXTINF:-1 tvg-id="PermittedMusic.in" tvg-name="Permitted Music" tvg-country="IN" group-title="New Channels",Permitted Music\n'
+            "https://example.org/music.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(queue)
         self.assertEqual(removed, ["APN", "Nijam TV KB"])
@@ -605,24 +605,24 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_discovery_queue_display_names_drop_resolution_but_keep_official_branding(self):
         queue = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-id="AbzyDhakad.in@SD" tvg-name="Abzy Dhakad (480p)" group-title="New Channels",Abzy Dhakad (480p)\\n'
-            "https://example.org/abzy.m3u8\\n"
-            '#EXTINF:-1 tvg-id="ZeeTamil.in@HD" tvg-name="Zee Tamil HD (720p)" group-title="New Channels",Zee Tamil HD (720p)\\n'
-            "https://example.org/zee-tamil.m3u8\\n"
-            '#EXTINF:-1 tvg-id="Primary.in@SD" tvg-name="Primary (720p)" group-title="Indian Movies",Primary (720p)\\n'
-            "https://example.org/primary.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="AbzyDhakad.in@SD" tvg-name="Abzy Dhakad (480p)" group-title="New Channels",Abzy Dhakad (480p)\n'
+            "https://example.org/abzy.m3u8\n"
+            '#EXTINF:-1 tvg-id="ZeeTamil.in@HD" tvg-name="Zee Tamil HD (720p)" group-title="New Channels",Zee Tamil HD (720p)\n'
+            "https://example.org/zee-tamil.m3u8\n"
+            '#EXTINF:-1 tvg-id="Primary.in@SD" tvg-name="Primary (720p)" group-title="Indian Movies",Primary (720p)\n'
+            "https://example.org/primary.m3u8\n"
         )
         normalized, moved_to_channels, moved_to_backups, removed = normalize_existing_queue_roles(queue)
         self.assertEqual(moved_to_channels, [])
         self.assertEqual(moved_to_backups, [])
         self.assertEqual(removed, [])
         self.assertIn('tvg-name="Abzy Dhakad"', normalized)
-        self.assertIn(",Abzy Dhakad\\n", normalized)
+        self.assertIn(",Abzy Dhakad\n", normalized)
         self.assertIn('tvg-name="Zee Tamil HD"', normalized)
-        self.assertIn(",Zee Tamil HD\\n", normalized)
+        self.assertIn(",Zee Tamil HD\n", normalized)
         self.assertIn('tvg-name="Primary (720p)"', normalized)
-        self.assertIn(",Primary (720p)\\n", normalized)
+        self.assertIn(",Primary (720p)\n", normalized)
 
     def test_cvr_health_and_vokta_tv_are_permanently_rejected_and_purged(self):
         examples = [("CVR Health (576p)", "CVRHealth.in@SD"), ("Vokta TV (720p)", "voktatv.bd@SD")]
