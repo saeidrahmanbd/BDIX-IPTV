@@ -100,3 +100,20 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 - M3U4U is included only when the optional M3U4U_XMLTV_URL GitHub Actions secret is configured. Its URL and request details are suppressed in reports.
 - EPG.PW is not fetched into the public build because its current published terms prohibit copying, retransmission, and derivative works. This is a source-specific upstream restriction, not a repository source-register gate.
 
+
+
+## Additional official schedule lead (rights review only)
+
+Reviewed: **2027-01-02**
+
+| Broadcaster | Exact playlist identity | Official page | Schedule evidence | Redistribution status | Public XMLTV action |
+|---|---|---|---|---|---|
+| Deepto TV | `DeeptoTV.bd` | https://deepto.tv/ | Official site displays a weekly programme grid with titles and explicit time ranges. | **REVIEW_REQUIRED** — no explicit right to reproduce, transform or redistribute the schedule in a public XMLTV guide was established. | Do not add an active source adapter or mapping until written permission or a suitable licence is verified. |
+
+The Deepto TV identity is present in the active Main playlist, and this is an exact broadcaster/channel match rather than a fuzzy match. The schedule is useful for source research, but public visibility is not a redistribution licence. This review entry therefore does **not** increase the mapped-channel or programme-coverage counts.
+
+## Next rights-safe actions
+
+- Request written permission from the broadcaster to reproduce programme titles, start/stop times and schedule updates in the public XMLTV guide.
+- Once permission is recorded, implement a source adapter that parses explicit dated programme times, applies the broadcaster's timezone, and rejects stale/undated slots.
+- Keep the existing NO_GUIDE_HIT status until both the rights gate and the live data validation pass.
