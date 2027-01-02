@@ -11,7 +11,7 @@ Thanks for helping improve the project.
 - Do not remove Backup or review-queue entries from the main IPTV playlist solely because an automated health check failed.
 - Keep `New Channels` and `New Backups` populated only for the Master Playlist’s manual-review workflow. The International Playlist must not use these queues.
 - Use local repository logos only in published playlists.
-- Follow the regional discovery policy: Bangladesh and Pakistan retain their established country rules. In IPTV-Playlist.m3u, India excludes News, Kids, Education, Knowledge, Business/Finance and all Religious channels; Sports remain eligible. These six Indian exclusions are specific to IPTV-Playlist.m3u and must not be applied to International-Playlist.m3u. Preserve the International playlist’s separate country and genre rules.
+- Follow the machine-readable policy in `automation/policy/policy.json`: for `IPTV-Playlist.m3u`, Bangladesh allows all channel genres, while India and Pakistan allow only music, movies and entertainment for discovery. Do not infer eligibility from a channel name alone; apply the required country evidence and playable-media verification. The International playlist has a separate automation policy and must not inherit the Master playlist's discovery rules. Preserve its independent group registry and apply its own eligibility rules.
 - Avoid duplicate stream URLs.
 - Keep channel identity, country, language, group, and display-name metadata consistent.
 - Treat signed, tokenized, session-specific, and rendition-only URLs as review items rather than proof of independent redundancy.
