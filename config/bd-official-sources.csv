@@ -1,0 +1,25 @@
+channel,official_site,official_live_page,checked,evidence,status
+ATN Bangla,https://www.atnbangla.tv/,https://www.atnbangla.tv/live-tv,2027-01-02,Live page fetched; mcaster.tv web embed seen,Web player only; no playlist URL observed
+ATN News,https://www.atnnewstv.com/,https://atnnewstv.com/Live-Stream/লাইভ,2027-01-02,Home page fetched; links to its live page. Site named by https://en.wikipedia.org/wiki/ATN_News,Live page not opened
+Azan TV,,,2027-01-02,Search found no official page,Official source not found
+BTV National,https://btv.gov.bd/,https://www.btvlive.gov.bd/,2027-01-02,"Government streaming site fetched; lists BTV, BTV News, BTV Chattogram, Sangsad",Official web player; no playlist URL observed
+BTV News,https://btv.gov.bd/,https://www.btvlive.gov.bd/channel/BTV-News,2027-01-02,Listed on btvlive.gov.bd and https://en.wikipedia.org/wiki/BTV_News,Official web player; no playlist URL observed
+Bangla Vision,https://www.bvnews24.com/,https://www.bvnews24.com/live/,2027-01-02,Search result; domain tie to Banglavision inferred from a citation on https://en.wikipedia.org/wiki/Banglavision,Live page not opened; confirm ownership
+Channel 1,https://channelone.news/,,2027-01-02,https://en.wikipedia.org/wiki/Channel_1_(Bangladesh) names the site and says it relaunched 27 April 2026,No official live page found
+Channel 24,https://www.channel24bd.tv/,https://www.channel24bd.tv/live,2027-01-02,Live page fetched; no player visible in page text,Check in a browser
+Channel S,https://channels.com.bd/,,2027-01-02,Site fetched; shows a 'Channel S LIVE' label without a link,No official live page found
+DBC News,https://dbcnews.tv/,https://dbcnews.tv/live,2027-01-02,Live page fetched; mcaster.tv web player seen,Web player only; no playlist URL observed
+Desh TV,https://www.desh.tv/,https://www.desh.tv/live,2027-01-02,Live page fetched; YouTube embed,YouTube only
+Duronto TV,,,2027-01-02,Search found no official site,Official source not found
+Ekhon TV,https://www.ekhon.tv/,,2027-01-02,https://en.wikipedia.org/wiki/Ekhon names the site; only a third-party page (jagobd.com) appeared for live viewing,No official live page found
+Jalsha Bangla BD,,,2027-01-02,Search returned only India's Star Jalsha,Official source not found; identity unclear
+Jonmo Bhumi TV,,,2027-01-02,Search found no official page,Official source not found
+Madani Channel Bangla,https://www.dawateislami.net/,https://www.dawateislami.net/pk/islam/streaming/watch-live-madani-channel-bangla.htm,2027-01-02,Link listed on the publisher's live page; also youtube.com/c/MadaniChannelBanglaLive,Bangla page not opened
+My TV,https://mytvbd.tv/,,2027-01-02,https://en.wikipedia.org/wiki/My_TV_(Bangladeshi_TV_channel) names the site,No official live page found
+NTV,https://www.ntvbd.com/,,2027-01-02,Publisher site in search results,No official live page confirmed
+Nagorik HD,https://nagorik.com/,https://nagorik.com/category/live/,2027-01-02,Search result for a 'live' section,Page not opened; may be a live-news category
+News 21 Bangla,,,2027-01-02,Search found no official page,Official source not found
+News 24,https://www.news24bd.tv/,https://www.news24bd.tv/live-tv,2027-01-02,Live page fetched; YouTube embed,YouTube only
+T Sports,https://www.tsports.com/,https://www.tsports.com/live-tv,2027-01-02,Search result; page fetch failed,"Not opened; app service, check access terms"
+TBN 24 USA,https://www.tbn24.com/,https://www.tbn24.com/live-tv,2027-01-02,Page fetched; no player visible in page text,Check in a browser
+Time Television,http://www.timetvusa.com,,2027-01-02,directory-ccm.journalism.cuny.edu/outlet/?id=57 names the site,No official live page found

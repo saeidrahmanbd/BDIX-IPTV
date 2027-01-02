@@ -119,6 +119,19 @@ class Media(unittest.TestCase):
         self.assertEqual(s.check("http://h/a.m3u8", fetch=fetch, sleep=lambda _: None)[0], "TEMPORARY_FAILURE")
 
 
+class ManualList(unittest.TestCase):
+    def test_short_names_need_an_id_match(self):
+        self.assertEqual(r.identity_level("ntv", "", "NTV.bd", "bd"), "name only")
+        self.assertEqual(r.identity_level("ntv", "NTV.bd@SD", "NTV.bd", "bd"), "ID match")
+        self.assertEqual(r.identity_level("ekusheytv", "", "EkusheyTV.bd", "bd"), "Bangladesh context")
+
+    def test_duplicate_paths_and_expiring_links(self):
+        urls = ["http://a/x/ntv/index.m3u8", "http://b/x/ntv/index.m3u8", "http://c/live/index.m3u8",
+                "http://d/live/index.m3u8"]
+        self.assertEqual(r.duplicate_paths(urls), [[0, 1]])
+        self.assertFalse(r.safe("http://h/a.m3u8?expires=4000000000"))
+
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -5,7 +5,7 @@ Identity is matched by exact normalized name (or a listed alias); the picture
 itself is not inspected, so every VERIFIED_LIVE link still needs a viewing check.
 """
 from __future__ import annotations
-import concurrent.futures, difflib, json, re, sys, urllib.parse, urllib.request
+import concurrent.futures, csv, difflib, json, re, sys, urllib.parse, urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -49,9 +49,46 @@ def identity(a, name, url, source_country):
     return "name-only"
 
 
+# Names this short or generic are shared by unrelated stations.
+AMBIGUOUS_KEYS = {"ntv", "rtv", "satv", "mytv", "news24", "channel24", "globaltv", "channel1", "channels", "channel9"}
+
+
+def base(tvg_id):
+    return tvg_id.casefold().split("@")[0]
+
+
+def identity_level(k, feed_id, primary_id, who):
+    """'ID match', 'Bangladesh context' or 'name only'. None of them is a picture check."""
+    if primary_id and base(feed_id) == base(primary_id):
+        return "ID match"
+    return "Bangladesh context" if who == "bd" and k not in AMBIGUOUS_KEYS else "name only"
+
+
+def site(url):
+    host = urllib.parse.urlparse(url).hostname or "?"
+    if re.fullmatch(r"[\d.]+", host):
+        return host
+    labels = host.split(".")
+    keep = 3 if len(labels) > 2 and len(labels[-1]) == 2 and labels[-2] in {"com", "net", "org", "gov", "co"} else 2
+    return ".".join(labels[-keep:])
+
+
+def duplicate_paths(urls):
+    """Index groups whose specific path appears on more than one host."""
+    seen = defaultdict(list)
+    for i, url in enumerate(urls):
+        p = urllib.parse.urlparse(url)
+        parts = [x for x in p.path.casefold().split("/") if x]
+        generic = {"live", "hls", "index.m3u8", "playlist.m3u8", "master.m3u8", "stream", "play"}
+        if any(x not in generic for x in parts) and len(parts) >= 2:
+            seen["/".join(parts)].append((i, p.netloc.casefold()))
+    return [[i for i, _ in group] for group in seen.values() if len({h for _, h in group}) > 1]
+
+
 def safe(url):
     p = urllib.parse.urlparse(url)
-    return (p.scheme in {"http", "https"} and bool(p.netloc)
+    return (not any(k.casefold() in stream_status.EXPIRY_KEYS for k, _ in urllib.parse.parse_qsl(p.query))
+            and p.scheme in {"http", "https"} and bool(p.netloc)
             and not d.has_account_credentials(url)
             and not any(k.casefold() in d.BAD_QUERY_KEYS for k, _ in urllib.parse.parse_qsl(p.query))
             and not any(h in p.netloc.casefold() for h in d.BAD_HOSTS))
@@ -116,9 +153,11 @@ def main(input_file, out_dir):
             # One row per stream: renditions of one address are not separate alternates.
             c = candidates.setdefault(d.stream_endpoint_family_key(url), dict(
                 name=name, key=k, url=url, kind=kind, headers=headers_of(a),
-                options=a.get("_discovery-player-options", []), feeds=set(), bd=False,
+                options=a.get("_discovery-player-options", []), feeds=set(), bd=False, names=set(), levels=set(),
                 tvg_id=primaries.get(k, ("", a.get("tvg-id", "")))[1]))
             c["feeds"].add(label)
+            c["names"].add(name)
+            c["levels"].add(identity_level(k, a.get("tvg-id", ""), primaries.get(k, ("", ""))[1], who))
             c["bd"] = c["bd"] or who == "bd"
 
     rows = list(candidates.values())
@@ -162,13 +201,127 @@ def main(input_file, out_dir):
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     (out / "bd-research.md").write_text("\n".join(report) + "\n", encoding="utf-8")
+    write_outputs(out, playlist, entries, primaries, epg_ids, queues, rows, fetched, known)
+    print("\n".join(report))
+
+
+RANKS = {"ID match": 0, "Bangladesh context": 1, "name only": 2}
+
+
+def tier(c):
+    if c["status"] == "VERIFIED_LIVE":
+        return "TEST 1 runner-verified"
+    if c["status"] == "TEMPORARY_FAILURE":
+        return "TEST 5 temporary failure"
+    return {"ID match": "TEST 2 unconfirmed - ID match", "Bangladesh context": "TEST 3 unconfirmed - Bangladesh context",
+            "name only": "TEST 4 unconfirmed - name only"}[c["level"]]
+
+
+def next_action(cands):
+    if any(c["status"] == "VERIFIED_LIVE" and c["level"] != "name only" for c in cands):
+        return "Check the picture, then propose for Backup"
+    if any(c["status"] == "VERIFIED_LIVE" for c in cands):
+        return "Confirm the station first; only the name matches"
+    if any(c["level"] != "name only" for c in cands):
+        return "Test from Bangladesh"
+    if cands:
+        return "Test from Bangladesh and confirm the station"
+    return "No candidate; use the official page or ask the broadcaster"
+
+
+def write_outputs(out, playlist, entries, primaries, epg_ids, queues, rows, fetched, known):
+    for c in rows:
+        c["level"] = min(c["levels"], key=RANKS.get)
+    wanted = ("VERIFIED_LIVE", "GEO_OR_NETWORK_UNCONFIRMED", "TEMPORARY_FAILURE")
+    test = sorted((c for c in rows if c["status"] in wanted), key=lambda c: (tier(c), c["name"].casefold(), c["url"]))
+    for i, c in enumerate(test, 1):
+        c["id"] = f"B{i:03}"
+        c["notes"] = []
+        others = sorted({n for n in c["names"] if key(n) != c["key"]})
+        if others:
+            c["notes"].append("same URL also listed as " + ", ".join(others))
+    for group in duplicate_paths([c["url"] for c in test]):
+        for i in group:
+            test[i]["notes"].append("same path as " + ", ".join(test[j]["id"] for j in group if j != i))
+
     m3u = [next(l for l in playlist.splitlines() if l.startswith("#EXTM3U"))]
-    order = {"VERIFIED_LIVE": 0, "GEO_OR_NETWORK_UNCONFIRMED": 1, "TEMPORARY_FAILURE": 2}
-    for c in sorted((c for c in rows if c["status"] in order), key=lambda c: (order[c["status"]], c["name"].casefold())):
-        m3u += [f'#EXTINF:-1 tvg-id="{c["tvg_id"]}" tvg-name="{c["name"]}" group-title="TEST {c["status"]}{"" if c["bd"] else " - name only"}",{c["name"]}',
+    for c in test:
+        tvg_id = "" if c["level"] == "name only" else c["tvg_id"]
+        m3u += [f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{c["name"]}" group-title="{tier(c)}",{c["name"]} [{c["id"]}]',
                 *c["options"], c["url"]]
     (out / "bd-manual-test.m3u").write_text("\n".join(m3u) + "\n", encoding="utf-8")
-    print("\n".join(report))
+
+    with (out / "bd-test-log.csv").open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["test_id", "channel", "tvg_id", "group", "identity", "host", "runner_status", "duplicates",
+                         "url", "picture_matches", "plays", "start_seconds", "stable_5min", "stable_30min",
+                         "tested_date", "isp", "notes"])
+        for c in test:
+            writer.writerow([c["id"], c["name"], c["tvg_id"], tier(c), c["level"],
+                             urllib.parse.urlparse(c["url"]).hostname, c["status"], "; ".join(c["notes"]), c["url"],
+                             "", "", "", "", "", "", "", ""])
+
+    official_file = Path("config/bd-official-sources.csv")
+    official = ({key(r["channel"]): r for r in csv.DictReader(official_file.open(encoding="utf-8"))}
+                if official_file.exists() else {})
+    current = defaultdict(list)
+    for a, n, u in entries:
+        if key(n) in primaries and a.get("group-title") not in queues:
+            current[key(n)].append(u)
+    urls = [u for us in current.values() for u in us]
+    with concurrent.futures.ThreadPoolExecutor(16) as pool:
+        primary_status = dict(zip(urls, pool.map(lambda u: stream_status.check(u)[0], urls)))
+
+    head = ["channel", "existing_primary", "candidates", "independent_sites", "status", "epg", "identity_evidence",
+            "official_page", "next_action"]
+    matrix = []
+    for k, (name, tvg_id) in sorted(primaries.items(), key=lambda i: i[1][0].casefold()):
+        mine = [c for c in test if c["key"] == k]
+        own_sites = {site(u) for u in current[k]}
+        other = official.get(k, {})
+        matrix.append([
+            name,
+            "; ".join(f"{urllib.parse.urlparse(u).hostname} ({primary_status[u]})" for u in current[k]),
+            " ".join(c["id"] for c in mine) or "none",
+            "; ".join(sorted({site(c["url"]) for c in mine} - own_sites)) or "none",
+            "; ".join(f"{s} {n}" for s, n in Counter(c["status"] for c in mine).items()) or "-",
+            f"{tvg_id or 'no ID'} ({'has guide' if tvg_id in epg_ids else 'not in epg.xml'})",
+            "; ".join(f"{s} {n}" for s, n in Counter(c["level"] for c in mine).items()) or "-",
+            other.get("official_live_page") or other.get("official_site") or "not researched" if k not in official
+            else other.get("official_live_page") or other.get("official_site") or "not found",
+            next_action(mine)])
+    with (out / "bd-channel-matrix.csv").open("w", newline="", encoding="utf-8") as handle:
+        csv.writer(handle).writerows([head, *matrix])
+    table = lambda h, body: ["| " + " | ".join(h) + " |", "|" + "---|" * len(h),
+                             *("| " + " | ".join(str(x).replace("|", "/") for x in r) + " |" for r in body)]
+    (out / "bd-channel-matrix.md").write_text("\n".join(
+        ["# Bangladesh backup matrix (existing channels only)", "",
+         "Statuses are from a runner outside Bangladesh. No picture has been checked.", "",
+         *table(head, matrix)]) + "\n", encoding="utf-8")
+
+    new = [[c["id"], c["name"], c["level"], c["status"], urllib.parse.urlparse(c["url"]).hostname]
+           for c in test if c["kind"] == "new"]
+    (out / "bd-new-channels.md").write_text("\n".join(
+        ["# New Bangladesh channel candidates (not backups)", "",
+         *table(["test_id", "channel", "identity", "status", "host"], new)]) + "\n", encoding="utf-8")
+
+    ids = {stream_status_key(c["url"]): c for c in test}
+    manual = []
+    for a, n, u in next((v for s, v in fetched.items() if s.startswith("file:") and v), []):
+        if d.stream_url_key(u) in known:
+            result = "already in the playlist"
+        elif not safe(u):
+            result = "excluded: login, token, expiring or proxy link"
+        else:
+            c = ids.get(stream_status_key(u))
+            result = f"{c['id']} {c['status']}" if c else "excluded: dead, invalid, login required or filtered"
+        manual.append([len(manual) + 1, n, result])
+    (out / "bd-manual-file-results.md").write_text("\n".join(
+        ["# Results for the supplied link file", "", *table(["#", "name", "result"], manual)]) + "\n", encoding="utf-8")
+
+
+def stream_status_key(url):
+    return d.stream_endpoint_family_key(url)
 
 
 if __name__ == "__main__":

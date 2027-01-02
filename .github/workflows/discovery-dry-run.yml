@@ -9,6 +9,9 @@ on:
       - 'scripts/validate_discovery_run.py'
       - 'scripts/bd_alternative_research.py'
       - 'scripts/stream_status.py'
+      - 'scripts/allowlist_audit.py'
+      - 'config/bd-official-sources.csv'
+      - 'docs/BD-MANUAL-STREAM-TESTING.md'
       - '.github/workflows/discovery-dry-run.yml'
   workflow_dispatch:
 
@@ -74,9 +77,15 @@ jobs:
         env:
           PYTHONPATH: scripts
         run: python scripts/bd_alternative_research.py config/bd-research-input.m3u /tmp/research
-      - name: Print the manual test list into the log
+      - name: Add the allowlist audit and test procedure
+        env:
+          PYTHONPATH: scripts
         run: |
-          echo BEGIN-M3U; gzip -9c /tmp/research/bd-manual-test.m3u | base64 -w 200; echo END-M3U
+          python scripts/allowlist_audit.py /tmp/research/allowlist
+          cp docs/BD-MANUAL-STREAM-TESTING.md config/bd-official-sources.csv /tmp/research/
+      - name: Print the research files into the log
+        run: |
+          echo BEGIN-FILES; tar -C /tmp/research -cz . | base64 -w 200; echo END-FILES
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: bangladesh-research
