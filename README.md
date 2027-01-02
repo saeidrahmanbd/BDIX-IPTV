@@ -97,7 +97,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png" alt="Star Jalsha channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png" alt="Zee Bangla channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" alt="Amar Bangla channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+24</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+23</strong><br>more channels</td>
 </tr></table>
 </div>
 
