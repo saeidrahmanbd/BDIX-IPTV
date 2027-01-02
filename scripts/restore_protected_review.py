@@ -159,6 +159,12 @@ AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS = {
     "kiddomatix": ("https://cc-le0kohm4qt3mk.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-le0kohm4qt3mk/OTM/OTM_KiddoMatix-SCTE_SAMSUNG/playlist.m3u8", "Kids"),
     "channel24": ("https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8", "Bangladesh"),
     "zbcartoon": ("https://server.zillarbarta.com/zbcatun/video.m3u8", "Kids"),
+    # Owner-approved quarantine of orphan Backup identities with no primary channel.
+    "atnnews": ("https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8", "Backup"),
+    "banglavision": ("https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8", "Backup"),
+    "channel52": ("https://tvsen6.aynaott.com/channel52zdfg/index.m3u8", "Backup"),
+    "ntv": ("https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/index.m3u8", "Backup"),
+
 }
 
 AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
@@ -167,6 +173,7 @@ AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
     "keralatodaytv": ("https://live.skystream.in/live/krlatoday/index.m3u8", "Review", "Indian Entertainment"),
     "zeebangla": ("https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8", "Review", "Indian Bangla"),
     "sindhtv": ("https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8", "Review", "Pakistani"),
+    "metv": ("http://103.175.242.10:8080/metv/index.m3u8", "Review", "Bangladesh"),
     # Reachable streams with verified identities; restore them to their proper groups.
     "shikortvcanada": (
         "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/tracks-v1a1/mono.m3u8",
@@ -280,6 +287,54 @@ def authorized_review_to_primary_target(
     ):
         return None
     return target_group
+
+
+
+# Exact owner-authorized direct additions are pinned by channel identity,
+# canonical IDs, exact URL and destination group.
+AUTHORIZED_DIRECT_PRIMARY_ADDITIONS = {
+    "btvchattogram": ("https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8", "BTVChattogram.bd", "Bangladesh"),
+    "starnews": ("https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8", "StarNews.bd@SD", "Bangladesh"),
+    "channel24": ("https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8", "Channel24.bd", "Bangladesh"),
+}
+
+
+def authorized_direct_primary_addition(info: str, url: str, target_group: str) -> bool:
+    key = normalize_name(display_name(info))
+    rule = AUTHORIZED_DIRECT_PRIMARY_ADDITIONS.get(key)
+    if not rule:
+        return False
+    expected_url, expected_id, expected_group = rule
+    meta = attrs(info)
+    return (
+        group_of(info) == target_group == expected_group
+        and url.strip() == expected_url
+        and meta.get("tvg-id", "").strip() == expected_id
+        and meta.get("channel-id", "").strip() == expected_id
+    )
+
+
+AUTHORIZED_DIRECT_BACKUP_ADDITIONS = {
+    "zeebangla": ("https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8", "ZeeBangla.in@HD"),
+    "arydigital": ("https://live.incableinternet.com/ary-digital/master.m3u8", "ary.digital.pk"),
+    "peacetvbangla": ("https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8", "PeaceTVBangla.ae"),
+    "tensports": ("https://cdn4.mjunoon.tv:8087/streamtest/157-3M/chunks.m3u8", "TenSports.pk"),
+}
+
+
+def is_authorized_direct_backup_addition(info: str, url: str) -> bool:
+    key = normalize_name(display_name(info))
+    rule = AUTHORIZED_DIRECT_BACKUP_ADDITIONS.get(key)
+    if not rule:
+        return False
+    expected_url, expected_id = rule
+    meta = attrs(info)
+    return (
+        group_of(info) == "Backup"
+        and url.strip() == expected_url
+        and meta.get("tvg-id", "").strip() == expected_id
+        and meta.get("channel-id", "").strip() == expected_id
+    )
 
 
 AUTHORIZED_REVIEW_TO_BACKUP_MIGRATIONS = {

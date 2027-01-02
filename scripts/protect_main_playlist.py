@@ -8,7 +8,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from restore_protected_review import authorized_primary_group_migration_target, authorized_backup_migration_target, authorized_review_to_primary_target, authorized_review_to_backup_target, authorized_new_channel_promotion_target, authorized_new_backup_primary_promotion_target, is_authorized_new_backup_to_backup_migration, is_authorized_new_channel_to_review_migration, is_authorized_primary_to_review_migration, is_authorized_removal
+from restore_protected_review import (authorized_primary_group_migration_target, authorized_backup_migration_target, authorized_review_to_primary_target, authorized_review_to_backup_target, authorized_new_channel_promotion_target, authorized_new_backup_primary_promotion_target, is_authorized_new_backup_to_backup_migration, is_authorized_new_channel_to_review_migration, is_authorized_primary_to_review_migration, is_authorized_removal, authorized_direct_primary_addition, is_authorized_direct_backup_addition)
 from stream_credential_policy import classify_sensitive_stream_url
 
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -564,7 +564,28 @@ def verify(playlist: Path, state: Path):
                 and str(row.get("number", "")).strip().isdigit()
                 and int(str(row.get("number", "")).strip()) > 0
             )
-            if row["group"] not in DISCOVERY_GROUPS and not explicit_review_hold and not new_backup_to_backup and not new_backup_primary:
+            existing_primary_identity = any(
+                candidate is not row
+                and candidate.get("group") in PRIMARY_GROUPS
+                and bool(identity_keys(candidate) & row_keys)
+                for candidate in after
+            )
+            direct_primary = (
+                row.get("group") in PRIMARY_GROUPS
+                and authorized_direct_primary_addition(
+                    str(row.get("info", "")), url, str(row.get("group", ""))
+                )
+                and str(row.get("number", "")).strip().isdigit()
+                and int(str(row.get("number", "")).strip()) > 0
+                and not existing_primary_identity
+            )
+            direct_backup = (
+                row.get("group") == "Backup"
+                and is_authorized_direct_backup_addition(str(row.get("info", "")), url)
+                and represented_primary
+                and not str(row.get("number", "")).strip()
+            )
+            if row["group"] not in DISCOVERY_GROUPS and not explicit_review_hold and not new_backup_to_backup and not new_backup_primary and not direct_primary and not direct_backup:
                 failures.append(f"New row outside manual queues: {row['name']} ({row['group']}).")
                 unexpected_rows.append({
                     "name": str(row.get("name", "")),
